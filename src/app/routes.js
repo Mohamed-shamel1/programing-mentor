@@ -70,6 +70,10 @@ export const VIEWS = {
   LESSON_2_3_BOOKLET: 'LESSON_2_3_BOOKLET',
   // Unit 1 Master Summary (A4 Landscape 2-Page Spread)
   UNIT_01_MASTER_SUMMARY: 'UNIT_01_MASTER_SUMMARY',
+  // Unit 2 Master Summary (A4 Landscape Single Sheet)
+  UNIT_02_MASTER_SUMMARY: 'UNIT_02_MASTER_SUMMARY',
+  // Unit 2 Ministry Assessments (Teacher In-Class Presentation Mode)
+  UNIT_02_MINISTRY_ASSESSMENTS: 'UNIT_02_MINISTRY_ASSESSMENTS',
 };
 
 export const NAVIGATION_SECTIONS = [
@@ -96,6 +100,7 @@ export const NAVIGATION_SECTIONS = [
       { id: VIEWS.PEDAGOGY_PAGE3, label: 'دورة الإتقان وفلسفة التعلم', labelEn: 'Mastery Pedagogy', badge: '03', badgeEn: '03', icon: 'psychology', elementId: 'fm-pedagogy' },
       { id: VIEWS.BOOKLET_TRILOGY, label: 'طباعة الافتتاحية كاملاً', labelEn: 'Print Opening Booklet', badge: 'A4', badgeEn: 'A4', icon: 'print', isPrint: true },
       { id: VIEWS.UNIT_01_MASTER_SUMMARY, label: 'مخطط إتقان الوحدة الأولى (A4 أفقي)', labelEn: 'Unit 1 Master Blueprint (A4 Land)', badge: 'A4 أفقي', badgeEn: 'A4 Land', icon: 'dashboard', isPrint: true },
+      { id: VIEWS.UNIT_02_MASTER_SUMMARY, label: 'مخطط إتقان الوحدة الثانية (A4 أفقي)', labelEn: 'Unit 2 Master Blueprint (A4 Land)', badge: 'A4 أفقي', badgeEn: 'A4 Land', icon: 'shield', isPrint: true },
     ],
   },
   {
@@ -201,6 +206,8 @@ export const NAVIGATION_SECTIONS = [
       { id: VIEWS.LESSON_2_3_PAGE2, label: 'أسرار الترتيب ومختبر الفدية المدرسي', labelEn: 'Order Matters & School Lab', badge: '02', badgeEn: '02', icon: 'history_edu' },
       { id: VIEWS.LESSON_2_3_PAGE3, label: 'مصفوفة تقييم المخاطر وبوابة الاختبار', labelEn: 'Risk Matrix & Exam Portal', badge: '03', badgeEn: '03', icon: 'analytics' },
       { id: VIEWS.LESSON_2_3_BOOKLET, label: 'معاينة وطباعة كتيب الدرس (A4)', labelEn: 'Preview & Print Booklet (A4)', badge: 'A4', badgeEn: 'A4', icon: 'print', isPrint: true },
+      { id: VIEWS.UNIT_02_MASTER_SUMMARY, label: 'المراجعة النهائية للوحدة الثانية (A4)', labelEn: 'Unit 2 Final Master Revision (A4)', badge: 'A4 أفقي', badgeEn: 'A4 Land', icon: 'shield', isPrint: true },
+      { id: VIEWS.UNIT_02_MINISTRY_ASSESSMENTS, label: 'تقييمات الوزارة التفاعلية (حل تفاعلي للحصة)', labelEn: 'Ministry Assessments (Teacher Mode)', badge: 'حصة تفاعلية', badgeEn: 'Classroom', icon: 'quiz' },
     ],
   },
 ];

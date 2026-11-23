@@ -10,12 +10,14 @@ import { CURRICULUM_LESSONS } from '../../data/curriculumRegistry.js';
  * Features a sleek lessons dropdown, clean brand identity, and language switcher.
  */
 export default function InstructorHeader({
-  activeNavTab, // 'HOME' | 'FRONT_MATTER' | 'LESSON' | 'UNIT_SUMMARY'
+  activeNavTab, // 'HOME' | 'FRONT_MATTER' | 'LESSON' | 'UNIT_SUMMARY' | 'UNIT_02_SUMMARY' | 'MINISTRY_ASSESSMENTS'
   activeLessonId,
   onSelectHome,
   onSelectFrontMatter,
   onSelectLesson,
   onSelectUnitSummary,
+  onSelectUnit02Summary,
+  onSelectMinistryAssessments,
 }) {
   const { language, t } = useLanguage();
   const isEn = language === 'en';
@@ -339,7 +341,6 @@ export default function InstructorHeader({
               fontSize: '12.5px',
               fontFamily: 'var(--font-heading)',
               fontWeight: activeNavTab === 'UNIT_SUMMARY' ? 'bold' : '600',
-              border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
@@ -353,6 +354,66 @@ export default function InstructorHeader({
           >
             <Icon name="dashboard" size={15} color={activeNavTab === 'UNIT_SUMMARY' ? '#ffffff' : '#fbbf24'} />
             <span>{isEn ? 'Unit 1 Blueprint (A4)' : 'مخطط الوحدة الأولى (A4 أفقي)'}</span>
+          </button>
+        )}
+
+        {/* Master Revision Button for Unit 2 (A4 Landscape Single Sheet) */}
+        {onSelectUnit02Summary && (
+          <button
+            type="button"
+            onClick={onSelectUnit02Summary}
+            title={isEn ? 'Unit 2: Cybersecurity Final Master Revision (A4 Landscape)' : 'المراجعة النهائية الشاملة للوحدة الثانية — الأمن السيبراني (A4 أفقي)'}
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '6px 14px',
+              fontSize: '12.5px',
+              fontFamily: 'var(--font-heading)',
+              fontWeight: activeNavTab === 'UNIT_02_SUMMARY' ? 'bold' : '600',
+              border: activeNavTab === 'UNIT_02_SUMMARY' ? 'none' : '1px solid rgba(5, 150, 105, 0.4)',
+              borderRadius: '8px',
+              cursor: 'pointer',
+              backgroundColor:
+                activeNavTab === 'UNIT_02_SUMMARY'
+                  ? 'var(--color-emerald-600, #059669)'
+                  : 'rgba(5, 150, 105, 0.15)',
+              color: activeNavTab === 'UNIT_02_SUMMARY' ? '#ffffff' : '#34d399',
+              transition: 'all 0.15s ease',
+            }}
+          >
+            <Icon name="shield" size={15} color={activeNavTab === 'UNIT_02_SUMMARY' ? '#ffffff' : '#34d399'} />
+            <span>{isEn ? 'Unit 2 Revision (A4)' : 'مراجعة الوحدة الثانية (A4)'}</span>
+          </button>
+        )}
+
+        {/* Ministry Assessments (Interactive Class Presentation) */}
+        {onSelectMinistryAssessments && (
+          <button
+            type="button"
+            onClick={onSelectMinistryAssessments}
+            title={isEn ? 'Ministry Official Assessments — Interactive In-Class Mode' : 'تقييمات الوزارة التفاعلية — وضع المعلم داخل الفصل'}
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '6px 14px',
+              fontSize: '12.5px',
+              fontFamily: 'var(--font-heading)',
+              fontWeight: activeNavTab === 'MINISTRY_ASSESSMENTS' ? 'bold' : '600',
+              border: activeNavTab === 'MINISTRY_ASSESSMENTS' ? 'none' : '1px solid rgba(14, 165, 233, 0.4)',
+              borderRadius: '8px',
+              cursor: 'pointer',
+              backgroundColor:
+                activeNavTab === 'MINISTRY_ASSESSMENTS'
+                  ? 'var(--color-sky-600, #0284c7)'
+                  : 'rgba(14, 165, 233, 0.15)',
+              color: activeNavTab === 'MINISTRY_ASSESSMENTS' ? '#ffffff' : '#38bdf8',
+              transition: 'all 0.15s ease',
+            }}
+          >
+            <Icon name="quiz" size={15} color={activeNavTab === 'MINISTRY_ASSESSMENTS' ? '#ffffff' : '#38bdf8'} />
+            <span>{isEn ? 'Ministry Assessments' : 'تقييمات الوزارة'}</span>
           </button>
         )}
       </nav>

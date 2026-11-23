@@ -1,0 +1,603 @@
+/* ==========================================================================
+   Unit 2: Cybersecurity — Master Final Revision Landscape Poster CSS
+   Egyptian Thanawya Amma Grade 11 AI & Computer Science
+   Canvas: Strict A4 Landscape (297mm × 210mm)
+   Architecture: 4-Row CSS Grid (Header, 3-Columns Main, Exam Traps, Footer)
+   Zero Overlap & Zero Clipping Guarantee
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Outfit:wght@500;600;700;800;900&display=swap');
+
+/* Screen presentation wrapper */
+.unit02-summary-page {
+  min-height: 100vh;
+  background-color: #090d16;
+  font-family: 'Outfit', 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Screen zoom container (Centered and responsive) */
+.unit02-zoom-viewport {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 16px 8px 40px;
+  overflow-x: auto;
+  box-sizing: border-box;
+}
+
+.unit02-zoom-scaler {
+  transform-origin: top center;
+  transition: transform 0.15s ease-out;
+  display: inline-block;
+}
+
+/* --------------------------------------------------------------------------
+   A4 LANDSCAPE SHEET: 4-ROW VERTICAL CSS GRID
+   -------------------------------------------------------------------------- */
+.unit02-landscape-sheet {
+  width: 297mm;
+  height: 204mm;
+  max-height: 206mm;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #0f172a;
+  padding: 2.5mm 3.5mm;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  border-radius: 4px;
+  
+  /* PURE CSS GRID LAYOUT */
+  display: grid;
+  grid-template-rows: auto 1fr auto auto; /* Row 1: Header, Row 2: Columns, Row 3: Traps, Row 4: Footer */
+  row-gap: 1.5mm;
+  overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   ROW 1: HEADER (~9mm)
+   -------------------------------------------------------------------------- */
+.unit02-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1.5px solid #059669;
+  padding-bottom: 1mm;
+  box-sizing: border-box;
+}
+
+.unit02-header-title-box {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.unit02-header-title {
+  font-size: 11pt;
+  font-weight: 800;
+  color: #047857;
+  margin: 0;
+  line-height: 1;
+}
+
+.unit02-header-title-ar {
+  font-size: 9.2pt;
+  font-weight: 700;
+  color: #1e293b;
+  font-family: 'Cairo', sans-serif;
+  line-height: 1;
+}
+
+.unit02-header-subtitle {
+  font-size: 6.8pt;
+  color: #64748b;
+  margin: 0.5mm 0 0;
+  line-height: 1;
+  font-family: 'Outfit', 'Cairo', sans-serif;
+}
+
+.unit02-header-badge {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  padding: 1.5px 6px;
+  border-radius: 4px;
+  font-size: 6.8pt;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   ROW 2: THREE COLUMNS GRID (Occupies available 1fr, ~160mm)
+   -------------------------------------------------------------------------- */
+.unit02-columns-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 3mm;
+  height: 100%;
+  min-height: 0; /* Prevents overflow blowout */
+  box-sizing: border-box;
+}
+
+.unit02-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 3px;
+  padding: 1.5mm 2mm;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Column Header */
+.unit02-col-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1.5px solid #059669;
+  padding-bottom: 0.8mm;
+  margin-bottom: 1mm;
+}
+
+.unit02-col-badge {
+  background: #047857;
+  color: #ffffff;
+  font-size: 6.5pt;
+  font-weight: 800;
+  padding: 1px 4px;
+  border-radius: 3px;
+  line-height: 1;
+}
+
+.unit02-col-title-wrap {
+  flex: 1;
+  margin: 0 4px;
+}
+
+.unit02-col-title-en {
+  font-size: 8.4pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.unit02-col-title-ar {
+  font-size: 7.4pt;
+  font-weight: 700;
+  color: #047857;
+  font-family: 'Cairo', sans-serif;
+  line-height: 1.1;
+  margin: 0;
+}
+
+/* Educational Cards */
+.unit02-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 3px;
+  padding: 1mm 1.5mm;
+  margin-bottom: 1mm;
+  box-sizing: border-box;
+}
+
+.unit02-card:last-child {
+  margin-bottom: 0;
+}
+
+.unit02-card-title-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.8mm;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 0.4mm;
+}
+
+.unit02-card-title {
+  font-size: 7.8pt;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1;
+}
+
+.unit02-card-title-ar {
+  font-size: 7pt;
+  font-weight: 700;
+  color: #047857;
+  font-family: 'Cairo', sans-serif;
+  line-height: 1;
+}
+
+/* Compact Tables */
+.compact-summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.2pt;
+  line-height: 1.15;
+}
+
+.compact-summary-table th {
+  background: #f1f5f9;
+  color: #334155;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.6mm 1mm;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.compact-summary-table td {
+  padding: 0.55mm 1mm;
+  border-bottom: 1px solid #f8fafc;
+  vertical-align: top;
+}
+
+.compact-summary-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Visual 1: TLS Handshake Flow (4 stages) */
+.tls-flow-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1mm;
+  background: #f0fdf4;
+  border: 1px solid #a7f3d0;
+  border-radius: 3px;
+  padding: 1mm;
+}
+
+.tls-step-pill {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 2px;
+  padding: 0.8mm 1mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tls-step-header {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 0.3mm;
+}
+
+.tls-step-num {
+  background: #047857;
+  color: #ffffff;
+  font-size: 6pt;
+  font-weight: 800;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.tls-step-name {
+  font-size: 6.8pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.tls-step-desc {
+  font-size: 6.2pt;
+  color: #475569;
+  line-height: 1.1;
+}
+
+/* Visual 2: Network Topology Flow */
+.topology-flow-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f0fdf4;
+  border: 1px solid #a7f3d0;
+  border-radius: 3px;
+  padding: 1mm 1.5mm;
+  gap: 1mm;
+}
+
+.topo-node {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 2px;
+  padding: 0.8mm 1mm;
+  text-align: center;
+  flex: 1;
+}
+
+.topo-node.highlight-dmz {
+  border-color: #059669;
+  background: #ecfdf5;
+}
+
+.topo-node-name {
+  font-size: 6.9pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.topo-node-ar {
+  font-size: 6.2pt;
+  color: #047857;
+  font-family: 'Cairo', sans-serif;
+  line-height: 1;
+}
+
+.topo-arrow {
+  color: #059669;
+  font-size: 7pt;
+  font-weight: 800;
+}
+
+/* Visual 3: Six Stages Sequence Ribbon */
+.six-stages-ribbon {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1mm;
+  background: #f0fdf4;
+  border: 1px solid #a7f3d0;
+  border-radius: 3px;
+  padding: 1mm 0.8mm;
+}
+
+.stage-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 2px;
+  padding: 0.8mm 0.5mm;
+  text-align: center;
+}
+
+.stage-num-badge {
+  background: #047857;
+  color: #ffffff;
+  font-size: 6pt;
+  font-weight: 800;
+  border-radius: 50%;
+  width: 11px;
+  height: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.3mm;
+}
+
+.stage-name-en {
+  font-size: 6.6pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+  margin-bottom: 0.3mm;
+}
+
+.stage-name-ar {
+  font-size: 6pt;
+  font-weight: 700;
+  color: #047857;
+  font-family: 'Cairo', sans-serif;
+  line-height: 1;
+}
+
+/* Visual 4: Risk Matrix & Formula Layout */
+.risk-matrix-layout {
+  display: flex;
+  align-items: stretch;
+  gap: 1.5mm;
+}
+
+.risk-formula-box {
+  flex: 1.2;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 2px;
+  padding: 1mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.risk-formula-title {
+  font-size: 7.2pt;
+  font-weight: 800;
+  color: #047857;
+  margin: 0 0 0.5mm 0;
+  line-height: 1;
+}
+
+.risk-formula-text {
+  font-size: 6.8pt;
+  color: #1e293b;
+  line-height: 1.15;
+}
+
+.risk-matrix-grid {
+  flex: 1.1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #cbd5e1;
+  border: 1px solid #94a3b8;
+  border-radius: 2px;
+  padding: 1px;
+}
+
+.risk-matrix-cell {
+  padding: 1mm 0.5mm;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.risk-cell-text {
+  font-size: 6.2pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+/* --------------------------------------------------------------------------
+   ROW 3: BOTTOM BAR — EXAM TRAPS (~13mm)
+   -------------------------------------------------------------------------- */
+.unit02-bottom-traps-bar {
+  background: #fffbeb;
+  border: 1.5px solid #f59e0b;
+  border-radius: 3px;
+  padding: 1mm 2mm;
+  box-sizing: border-box;
+}
+
+.traps-bar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.8mm;
+}
+
+.traps-bar-title {
+  font-size: 7.4pt;
+  font-weight: 800;
+  color: #b45309;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  line-height: 1;
+}
+
+.traps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5mm;
+}
+
+.trap-item {
+  background: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 2px;
+  padding: 0.8mm 1.2mm;
+}
+
+.trap-item-title {
+  font-size: 6.9pt;
+  font-weight: 800;
+  color: #c2410c;
+  line-height: 1.1;
+  margin-bottom: 0.3mm;
+}
+
+.trap-item-desc {
+  font-size: 6.4pt;
+  color: #334155;
+  line-height: 1.15;
+}
+
+/* --------------------------------------------------------------------------
+   ROW 4: FOOTER (~4.5mm)
+   -------------------------------------------------------------------------- */
+.unit02-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 0.8mm;
+  box-sizing: border-box;
+  font-size: 6.4pt;
+  color: #64748b;
+  line-height: 1;
+}
+
+/* --------------------------------------------------------------------------
+   PRINT STYLES: STRICT SINGLE A4 LANDSCAPE PAGE
+   -------------------------------------------------------------------------- */
+@page {
+  size: A4 landscape;
+  margin: 0mm;
+}
+
+@page landscape-sheet {
+  size: A4 landscape;
+  margin: 0mm;
+}
+
+@media print {
+  .screen-only,
+  .screen-only-controls,
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body,
+  body.unit02-landscape-active {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 297mm !important;
+    max-width: 297mm !important;
+    height: 210mm !important;
+    max-height: 210mm !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .unit02-summary-page {
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: auto !important;
+    height: 210mm !important;
+    max-height: 210mm !important;
+    width: 297mm !important;
+    max-width: 297mm !important;
+  }
+
+  .unit02-zoom-viewport,
+  .unit02-zoom-scaler {
+    transform: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    display: block !important;
+    width: 297mm !important;
+    max-width: 297mm !important;
+  }
+
+  .unit02-landscape-sheet {
+    page: landscape-sheet !important;
+    width: 297mm !important;
+    height: 204mm !important;
+    max-height: 206mm !important;
+    margin: 0 auto !important;
+    padding: 2.5mm 3.5mm !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+    display: grid !important;
+    grid-template-rows: auto 1fr auto auto !important;
+    row-gap: 1.5mm !important;
+  }
+}

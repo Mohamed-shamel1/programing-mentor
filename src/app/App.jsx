@@ -8,6 +8,8 @@ import MasteryPedagogyPage from '../components/educational/frontmatter/MasteryPe
 import LessonRenderer from '../renderer/LessonRenderer.jsx';
 import LessonMasterCheatSheet from '../components/educational/LessonMasterCheatSheet.jsx';
 import UnitMasterSummaryLandscape from '../components/educational/UnitMasterSummaryLandscape.jsx';
+import Unit02MasterSummaryLandscape from '../components/educational/Unit02MasterSummaryLandscape.jsx';
+import MinistryAssessmentPortal from '../components/educational/ministryAssessments/MinistryAssessmentPortal.jsx';
 import LessonExamPage from '../components/educational/exam/LessonExamPage.jsx';
 import InstructorHeader from '../components/layout/InstructorHeader.jsx';
 import LessonPager from '../components/layout/LessonPager.jsx';
@@ -54,6 +56,8 @@ function AppContent() {
     if (typeof window !== 'undefined') {
       const hash = window.location.hash;
       if (hash === '#unit-summary' || hash === '#unit-01-summary' || hash === '#summary') return VIEWS.UNIT_01_MASTER_SUMMARY;
+      if (hash === '#unit-02-summary' || hash === '#unit-2-summary' || hash === '#summary-2' || hash === '#cybersecurity-summary') return VIEWS.UNIT_02_MASTER_SUMMARY;
+      if (hash === '#unit-02-assessments' || hash === '#ministry-unit-2' || hash === '#assessments-2') return VIEWS.UNIT_02_MINISTRY_ASSESSMENTS;
       if (hash === '#booklet-2-3' || hash === '#print-2-3') return VIEWS.LESSON_2_3_BOOKLET;
       if (hash === '#lesson-2-3' || hash === '#lesson23') return VIEWS.LESSON_2_3_PAGE1;
       if (hash === '#booklet-2-2' || hash === '#print-2-2') return VIEWS.LESSON_2_2_BOOKLET;
@@ -64,6 +68,7 @@ function AppContent() {
     return VIEWS.CURRICULUM_COVER;
   });
   const { language, t } = useLanguage();
+  const [ministryAssessmentsSavedState, setMinistryAssessmentsSavedState] = useState(null);
 
   // Standalone Student Exam Mode triggered by hash #exam-1-1 or #exam-1-2 or query param
   const [isStandaloneExam, setIsStandaloneExam] = useState(() => {
@@ -84,6 +89,21 @@ function AppContent() {
         window.location.hash === '#summary'
       ) {
         setCurrentView(VIEWS.UNIT_01_MASTER_SUMMARY);
+      }
+      if (
+        window.location.hash === '#unit-02-summary' ||
+        window.location.hash === '#unit-2-summary' ||
+        window.location.hash === '#summary-2' ||
+        window.location.hash === '#cybersecurity-summary'
+      ) {
+        setCurrentView(VIEWS.UNIT_02_MASTER_SUMMARY);
+      }
+      if (
+        window.location.hash === '#unit-02-assessments' ||
+        window.location.hash === '#ministry-unit-2' ||
+        window.location.hash === '#assessments-2'
+      ) {
+        setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS);
       }
       const isExam =
         window.location.hash.startsWith('#exam') ||
@@ -210,6 +230,10 @@ function AppContent() {
       ? 'FRONT_MATTER'
       : currentView === VIEWS.UNIT_01_MASTER_SUMMARY
       ? 'UNIT_SUMMARY'
+      : currentView === VIEWS.UNIT_02_MASTER_SUMMARY
+      ? 'UNIT_02_SUMMARY'
+      : currentView === VIEWS.UNIT_02_MINISTRY_ASSESSMENTS
+      ? 'MINISTRY_ASSESSMENTS'
       : 'LESSON';
 
   const [currentLessonPageId, setCurrentLessonPageId] = useState('page-00');
@@ -334,6 +358,16 @@ function AppContent() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const handleSelectUnit02Summary = () => {
+    setCurrentView(VIEWS.UNIT_02_MASTER_SUMMARY);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleSelectMinistryAssessments = () => {
+    setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const handleSelectLesson = (lessonId) => {
     const targetLessonId = lessonId || 'lesson-1-1';
     setSelectedLessonId(targetLessonId);
@@ -419,6 +453,33 @@ function AppContent() {
       case VIEWS.UNIT_01_MASTER_SUMMARY:
         return (
           <UnitMasterSummaryLandscape onBack={() => setCurrentView(VIEWS.HOME)} />
+        );
+
+      case VIEWS.UNIT_02_MASTER_SUMMARY:
+        return (
+          <Unit02MasterSummaryLandscape
+            onBack={() => {
+              if (ministryAssessmentsSavedState) {
+                setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS);
+              } else {
+                setCurrentView(VIEWS.HOME);
+              }
+            }}
+            onGoToAssessments={() => setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS)}
+            returnToAssessmentsActive={Boolean(ministryAssessmentsSavedState)}
+          />
+        );
+
+      case VIEWS.UNIT_02_MINISTRY_ASSESSMENTS:
+        return (
+          <MinistryAssessmentPortal
+            initialState={ministryAssessmentsSavedState}
+            onBackToApp={() => setCurrentView(VIEWS.HOME)}
+            onNavigateToRevisionSheet={(currentState) => {
+              setMinistryAssessmentsSavedState(currentState);
+              setCurrentView(VIEWS.UNIT_02_MASTER_SUMMARY);
+            }}
+          />
         );
 
       // Front Matter Pages (Continuous Document Feed)
@@ -1103,6 +1164,8 @@ function AppContent() {
         onSelectFrontMatter={handleSelectFrontMatter}
         onSelectLesson={handleSelectLesson}
         onSelectUnitSummary={handleSelectUnitSummary}
+        onSelectUnit02Summary={handleSelectUnit02Summary}
+        onSelectMinistryAssessments={handleSelectMinistryAssessments}
       />
 
       {/* Contextual Tier 2: Dedicated Lesson Pager when inside a lesson */}

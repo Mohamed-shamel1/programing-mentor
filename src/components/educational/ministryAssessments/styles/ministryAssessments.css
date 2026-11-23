@@ -1,0 +1,978 @@
+/* ==========================================================================
+   Ministry Assessments — Teacher Classroom Presentation Mode
+   Styles for big screens, smartboards, and projectors (1080p / 768p)
+   ========================================================================== */
+
+.ministry-portal-container {
+  min-height: 100vh;
+  background-color: var(--color-navy-950, #091322);
+  color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   Top Header Bar
+   ========================================================================== */
+.ministry-portal-header {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-navy-800, #1e293b);
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.ministry-header-left,
+.ministry-header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ministry-header-center {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  justify-content: center;
+}
+
+.ministry-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+  user-select: none;
+}
+
+.ministry-btn:focus-visible {
+  outline: 2px solid var(--color-emerald-500, #10b981);
+  outline-offset: 2px;
+}
+
+.ministry-btn-back {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  border-color: #334155;
+}
+
+.ministry-btn-back:hover {
+  background-color: #334155;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.ministry-btn-concept {
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  color: #ffffff;
+  border-color: #38bdf8;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.35);
+}
+
+.ministry-btn-concept:hover {
+  background: linear-gradient(135deg, #0369a1 0%, #075985 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.5);
+}
+
+.ministry-btn-fullscreen {
+  background-color: #1e293b;
+  color: #94a3b8;
+  border-color: #334155;
+}
+
+.ministry-btn-fullscreen:hover,
+.ministry-btn-fullscreen.active {
+  background-color: #334155;
+  color: #38bdf8;
+  border-color: #38bdf8;
+}
+
+/* Breadcrumb Badges */
+.ministry-breadcrumb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(30, 41, 59, 0.8);
+  border: 1px solid #334155;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.ministry-breadcrumb-pill .crumb-sep {
+  color: #64748b;
+  font-weight: 300;
+}
+
+.ministry-breadcrumb-pill .crumb-active {
+  color: #38bdf8;
+  font-weight: 700;
+}
+
+/* Question Counter Badge */
+.ministry-counter-pill {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 1px solid #475569;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fbbf24;
+  letter-spacing: 0.5px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* Filter Buttons */
+.ministry-filter-group {
+  display: inline-flex;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.ministry-filter-btn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.ministry-filter-btn:hover {
+  color: #f1f5f9;
+}
+
+.ministry-filter-btn.active {
+  background-color: #38bdf8;
+  color: #091322;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(56, 189, 248, 0.3);
+}
+
+/* ==========================================================================
+   Assessment Selector Screen
+   ========================================================================== */
+.selector-view-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+.selector-hero {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.selector-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34d399;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border-radius: 9999px;
+  margin-bottom: 16px;
+}
+
+.selector-hero-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.5px;
+}
+
+.selector-hero-subtitle {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Selector Steps Card */
+.selector-card {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  margin-bottom: 28px;
+}
+
+.selector-step-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 16px;
+}
+
+.step-num-badge {
+  width: 28px;
+  height: 28px;
+  background-color: #0284c7;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+/* Lesson Selector Grid */
+.lesson-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.lesson-picker-card {
+  background-color: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  padding: 18px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.lesson-picker-card:hover {
+  border-color: #0284c7;
+  transform: translateY(-2px);
+  background-color: #273549;
+}
+
+.lesson-picker-card.selected {
+  border-color: #38bdf8;
+  background: linear-gradient(135deg, rgba(2, 132, 199, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%);
+  box-shadow: 0 0 0 1px #38bdf8, 0 4px 16px rgba(56, 189, 248, 0.2);
+}
+
+.lesson-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.lesson-code-badge {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #38bdf8;
+  background-color: rgba(56, 189, 248, 0.1);
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.lesson-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+}
+
+.lesson-card-sub {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Assessment Types Grid */
+.assessment-type-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.assessment-type-card {
+  background-color: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.assessment-type-card:hover {
+  border-color: #10b981;
+  background-color: #273549;
+}
+
+.assessment-type-card.selected {
+  border-color: #10b981;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%);
+  box-shadow: 0 0 0 1px #10b981, 0 4px 16px rgba(16, 185, 129, 0.2);
+}
+
+.assessment-type-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 8px 0 4px 0;
+}
+
+.assessment-type-sub {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+/* Models / Periods Grid */
+.models-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.model-picker-card {
+  background-color: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.model-picker-card:hover {
+  border-color: #f59e0b;
+  background-color: #273549;
+}
+
+.model-picker-card.selected {
+  border-color: #f59e0b;
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%);
+  box-shadow: 0 0 0 1px #f59e0b, 0 4px 16px rgba(245, 158, 11, 0.2);
+}
+
+.model-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+}
+
+.model-card-meta {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Start Classroom Session Button */
+.selector-launch-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid #1e293b;
+}
+
+.launch-summary-text {
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+.launch-summary-text strong {
+  color: #38bdf8;
+}
+
+.ministry-btn-launch {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border-color: #34d399;
+  font-size: 1.15rem;
+  padding: 12px 32px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.4);
+}
+
+.ministry-btn-launch:hover {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.55);
+}
+
+/* ==========================================================================
+   Interactive Question Stage (One Question View)
+   ========================================================================== */
+.stage-view-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1300px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 24px 28px 24px;
+}
+
+.question-stage-card {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 32px 36px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Question Header Meta */
+.question-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.question-kind-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.question-kind-badge.essay {
+  background-color: rgba(14, 165, 233, 0.15);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.question-kind-badge.mcq {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.source-page-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  background-color: #1e293b;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+}
+
+/* Question Text & Typography */
+.question-prompt-box {
+  margin-bottom: 24px;
+}
+
+.question-prompt-en {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.5;
+  margin: 0 0 14px 0;
+  direction: ltr;
+  text-align: left;
+}
+
+.action-verb-pill {
+  display: inline-block;
+  background-color: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Translation Box */
+.translation-toggle-bar {
+  margin-bottom: 14px;
+}
+
+.ministry-btn-toggle {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  border-color: #334155;
+  font-size: 0.9rem;
+}
+
+.ministry-btn-toggle:hover {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+.ministry-btn-toggle.active {
+  background-color: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.question-translation-box {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.7) 100%);
+  border: 1px dashed #475569;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  font-size: 1.15rem;
+  color: #93c5fd;
+  line-height: 1.6;
+  direction: rtl;
+  text-align: right;
+  animation: fadeIn 0.2s ease;
+}
+
+/* ==========================================================================
+   MCQ Options View
+   ========================================================================== */
+.mcq-options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.mcq-option-card {
+  background-color: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.mcq-option-letter {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #334155;
+  color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.mcq-option-content {
+  flex: 1;
+}
+
+.mcq-option-text-en {
+  font-size: 1.15rem;
+  color: #f8fafc;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  direction: ltr;
+  text-align: left;
+}
+
+.mcq-option-text-ar {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  line-height: 1.4;
+  direction: rtl;
+  text-align: right;
+}
+
+/* Correct Option State (Revealed) */
+.mcq-option-card.correct-revealed {
+  border-color: #10b981;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(15, 23, 42, 0.9) 100%);
+  box-shadow: 0 0 0 1px #10b981, 0 4px 18px rgba(16, 185, 129, 0.25);
+}
+
+.mcq-option-card.correct-revealed .mcq-option-letter {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.mcq-option-card.incorrect-revealed {
+  opacity: 0.6;
+}
+
+/* MCQ Explanation Box */
+.mcq-explanation-box {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-top: 20px;
+  animation: fadeIn 0.25s ease;
+}
+
+.mcq-explanation-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #34d399;
+  margin: 0 0 10px 0;
+}
+
+.mcq-explanation-body-ar {
+  font-size: 1.05rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  direction: rtl;
+  text-align: right;
+}
+
+.mcq-explanation-body-en {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  line-height: 1.5;
+  direction: ltr;
+  text-align: left;
+}
+
+.distractor-note {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(16, 185, 129, 0.2);
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+/* ==========================================================================
+   Essay Action Buttons & Answer Boxes
+   ========================================================================== */
+.essay-actions-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.ministry-btn-keywords {
+  background: linear-gradient(135deg, #475569 0%, #334155 100%);
+  color: #fbbf24;
+  border-color: #64748b;
+  font-size: 1rem;
+}
+
+.ministry-btn-keywords:hover {
+  background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+  color: #fef3c7;
+}
+
+.ministry-btn-keywords.active {
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  color: #ffffff;
+  border-color: #f59e0b;
+}
+
+.ministry-btn-answer {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border-color: #34d399;
+  font-size: 1.05rem;
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.35);
+}
+
+.ministry-btn-answer:hover {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.5);
+}
+
+.ministry-btn-answer.active {
+  background: linear-gradient(135deg, #047857 0%, #064e3b 100%);
+  border-color: #10b981;
+}
+
+/* Keywords Tags Cloud */
+.keywords-card {
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  animation: fadeIn 0.2s ease;
+}
+
+.keywords-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fbbf24;
+  margin: 0 0 12px 0;
+}
+
+.keywords-pills-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keyword-pill {
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  color: #fef08a;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Suggested Model Answer Card */
+.model-answer-card {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.85) 100%);
+  border: 1px solid #38bdf8;
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-top: 10px;
+  box-shadow: 0 6px 25px rgba(56, 189, 248, 0.15);
+  animation: fadeIn 0.25s ease;
+}
+
+.model-answer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.model-answer-text-en {
+  font-size: 1.25rem;
+  color: #ffffff;
+  line-height: 1.6;
+  direction: ltr;
+  text-align: left;
+  margin-bottom: 18px;
+  background-color: rgba(15, 23, 42, 0.5);
+  padding: 16px 20px;
+  border-radius: 10px;
+  border-left: 4px solid #38bdf8;
+}
+
+.model-answer-box-ar {
+  border-top: 1px solid #334155;
+  padding-top: 16px;
+}
+
+.model-answer-ar-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #94a3b8;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.model-answer-text-ar {
+  font-size: 1.1rem;
+  color: #e2e8f0;
+  line-height: 1.65;
+  direction: rtl;
+  text-align: right;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Bottom Navigation Bar
+   ========================================================================== */
+.stage-navigation-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #1e293b;
+}
+
+.ministry-btn-nav {
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+}
+
+.ministry-btn-nav:hover:not(:disabled) {
+  background-color: #334155;
+  border-color: #64748b;
+  transform: translateY(-1px);
+}
+
+.ministry-btn-nav:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.ministry-btn-nav.primary {
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.ministry-btn-nav.primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0369a1 0%, #075985 100%);
+}
+
+/* Dots Tracker */
+.stage-dots-tracker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.stage-dot-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stage-dot-btn:hover {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+.stage-dot-btn.active {
+  background-color: #38bdf8;
+  color: #091322;
+  border-color: #38bdf8;
+  font-weight: 800;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+}
+
+/* Keyboard Hints Pill */
+.keyboard-hints-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 12px;
+  justify-content: center;
+}
+
+.keyboard-hint-item kbd {
+  background-color: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  padding: 2px 6px;
+  color: #94a3b8;
+  font-family: inherit;
+  font-size: 0.75rem;
+}
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .question-prompt-en {
+    font-size: 1.25rem;
+  }
+  .model-answer-text-en {
+    font-size: 1.1rem;
+  }
+  .selector-hero-title {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ministry-portal-header {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 12px 16px;
+  }
+  .ministry-header-center {
+    order: 3;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .stage-view-container {
+    padding: 12px;
+  }
+  .question-stage-card {
+    padding: 20px 16px;
+  }
+  .question-prompt-en {
+    font-size: 1.15rem;
+  }
+}

@@ -123,6 +123,42 @@ export default function HomePage({ onNavigate }) {
                 </button>
                 <button
                   type="button"
+                  onClick={() => onNavigate(VIEWS.UNIT_02_MASTER_SUMMARY)}
+                  style={{
+                    backgroundColor: 'var(--color-navy-900, #0f172a)',
+                    color: '#34d399',
+                    border: '1px solid #059669',
+                    padding: '8px 16px',
+                    borderRadius: 'var(--radius-xs)',
+                    fontFamily: 'var(--font-heading)',
+                    fontSize: 'var(--font-size-sm)',
+                    fontWeight: 'bold',
+                    cursor: 'pointer',
+                    boxShadow: '0 2px 8px rgba(5, 150, 105, 0.25)',
+                  }}
+                >
+                  {language === 'en' ? 'Unit 2 Master Revision (A4)' : 'مراجعة الوحدة الثانية الشاملة (A4)'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onNavigate(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS)}
+                  style={{
+                    backgroundColor: 'var(--color-navy-900, #0f172a)',
+                    color: '#38bdf8',
+                    border: '1px solid #0284c7',
+                    padding: '8px 16px',
+                    borderRadius: 'var(--radius-xs)',
+                    fontFamily: 'var(--font-heading)',
+                    fontSize: 'var(--font-size-sm)',
+                    fontWeight: 'bold',
+                    cursor: 'pointer',
+                    boxShadow: '0 2px 8px rgba(2, 132, 199, 0.25)',
+                  }}
+                >
+                  {language === 'en' ? 'Ministry Assessments (Teacher Mode)' : 'تقييمات الوزارة التفاعلية (وضع المعلم)'}
+                </button>
+                <button
+                  type="button"
                   onClick={() => onNavigate(VIEWS.LESSON_1_1_CHEAT_SHEET)}
                   style={{
                     backgroundColor: 'var(--color-amber-600)',
