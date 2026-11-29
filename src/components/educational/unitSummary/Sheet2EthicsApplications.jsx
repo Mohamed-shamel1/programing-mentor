@@ -19,7 +19,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
         maxHeight: '830px',
         backgroundColor: '#ffffff',
         color: '#0f172a',
-        padding: '8px 12px',
+        padding: '5px 10px',
         borderRadius: '8px',
         boxShadow: '0 12px 40px rgba(0,0,0,0.45)',
         display: 'flex',
@@ -46,12 +46,12 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
         </div>
 
         {/* 4-COLUMN LANDSCAPE FLYER GRID */}
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '7px', flex: 1, minHeight: 0, marginTop: '2px', marginBottom: '5px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '5px', flex: 1, minHeight: 0, marginTop: '1px', marginBottom: '3px' }}>
 
           {/* --------------------------------------------------------- */}
           {/* COLUMN 1: مجالات الذكاء الاصطناعي اليومية والصناعية (1-3)    */}
           {/* --------------------------------------------------------- */}
-          <div style={{ border: '1.5px solid #a7f3d0', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '5px', boxSizing: 'border-box' }}>
+          <div style={{ border: '1.5px solid #a7f3d0', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '3.5px', boxSizing: 'border-box' }}>
             
             {/* Top Header */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '2px solid #059669', paddingBottom: '3px' }}>
@@ -65,7 +65,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 1: 4 Daily Life Services (Interactive Hooks & Keywords & Famous Exam Apps) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #bbf7d0', borderRadius: '4px', padding: '5px 7px', fontSize: '8.3px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #bbf7d0', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.3px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#0f766e', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '9.0px', borderBottom: '1px solid #f0fdf4', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="smartphone" size={13} style={{ color: '#0d9488' }} />
@@ -145,7 +145,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 2: 4 Vital & Industrial Applied Sectors */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '4px', padding: '5px 7px', fontSize: '8.3px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.3px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#047857', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '9.0px', borderBottom: '1px solid #f8fafc', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="factory" size={13} style={{ color: '#059669' }} />
@@ -156,11 +156,11 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
               <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5px', color: '#1e293b' }}>
                 {/* 5. Healthcare */}
                 <div>
-                  <strong style={{ color: '#dc2626', fontSize: '8.5px' }}>5. {isEn ? 'Healthcare [Medical Vision]: ' : 'الرعاية الصحية [رؤية طبية]: '}</strong>
+                  <strong style={{ color: '#dc2626', fontSize: '8.4px' }}>5. {isEn ? 'Healthcare [Image Diagnosis]: ' : 'الرعاية الصحية [تشخيص الصور]: '}</strong>
                   {isEn ? (
-                    <span>Analyzing <strong style={{ color: '#b91c1c' }}>X-ray & MRI Scans</strong> for disease/tumor signs; AI is <strong style={{ color: '#b91c1c', backgroundColor: '#fef2f2', padding: '0 2px' }}>Strictly Assistive</strong>; Final clinical diagnosis & liability rests on the <strong style={{ color: '#1e293b', textDecoration: 'underline' }}>Human Doctor</strong>!</span>
+                    <span>Analyzing <strong style={{ color: '#b91c1c' }}>X-ray & CT scans</strong> for disease signs & drug discovery; AI is assistive—<strong style={{ color: '#1e293b' }}>Human Judgment</strong> by a licensed doctor is necessary to confirm important medical decisions.</span>
                   ) : (
-                    <span>الكشف عن الأمراض وتحليل <strong style={{ color: '#b91c1c' }}>صور الأشعة (X-Ray / MRI)</strong>؛ الـ AI <strong style={{ color: '#b91c1c', backgroundColor: '#fef2f2', padding: '0 2px' }}>أداة مساعدة فقط</strong>، والقرار النهائي والتشخيص <strong style={{ color: '#1e293b', textDecoration: 'underline' }}>يؤكده الطبيب البشري</strong>!</span>
+                    <span>الكشف عن الأمراض وتحليل <strong style={{ color: '#b91c1c' }}>صور الأشعة (X-Ray / CT)</strong> ودعم اكتشاف الأدوية؛ الـ AI أداة مساعدة، و<strong style={{ color: '#1e293b' }}>الحكم والتقدير البشري (Human Judgment)</strong> للطبيب ضروري لتأكيد القرارات الطبية المهمة.</span>
                   )}
                 </div>
 
@@ -197,7 +197,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 3: Hardware Difference: Quality Inspection vs Predictive Maintenance (سؤال 10، 12، 15) */}
-            <div style={{ backgroundColor: '#eff6ff', border: '1px solid #93c5fd', borderRadius: '4px', padding: '5px 7px', fontSize: '8.3px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#eff6ff', border: '1px solid #93c5fd', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.3px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#1e40af', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '8.9px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="precision_manufacturing" size={13} style={{ color: '#2563eb' }} />
@@ -239,7 +239,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 4: Official Exam Traps for Lesson 1-3 */}
-            <div style={{ backgroundColor: '#fef2f2', border: '1px solid #fca5a5', borderRadius: '4px', padding: '4.5px 7px', fontSize: '8.2px', color: '#7f1d1d', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#fef2f2', border: '1px solid #fca5a5', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.2px', color: '#7f1d1d', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#991b1b', marginBottom: '2px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '8.8px', borderBottom: '1px solid #fee2e2', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="warning" size={13} style={{ color: '#dc2626' }} />
@@ -280,7 +280,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
           {/* --------------------------------------------------------- */}
           {/* COLUMN 2: خصائص الذكاء الاصطناعي واحتياطات الاستخدام       */}
           {/* --------------------------------------------------------- */}
-          <div style={{ border: '1.5px solid #93c5fd', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '5px', boxSizing: 'border-box' }}>
+          <div style={{ border: '1.5px solid #93c5fd', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '3.5px', boxSizing: 'border-box' }}>
             
             {/* Top Header */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '2px solid #0284c7', paddingBottom: '3px' }}>
@@ -294,7 +294,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 1: What AI Excels At (The 3 Core Pillars) */}
-            <div style={{ backgroundColor: '#f0fdf4', border: '1px solid #86efac', borderRadius: '4px', padding: '5px 7px', fontSize: '8.4px', lineHeight: 1.44 }}>
+            <div style={{ backgroundColor: '#f0fdf4', border: '1px solid #86efac', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.4px', lineHeight: 1.28 }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', color: '#166534', fontWeight: 900, marginBottom: '3px', fontSize: '9.0px', borderBottom: '1px solid #dcfce7', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="check_circle" size={13} style={{ color: '#16a34a' }} />
@@ -310,7 +310,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 2: What Demands Caution & Oversight (The 7 Big Risks) */}
-            <div style={{ backgroundColor: '#fef2f2', border: '1px solid #fca5a5', borderRadius: '4px', padding: '5px 7px', fontSize: '8.2px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#fef2f2', border: '1px solid #fca5a5', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.2px', lineHeight: 1.28 }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', color: '#991b1b', fontWeight: 900, marginBottom: '3px', fontSize: '8.9px', borderBottom: '1px solid #fee2e2', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="security_update_warning" size={13} style={{ color: '#dc2626' }} />
@@ -330,7 +330,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 3: Crucial Golden Rule in Thanawya Exams */}
-            <div style={{ backgroundColor: '#fffbeb', border: '1px solid #fde68a', borderRadius: '4px', padding: '4px 7px', fontSize: '8.3px', color: '#92400e', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#fffbeb', border: '1px solid #fde68a', borderRadius: '4px', padding: '4px 7px', fontSize: '8.3px', color: '#92400e', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#b45309', marginBottom: '2px', display: 'flex', alignItems: 'center', gap: '4px', fontSize: '8.8px' }}>
                 <Icon name="stars" size={13} style={{ color: '#d97706' }} />
                 <span>{isEn ? 'Golden Rule in Thanawya Exams:' : 'القاعدة الذهبية الحاكمة في امتحانات الوزارة:'}</span>
@@ -343,7 +343,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 4: Human-in-the-Loop & Rare Diseases Scenarios */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #bfdbfe', borderRadius: '4px', padding: '4.5px 7px', fontSize: '8.3px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #bfdbfe', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.3px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#0369a1', marginBottom: '2px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '8.8px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="verified_user" size={13} style={{ color: '#0284c7' }} />
@@ -352,7 +352,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
                 <span style={{ fontSize: '7.2px', backgroundColor: '#e0f2fe', color: '#0284c7', padding: '1px 5px', borderRadius: '3px', fontWeight: 800 }}>{isEn ? 'Exam Q16' : 'سؤال 16 بالامتحان'}</span>
               </div>
               <div style={{ color: '#1e293b', display: 'flex', flexDirection: 'column', gap: '2px' }}>
-                <div>• <strong>{isEn ? 'Human-in-the-Loop:' : 'الرقابة البشرية (Human-in-the-Loop):'} </strong> {isEn ? 'In clinics and courts, AI is consultative; final decision and legal liability rest strictly on human doctors and judges.' : 'في التطبيقات الحيوية (المستشفيات، المحاكم)، الـ AI مستشار استئناسي؛ والقرار والمسؤولية تقع حصراً على الطبيب والقاضي البشري.'}</div>
+                <div>• <strong>{isEn ? 'Human Judgment in High-Stakes Decisions:' : 'الحكم البشري في القرارات الحيوية:'} </strong> {isEn ? 'In healthcare and critical domains, AI is an assistive tool; human judgment is necessary to review and confirm important decisions.' : 'في مجالات الرعاية الصحية والقرارات المصيرية، الـ AI أداة مساعدة؛ والتقدير والحكم البشري ضروري لمراجعة وتأكيد القرارات.'}</div>
                 <div>• <strong>{isEn ? 'Rare Diseases (Data Scarcity):' : 'معضلة الحالات النادرة (Data Scarcity):'} </strong> {isEn ? 'Data scarcity on rare conditions reduces AI accuracy, mandating human clinical review.' : 'ندرة بيانات الحالات النادرة تؤدي لانخفاض دقة النموذج الاحتمالي، مما يجعل الاعتماد والمراجعة الطبية البشرية إلزامية.'}</div>
               </div>
             </div>
@@ -362,7 +362,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
           {/* --------------------------------------------------------- */}
           {/* COLUMN 3: التحيز الخوارزمي والخصوصية وحل الصندوق الأسود (1-4)*/}
           {/* --------------------------------------------------------- */}
-          <div style={{ border: '1.5px solid #fed7aa', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '5px', boxSizing: 'border-box' }}>
+          <div style={{ border: '1.5px solid #fed7aa', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '3.5px', boxSizing: 'border-box' }}>
             
             {/* Top Header */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '2px solid #d97706', paddingBottom: '3px' }}>
@@ -376,7 +376,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 1: Algorithmic Bias Hub (Definition + 4 Sources + Speed Trap) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #fed7aa', borderRadius: '4px', padding: '5px 7px', fontSize: '8.4px', lineHeight: 1.45 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #fed7aa', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.4px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#b45309', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '9.0px', borderBottom: '1px solid #ffedd5', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="gavel" size={13} style={{ color: '#d97706' }} />
@@ -395,38 +395,38 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
                 )}
               </div>
 
-              {/* 4 Sources */}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5px', color: '#1e293b' }}>
+              {/* 4 Official Causes of Algorithmic Bias (Book p. 27) */}
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', color: '#1e293b', fontSize: '7.7px', lineHeight: 1.25 }}>
                 <div>
-                  <strong style={{ color: '#c2410c' }}>1. {isEn ? 'Data (Q2 & 3): ' : 'البيانات (سؤال 2 و 3): '}</strong>
+                  <strong style={{ color: '#c2410c' }}>1. {isEn ? 'Biased Historical Data: ' : 'بيانات تدريب تاريخية منحازة: '}</strong>
                   {isEn ? (
-                    <span><strong style={{ color: '#ea580c' }}>Lack of group data</strong> lowers accuracy and increases bias (face recognition); or repeats <strong style={{ color: '#ea580c' }}>past hiring bias</strong>.</span>
+                    <span>Data reflecting past human or societal discriminatory tendencies (e.g. repeating historical hiring discrimination).</span>
                   ) : (
-                    <span><strong style={{ color: '#ea580c' }}>قلة تمثيل الفئة</strong> تقلل الدقة وتزيد التحيز؛ أو تكرار <strong style={{ color: '#ea580c' }}>تمييز توظيف تاريخي سابق</strong>.</span>
+                    <span>بيانات تعكس نزعات تمييزية سابقة في المجتمع (مثل تكرار تحيز التوظيف التاريخي ضد فئات معينة).</span>
                   )}
                 </div>
                 <div>
-                  <strong style={{ color: '#dc2626' }}>2. {isEn ? 'Design (Proxy - Q4): ' : 'التصميم والمتغير البديل (سؤال 4): '}</strong>
+                  <strong style={{ color: '#ea580c' }}>2. {isEn ? 'Insufficient or Unrepresentative Data: ' : 'بيانات غير كافية أو غير ممثلة: '}</strong>
                   {isEn ? (
-                    <span>Using a <strong style={{ color: '#b91c1c' }}>Proxy Variable (e.g. Zip Code)</strong> that secretly correlates with a protected trait!</span>
+                    <span>Lack of training samples on certain demographic groups, directly degrading recognition accuracy for those groups.</span>
                   ) : (
-                    <span>استخدام <strong style={{ color: '#b91c1c' }}>متغير بديل (Proxy Variable كالرمز البريدي)</strong> ينوب خفية عن سمة محمية!</span>
+                    <span>قلة بيانات التدريب لسمات أو فئات معينة، مما يخفض دقة التعرف والتقييم لتلك الفئات (كالتعرف على الوجوه).</span>
                   )}
                 </div>
                 <div>
-                  <strong style={{ color: '#0369a1' }}>3. {isEn ? 'Usage (Q4): ' : 'طريقة الاستخدام (سؤال 4): '}</strong>
+                  <strong style={{ color: '#dc2626' }}>3. {isEn ? 'Inappropriate or Proxy Variables: ' : 'متغيرات غير مناسبة أو بديلة (Proxy): '}</strong>
                   {isEn ? (
-                    <span>Deploying the system for unverified tasks or blind trust without human review.</span>
+                    <span>Using apparently neutral variables (e.g. Zip Code) that indirectly correlate with protected attributes.</span>
                   ) : (
-                    <span>استخدام النظام لغير ما صُمم له أصلاً أو الاعتماد الأعمى دون مراجعة بشرية.</span>
+                    <span>استخدام متغيرات محايدة ظاهرياً (مثل الرمز البريدي Zip Code) تنوب بشكل غير مباشر عن سمة محمية.</span>
                   )}
                 </div>
                 <div>
-                  <strong style={{ color: '#4338ca' }}>4. {isEn ? 'Context (Q4): ' : 'السياق البشري والاجتماعي (سؤال 4): '}</strong>
+                  <strong style={{ color: '#4338ca' }}>4. {isEn ? 'Bias from Design Choices: ' : 'تحيز ناتج عن خيارات التصميم: '}</strong>
                   {isEn ? (
-                    <span>Applying the model in a differing cultural/social environment without local calibration.</span>
+                    <span>Biases introduced through developer design choices and the structure of the model itself.</span>
                   ) : (
-                    <span>تطبيق النموذج في بيئة ومجتمع مختلف دون معايرة تراعي الفروق الثقافية.</span>
+                    <span>تحيزات تدخل عبر خيارات التصميم التي يضعها المطورون وبنية النموذج نفسه أثناء البناء.</span>
                   )}
                 </div>
               </div>
@@ -443,7 +443,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 2: Privacy Issues in AI (Exam Q6, Q7, Q8) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #cbd5e1', borderRadius: '4px', padding: '5px 7px', fontSize: '8.4px', lineHeight: 1.45 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #cbd5e1', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.4px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#0f172a', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '9.0px', borderBottom: '1px solid #f1f5f9', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="lock" size={13} style={{ color: '#0284c7' }} />
@@ -480,7 +480,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 3: Black Box Problem vs Explainable AI (XAI) (Exam Q9 & Q10) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #bfdbfe', borderRadius: '4px', padding: '5px 7px', fontSize: '8.4px', lineHeight: 1.45 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #bfdbfe', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.4px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#1e40af', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '9.0px', borderBottom: '1px solid #eff6ff', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="visibility" size={13} style={{ color: '#2563eb' }} />
@@ -490,11 +490,19 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
               </div>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '3px', color: '#1e293b' }}>
                 <div>
-                  • <strong style={{ color: '#1e293b' }}>{isEn ? 'Black Box Problem (Q10): ' : 'معضلة الصندوق الأسود (سؤال 10): '}</strong>
+                  • <strong style={{ color: '#1e293b' }}>{isEn ? 'Black Box (Difficulty Understanding How): ' : 'الصندوق الأسود (صعوبة فهم الكيفية): '}</strong>
                   {isEn ? (
-                    <span>When decision logic is hidden and opaque, it is <strong style={{ color: '#dc2626' }}>hard to detect errors, bias, or assess fairness</strong>; strictly rejected in high-stakes decisions!</span>
+                    <span>Difficulty understanding how an AI decision was made (unclear internal reasoning process); hard to detect errors or verify fairness.</span>
                   ) : (
-                    <span>عندما تكون آلية اتخاذ القرار معتمة وغير واضحة، <strong style={{ color: '#dc2626' }}>يصعب اكتشاف الأخطاء أو التحيز أو التأكد من عدالة القرار</strong>؛ ومرفوض تماماً بالقرارات المصيرية!</span>
+                    <span>صعوبة فهم كيف اتخذ الذكاء الاصطناعي القرار (غموض مسار التفكير الداخلي)؛ مما يصعب كشف الأخطاء أو التحقق من العدالة.</span>
+                  )}
+                </div>
+                <div>
+                  • <strong style={{ color: '#b45309' }}>{isEn ? 'Hallucination (Incorrect Information): ' : 'الهلوسة (توليد معلومات غير صحيحة): '}</strong>
+                  {isEn ? (
+                    <span>AI-generated incorrect or unsupported information that appears convincing and plausible.</span>
+                  ) : (
+                    <span>توليد معلومات غير صحيحة أو غير مدعومة بأدلة تبدو مقنعة ومنطقية ظاهرياً للمستخدم.</span>
                   )}
                 </div>
                 <div>
@@ -517,7 +525,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
           {/* --------------------------------------------------------- */}
           {/* COLUMN 4: المبادئ الأربعة والمسؤولية والمساءلة (1-4)        */}
           {/* --------------------------------------------------------- */}
-          <div style={{ border: '1.5px solid #c7d2fe', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '5px', boxSizing: 'border-box' }}>
+          <div style={{ border: '1.5px solid #c7d2fe', borderRadius: '5px', padding: '5px 6px', backgroundColor: '#f8fafc', display: 'flex', flexDirection: 'column', gap: '3.5px', boxSizing: 'border-box' }}>
             
             {/* Top Header */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '2px solid #4338ca', paddingBottom: '3px' }}>
@@ -531,7 +539,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 1: The 4 Ethical Principles (Exam Q14 - Q18) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #c7d2fe', borderRadius: '4px', padding: '5px 7px', fontSize: '8.3px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #c7d2fe', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.3px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#312e81', marginBottom: '3px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '9.0px', borderBottom: '1px solid #e0e7ff', paddingBottom: '2px' }}>
                 <span>{isEn ? 'The 4 Core Ethical Principles:' : 'المبادئ الأساسية الأربعة لأخلاقيات AI:'}</span>
                 <span style={{ fontSize: '7.2px', backgroundColor: '#e0e7ff', color: '#3730a3', padding: '1px 5px', borderRadius: '3px', fontWeight: 800 }}>{isEn ? 'Exam Q14 - Q18' : 'أسئلة 14 إلى 18'}</span>
@@ -576,7 +584,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 2: Crucial Distinction: Responsibility vs Accountability vs XAI (Exam Q11, 12, 13) */}
-            <div style={{ backgroundColor: '#fffbeb', border: '1px solid #fde68a', borderRadius: '4px', padding: '4.5px 7px', fontSize: '8.3px', color: '#92400e', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#fffbeb', border: '1px solid #fde68a', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.3px', color: '#92400e', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#b45309', marginBottom: '2px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '8.8px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="gavel" size={12} style={{ color: '#d97706' }} />
@@ -586,12 +594,12 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
               </div>
               <div style={{ backgroundColor: '#ffffff', border: '1px solid #fef3c7', borderRadius: '3px', padding: '3px 6px', display: 'flex', flexDirection: 'column', gap: '2px' }}>
                 <div>
-                  • <strong style={{ color: '#0369a1' }}>{isEn ? 'Responsibility (Q11): ' : 'المسؤولية (سؤال 11): '}</strong>
-                  <span>{isEn ? 'Defines roles & duties: Developer, Operator, User (duty allocation).' : 'تحديد أدوار وواجبات الأطراف المرتبطة بالنظام (توزيع الواجبات والأدوار).'}</span>
+                  • <strong style={{ color: '#0369a1' }}>{isEn ? 'Responsibility: ' : 'المسؤولية (Responsibility): '}</strong>
+                  <span>{isEn ? 'Duties and roles assigned to developers, operators, and users.' : 'الواجبات والمهام الموزعة على المطورين والمشغلين والمستخدمين.'}</span>
                 </div>
                 <div>
-                  • <strong style={{ color: '#dc2626' }}>{isEn ? 'Accountability (Q12 & 13): ' : 'المساءلة (سؤال 12 و 13): '}</strong>
-                  <span>{isEn ? 'Determines WHO is legally blamed & pays for damages. (Q: Who is held responsible?).' : 'تحديد من يُحاسَب قانونياً ومالياً ويتحمل تبعات الخطأ (سؤال: من يُحاسَب على النتيجة؟).'}</span>
+                  • <strong style={{ color: '#dc2626' }}>{isEn ? 'Accountability: ' : 'المساءلة (Accountability): '}</strong>
+                  <span>{isEn ? 'Being answerable for decisions, actions, and consequences.' : 'الخضوع للمساءلة والمحاسبة عن القرارات والأفعال والنتائج المترتبة عليها.'}</span>
                 </div>
                 <div>
                   • <strong style={{ color: '#7c3aed' }}>{isEn ? 'Explainable AI (XAI): ' : 'الذكاء المفسر (XAI): '}</strong>
@@ -601,7 +609,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 3: Responsibility Distribution across 3 Roles (Exam Q11) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '4px', padding: '4.5px 7px', fontSize: '8.2px', lineHeight: 1.42 }}>
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '8.2px', lineHeight: 1.28 }}>
               <div style={{ fontWeight: 900, color: '#4338ca', marginBottom: '2px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '8.8px' }}>
                 <span>{isEn ? '3 Stakeholder Roles in Responsibility:' : 'توزيع المسؤولية بين الأطراف الثلاثة:'}</span>
                 <span style={{ fontSize: '7.0px', backgroundColor: '#e0e7ff', color: '#4338ca', padding: '1px 5px', borderRadius: '3px', fontWeight: 800 }}>{isEn ? 'Exam Q11' : 'سؤال 11'}</span>
@@ -618,7 +626,7 @@ export default function Sheet2EthicsApplications({ sheet2, data, isEn, isRTL, zo
             </div>
 
             {/* Card 4: Responsible AI Definition (Exam Q20) & Essay Lab */}
-            <div style={{ backgroundColor: '#0f172a', color: '#ffffff', borderRadius: '4px', padding: '4.5px 7px', display: 'flex', flexDirection: 'column', gap: '2.5px' }}>
+            <div style={{ backgroundColor: '#0f172a', color: '#ffffff', borderRadius: '4px', padding: '3.5px 5.5px', display: 'flex', flexDirection: 'column', gap: '2.5px' }}>
               <div style={{ fontSize: '8.8px', fontWeight: 900, color: '#38bdf8', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #334155', paddingBottom: '2px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                   <Icon name="assignment" size={13} style={{ color: '#38bdf8' }} />

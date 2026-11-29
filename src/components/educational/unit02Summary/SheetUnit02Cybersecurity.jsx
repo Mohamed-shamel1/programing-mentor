@@ -53,22 +53,39 @@ export default function SheetUnit02Cybersecurity() {
             </div>
           </div>
 
-          {/* Card 1: TLS Handshake Flow (Visual 1) */}
+          {/* Card 1: TLS Handshake & CA Trust Cycle (Visual 1) */}
           <div className="unit02-card">
             <div className="unit02-card-title-box">
               <h4 className="unit02-card-title">{lesson21.tlsHandshake.titleEn}</h4>
               <span className="unit02-card-title-ar">{lesson21.tlsHandshake.titleAr}</span>
             </div>
-            <div className="tls-flow-box">
+            
+            {/* 4-Step Structured Flow */}
+            <div className="tls-flow-grid">
               {lesson21.tlsHandshake.steps.map((st) => (
-                <div key={st.num} className="tls-step-pill">
-                  <div className="tls-step-header">
+                <div key={st.num} className="tls-step-card">
+                  <div className="tls-step-card-header">
                     <span className="tls-step-num">{st.num}</span>
                     <span className="tls-step-name">{st.nameEn}</span>
                   </div>
-                  <div className="tls-step-desc">{st.descEn}</div>
+                  <div className="tls-step-desc-en">{st.descEn}</div>
+                  <div className="tls-step-desc-ar">{st.descAr}</div>
                 </div>
               ))}
+            </div>
+
+            {/* Division of Roles Exam Rule */}
+            <div className="tls-roles-banner">
+              <div className="tls-roles-title">
+                <span>⚡</span>
+                <strong>{lesson21.tlsHandshake.divisionOfRoles.titleEn}</strong>
+              </div>
+              <div className="tls-roles-text-en">
+                {lesson21.tlsHandshake.divisionOfRoles.en}
+              </div>
+              <div className="tls-roles-text-ar">
+                {lesson21.tlsHandshake.divisionOfRoles.ar}
+              </div>
             </div>
           </div>
 
@@ -79,22 +96,16 @@ export default function SheetUnit02Cybersecurity() {
               <span className="unit02-card-title-ar">{lesson21.cryptoTable.titleAr}</span>
             </div>
             <table className="compact-summary-table">
-              <thead>
-                <tr>
-                  <th style={{ width: '38%' }}>Type / Keys</th>
-                  <th>Exam Definition & Role</th>
-                </tr>
-              </thead>
               <tbody>
                 {lesson21.cryptoTable.rows.map((r) => (
                   <tr key={r.typeEn}>
-                    <td>
-                      <div style={{ fontWeight: 800, color: '#047857' }}>{r.typeEn}</div>
-                      <div style={{ fontSize: '6.4pt', color: '#64748b' }}>{r.keysEn}</div>
+                    <td style={{ width: '34%' }}>
+                      <div style={{ fontWeight: 800, color: '#047857', fontSize: '6.8pt' }}>{r.typeEn}</div>
+                      <div style={{ fontSize: '6pt', color: '#64748b' }}>{r.keysEn}</div>
                     </td>
                     <td>
-                      <div style={{ color: '#0f172a' }}>{r.en}</div>
-                      <div style={{ fontSize: '6.4pt', color: '#475569', fontFamily: "'Cairo', sans-serif" }}>
+                      <div style={{ color: '#0f172a', fontSize: '6.7pt', lineHeight: 1.15 }}>{r.en}</div>
+                      <div style={{ fontSize: '6.1pt', color: '#475569', fontFamily: "'Cairo', sans-serif", lineHeight: 1.1 }}>
                         {r.ar}
                       </div>
                     </td>
@@ -111,22 +122,16 @@ export default function SheetUnit02Cybersecurity() {
               <span className="unit02-card-title-ar">{lesson21.certSigTable.titleAr}</span>
             </div>
             <table className="compact-summary-table">
-              <thead>
-                <tr>
-                  <th style={{ width: '38%' }}>Mechanism / Role</th>
-                  <th>Security Verification Role</th>
-                </tr>
-              </thead>
               <tbody>
                 {lesson21.certSigTable.rows.map((r) => (
                   <tr key={r.itemEn}>
-                    <td>
-                      <div style={{ fontWeight: 800, color: '#047857' }}>{r.itemEn}</div>
-                      <div style={{ fontSize: '6.4pt', color: '#64748b' }}>{r.roleEn}</div>
+                    <td style={{ width: '34%' }}>
+                      <div style={{ fontWeight: 800, color: '#047857', fontSize: '6.8pt' }}>{r.itemEn}</div>
+                      <div style={{ fontSize: '6pt', color: '#64748b' }}>{r.roleEn}</div>
                     </td>
                     <td>
-                      <div style={{ color: '#0f172a' }}>{r.en}</div>
-                      <div style={{ fontSize: '6.4pt', color: '#475569', fontFamily: "'Cairo', sans-serif" }}>
+                      <div style={{ color: '#0f172a', fontSize: '6.7pt', lineHeight: 1.15 }}>{r.en}</div>
+                      <div style={{ fontSize: '6.1pt', color: '#475569', fontFamily: "'Cairo', sans-serif", lineHeight: 1.1 }}>
                         {r.ar}
                       </div>
                     </td>

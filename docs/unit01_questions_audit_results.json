@@ -1,0 +1,2872 @@
+[
+  {
+    "id": "U1_L11_001",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the development of information technology from the 1940s to the 1960s,** highlighting its main uses during this period. ",
+    "required_concepts": [
+      "1940s-1960s Era",
+      "Mainframe / ENIAC / Transistor",
+      "Calculation & Military/Science"
+    ],
+    "existing_location": "Sheet 1 Col 1 (5 Eras Table - Row 1)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_002",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain what is meant by “Moore’s Law.” Is it a fixed physical law? Explain your answer.**   ",
+    "required_concepts": [
+      "Moore's Law",
+      "Approx doubling of transistors every 2 years",
+      "Empirical observation NOT physical law",
+      "Physical limits (heat, quantum tunneling)"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Moore Law Card & Chart)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_003",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following options represents the main technology or event associated** with the 1970s and 1980s?",
+    "required_concepts": [
+      "1970s-1980s Era",
+      "Personal Computers (PCs)",
+      "Spread to businesses and homes"
+    ],
+    "existing_location": "Sheet 1 Col 1 (5 Eras Table - Row 2)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_004",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the empirical observation that describes a historical trend in which the** number of transistors in integrated circuits approximately doubles every two years?",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_005",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention three social changes resulting from information technology.** ",
+    "required_concepts": [
+      "SNS",
+      "E-commerce",
+      "Remote Work",
+      "Online Learning",
+      "Cashless Payment"
+    ],
+    "existing_location": "Sheet 1 Col 1 / Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_006",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "What is meant by the term E-commerce? Explain your answer using two examples.**  ---      ",
+    "required_concepts": [
+      "E-commerce definition",
+      "Buying/selling online",
+      "Examples: Amazon, Noon, online shopping"
+    ],
+    "existing_location": "Sheet 1 Col 1 & 2",
+    "coverage": "Partial",
+    "missing_details": [
+      "Explicit mention of 2 distinct real-world E-commerce platform examples"
+    ],
+    "proposed_improvement": "Add explicit examples (Amazon, Noon) next to E-commerce definition."
+  },
+  {
+    "id": "U1_L11_007",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What term refers to a working style in which a person performs their tasks from** home or another remote location using the Internet?",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_008",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is meant by “Social Networking Service” (SNS)?**",
+    "required_concepts": [
+      "Social Networking Service (SNS)",
+      "Connecting and sharing posts online",
+      "Examples: Facebook, X"
+    ],
+    "existing_location": "Sheet 1 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_009",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how Edge Computing enhances security and speeds up decision-making in** autonomous driving technology without the need to send data to the cloud. ",
+    "required_concepts": [
+      "Autonomous Driving",
+      "Self-driving vehicles using AI, sensors, cameras, radar"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_010",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Briefly compare Augmented Reality (AR) and Virtual Reality (VR) in terms of their** definitions and how they work.   ",
+    "required_concepts": [
+      "AR vs VR",
+      "AR overlays digital info on real world",
+      "VR immerses user in entirely virtual digital environment"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_011",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which technology processes data directly on the device instead of sending it to** the cloud, in order to reduce delays in decision-making?",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_012",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following accurately describes Augmented Reality (AR)?**",
+    "required_concepts": [
+      "AR vs VR",
+      "AR overlays digital info on real world",
+      "VR immerses user in entirely virtual digital environment"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_013",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the principle behind a (qubit) in quantum computing and how it differs from a** classical bit. ",
+    "required_concepts": [
+      "Quantum Computing",
+      "Classical Bit (0 or 1) vs Qubit",
+      "Quantum Superposition (both 0 and 1 simultaneously)",
+      "Exponential computing power"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Quantum Computing box)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_014",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "How has the spread of cloud computing since the second decade of the 21st century** changed the way information technology resources are provided?   ",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_015",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What distinguishes a (qubit) from a classical bit in quantum computing?**",
+    "required_concepts": [
+      "Quantum Computing",
+      "Classical Bit (0 or 1) vs Qubit",
+      "Quantum Superposition (both 0 and 1 simultaneously)",
+      "Exponential computing power"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Quantum Computing box)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_016",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is meant by “Cashless Payment”?**",
+    "required_concepts": [
+      "Cashless Payment",
+      "Non-cash digital transactions",
+      "Credit cards, mobile wallets, QR codes"
+    ],
+    "existing_location": "Sheet 1 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_017",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the historical stages of information technology evolution from the emergence of** electronic computers in the 1940s through the 1960s, outlining the primary purpose of their use. ",
+    "required_concepts": [
+      "1940s-1960s Era",
+      "Mainframe / ENIAC / Transistor",
+      "Calculation & Military/Science"
+    ],
+    "existing_location": "Sheet 1 Col 1 (5 Eras Table - Row 1)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_018",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain Moore’s Law, describing what it refers to and the engineering and physical** challenges that face the continued miniaturization of circuit components. ",
+    "required_concepts": [
+      "Moore's Law",
+      "Approx doubling of transistors every 2 years",
+      "Empirical observation NOT physical law",
+      "Physical limits (heat, quantum tunneling)"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Moore Law Card & Chart)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_019",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "List the five social transformations resulting from information technology. Explain the** concepts of Remote Work and E-commerce. ",
+    "required_concepts": [
+      "E-commerce definition",
+      "Buying/selling online",
+      "Examples: Amazon, Noon, online shopping"
+    ],
+    "existing_location": "Sheet 1 Col 1 & 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_020",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the characteristics and uses of the three prominent emerging technologies** mentioned in the lesson: autonomous driving, augmented/virtual reality, and quantum computing.   ",
+    "required_concepts": [
+      "Autonomous Driving",
+      "Self-driving vehicles using AI, sensors, cameras, radar"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_021",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "During which period did the Internet become available for commercial use and the** World Wide Web emerge, leading to wider global access to information?",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_022",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which technology uses artificial intelligence to assist in driving a vehicle by using** cameras and sensors to perceive its surroundings and make decisions?",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_023",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which term refers to information technology resources provided as a service over** the Internet to support big data analysis and artificial intelligence?",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_024",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following correctly describes Virtual Reality (VR)?**",
+    "required_concepts": [
+      "AR vs VR",
+      "AR overlays digital info on real world",
+      "VR immerses user in entirely virtual digital environment"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_025",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how the emergence of personal computers (PCs) and the spread of global** access to information and email affected society during the 1970s and 1980s. ",
+    "required_concepts": [
+      "1970s-1980s Era",
+      "Personal Computers (PCs)",
+      "Spread to businesses and homes"
+    ],
+    "existing_location": "Sheet 1 Col 1 (5 Eras Table - Row 2)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_026",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how the continued miniaturization of circuit components, as described by Moore’s** Law, leads to engineering and physical challenges such as leakage currents, quantum effects, and quantum tunneling. ",
+    "required_concepts": [
+      "Moore's Law",
+      "Approx doubling of transistors every 2 years",
+      "Empirical observation NOT physical law",
+      "Physical limits (heat, quantum tunneling)"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Moore Law Card & Chart)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_027",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Briefly explain the concept of each of the following as social transformations: Social** Networking Services (SNS), Online Learning, and Cashless Payment. ",
+    "required_concepts": [
+      "SNS",
+      "E-commerce",
+      "Remote Work",
+      "Online Learning",
+      "Cashless Payment"
+    ],
+    "existing_location": "Sheet 1 Col 1 / Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_028",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how Edge Computing processes data locally on board a self-driving vehicle in** real time to reduce response time and ensure safety.   ",
+    "required_concepts": [
+      "Edge Computing",
+      "Processing data near source/device instead of central cloud",
+      "Low latency, real-time response"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_029",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "The period that witnessed the emergence of smartphones and the rapid spread of** mobile Internet was:",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_030",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A technology that adds digital elements or information to a real-world scene is** known as:",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_031",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following observations accurately describes what Moore’s Law** states?",
+    "required_concepts": [
+      "Moore's Law",
+      "Approx doubling of transistors every 2 years",
+      "Empirical observation NOT physical law",
+      "Physical limits (heat, quantum tunneling)"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Moore Law Card & Chart)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_032",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A learning and training style in which lessons and study materials are delivered** entirely or partially over the Internet is called:",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_033",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Discuss the impact of the emergence of the World Wide Web and the spread of the** Internet in the 1990s on making information available for commercial and global use. ",
+    "required_concepts": [
+      "1990s Era",
+      "Commercial Internet & World Wide Web (WWW)",
+      "Websites, Email, E-commerce emergence"
+    ],
+    "existing_location": "Sheet 1 Col 1 (5 Eras Table - Row 3)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_034",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain why autonomous driving is considered one of the prominent emerging** technologies. ",
+    "required_concepts": [
+      "Autonomous Driving",
+      "Self-driving vehicles using AI, sensors, cameras, radar"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Emerging Tech)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_035",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the concepts of E-commerce and Cashless Payment.** ",
+    "required_concepts": [
+      "E-commerce definition",
+      "Buying/selling online",
+      "Examples: Amazon, Noon, online shopping"
+    ],
+    "existing_location": "Sheet 1 Col 1 & 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_036",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the key differences between a classical bit and a qubit, using the concept of** quantum superposition in quantum computing.  ---      ",
+    "required_concepts": [
+      "Quantum Computing",
+      "Classical Bit (0 or 1) vs Qubit",
+      "Quantum Superposition (both 0 and 1 simultaneously)",
+      "Exponential computing power"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Quantum Computing box)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_037",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Electronic computers began to emerge and were mainly used for military purposes** and scientific calculations, such as the ENIAC, which used vacuum tubes, during the:",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_038",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A computing style that uses the principles of quantum mechanics to process** information and may provide an advantage for certain types of problems is:",
+    "required_concepts": [
+      "Quantum Computing",
+      "Classical Bit (0 or 1) vs Qubit",
+      "Quantum Superposition (both 0 and 1 simultaneously)",
+      "Exponential computing power"
+    ],
+    "existing_location": "Sheet 1 Col 2 (Quantum Computing box)",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_039",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Platforms that allow users to communicate, post, and share content quickly and** are highly effective at spreading information are:",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L11_040",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A working style in which a person performs their tasks and duties from home or** another remote location using communication technologies and the Internet is called:",
+    "required_concepts": [
+      "General IT / Social Transformation"
+    ],
+    "existing_location": "Sheet 1 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_041",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Define Artificial Intelligence (AI), explaining the differences among Machine Learning,** Deep Learning, and Generative AI in three points. ",
+    "required_concepts": [
+      "Deep Learning",
+      "Subset of Machine Learning based on multi-layered artificial neural networks (Deep ANN)",
+      "Autonomous feature extraction from complex data (images, voice)"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_042",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how models learn patterns in Machine Learning compared with traditional** methods that rely on explicit programming of rules.   ",
+    "required_concepts": [
+      "Machine Learning Definition",
+      "Learning from data without explicit manual programming",
+      "Training data, pattern recognition, prediction"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_043",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following represents the broad field that includes computer systems** capable of performing tasks such as learning, prediction, and speech and image recognition?",
+    "required_concepts": [
+      "How AI Works core concepts"
+    ],
+    "existing_location": "Sheet 1 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_044",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is Machine Learning in the context of the hierarchy of AI technologies?**",
+    "required_concepts": [
+      "Machine Learning Definition",
+      "Learning from data without explicit manual programming",
+      "Training data, pattern recognition, prediction"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_045",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "What are the basic components of an Artificial Neural Network (ANN)?** ",
+    "required_concepts": [
+      "Artificial Neural Networks (ANN)",
+      "Input layer, Hidden layers, Output layer",
+      "Weights adjustment during training",
+      "Modeled after human brain biological neurons"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_046",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the concept of Generative Artificial Intelligence (GenAI), giving examples.**   ",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_047",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which term describes a Machine Learning style that relies on multi-layer neural** networks to learn complex representations and patterns?",
+    "required_concepts": [
+      "Machine Learning Definition",
+      "Learning from data without explicit manual programming",
+      "Training data, pattern recognition, prediction"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_048",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the primary function of Generative AI systems?**",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_049",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the relationship among Artificial Intelligence (AI), Machine Learning, Deep** Learning, and Generative AI. ",
+    "required_concepts": [
+      "Machine Learning Definition",
+      "Learning from data without explicit manual programming",
+      "Training data, pattern recognition, prediction"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_050",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain what the term “hallucination” means in the context of Generative AI.**   ",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_051",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following technologies do most modern Generative AI systems rely** on to create new content?",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_052",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "What does the term “hallucination” mean when Generative AI produces text?**",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_053",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Suppose a farmer wants to use an AI system to distinguish between images of healthy** crops and those affected by diseases. Explain what type of data the system needs for training, and identify one factor that could cause its prediction to be incorrect. ",
+    "required_concepts": [
+      "How AI Works core concepts"
+    ],
+    "existing_location": "Sheet 1 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_054",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Discuss one benefit and one risk of using Generative AI to write a school report. What** should learners do to verify the generated output?  ---      ",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_055",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following is NOT an appropriate example of a Generative AI** application?",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_056",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What are the basic components of an Artificial Neural Network (ANN) that enable it** to learn complex patterns from data?",
+    "required_concepts": [
+      "Artificial Neural Networks (ANN)",
+      "Input layer, Hidden layers, Output layer",
+      "Weights adjustment during training",
+      "Modeled after human brain biological neurons"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_057",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Define Artificial Intelligence and explain how intelligent systems today differ from** traditional computers programmed with fixed rules. ",
+    "required_concepts": [
+      "How AI Works core concepts"
+    ],
+    "existing_location": "Sheet 1 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_058",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain in detail the relationship among Artificial Intelligence, Machine Learning, and** Deep Learning, supporting your answer with the basic concepts of each. ",
+    "required_concepts": [
+      "Deep Learning",
+      "Subset of Machine Learning based on multi-layered artificial neural networks (Deep ANN)",
+      "Autonomous feature extraction from complex data (images, voice)"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_059",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "What is Generative Artificial Intelligence, and how does it rely on Deep Learning models** to create new content such as text and images? ",
+    "required_concepts": [
+      "Deep Learning",
+      "Subset of Machine Learning based on multi-layered artificial neural networks (Deep ANN)",
+      "Autonomous feature extraction from complex data (images, voice)"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_060",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Discuss the problem of hallucination in Generative AI, explaining why it is dangerous and** what should be done to verify the outputs.   ",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_061",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following is a branch of Artificial Intelligence in which models learn** patterns from data to make predictions or classifications without explicitly programming every rule?",
+    "required_concepts": [
+      "How AI Works core concepts"
+    ],
+    "existing_location": "Sheet 1 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_062",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A Machine learning style that relies on multi-layer neural networks to learn** complex representations and patterns, such as image analysis and speech recognition, is:",
+    "required_concepts": [
+      "Machine Learning Definition",
+      "Learning from data without explicit manual programming",
+      "Training data, pattern recognition, prediction"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_063",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A computer system inspired, in a simplified way, by the idea of interconnected** neurons, whose weights change during training, is:",
+    "required_concepts": [
+      "Artificial Neural Networks (ANN)",
+      "Input layer, Hidden layers, Output layer",
+      "Weights adjustment during training",
+      "Modeled after human brain biological neurons"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_064",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "When Generative AI produces text that appears reasonable but is factually** incorrect, this phenomenon is called:",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_065",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how everyday examples, such as spam classification, product recommendations,** and translation, help us understand applications of Artificial Intelligence. ",
+    "required_concepts": [
+      "AI Applied Scenarios",
+      "Spam detection (Classification)",
+      "Crop disease identification (Image recognition)",
+      "School reports verification"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_066",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Clearly compare Machine Learning with Deep Learning in terms of their use of neural** networks and the amount of data required for training. ",
+    "required_concepts": [
+      "Deep Learning",
+      "Subset of Machine Learning based on multi-layered artificial neural networks (Deep ANN)",
+      "Autonomous feature extraction from complex data (images, voice)"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_067",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how Generative AI can create new and diverse content, such as text, images,** and audio, based on training data. ",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_068",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "State an appropriate rule for using Generative AI in school assignments, and give two** convincing reasons why it is necessary to verify the accuracy of sources.   ",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_069",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following is a direct example of a Machine Learning application?**",
+    "required_concepts": [
+      "Machine Learning Definition",
+      "Learning from data without explicit manual programming",
+      "Training data, pattern recognition, prediction"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_070",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the accurate description of Generative Artificial Intelligence (GenAI)?**",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_071",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What are the layers between the input layer and the output layer in an Artificial** Neural Network called?",
+    "required_concepts": [
+      "Artificial Neural Networks (ANN)",
+      "Input layer, Hidden layers, Output layer",
+      "Weights adjustment during training",
+      "Modeled after human brain biological neurons"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_072",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What should learners do to avoid the risks of hallucination when using Generative** AI to prepare their school reports?",
+    "required_concepts": [
+      "Hallucination in AI",
+      "Generating plausible-sounding but factually incorrect/fabricated information",
+      "Risks and necessity of verification with reliable sources"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_073",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Why are most current Artificial Intelligence systems considered Narrow AI?** ",
+    "required_concepts": [
+      "Narrow AI (Specialized AI)",
+      "Designed for single specific task (e.g. chess, face recognition, translation)",
+      "Cannot perform tasks outside its domain"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_074",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Define an Artificial Neural Network.** ",
+    "required_concepts": [
+      "Artificial Neural Networks (ANN)",
+      "Input layer, Hidden layers, Output layer",
+      "Weights adjustment during training",
+      "Modeled after human brain biological neurons"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_075",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Draw a simple diagram showing the relationship among Artificial Intelligence, Machine** Learning, Deep Learning, and Generative AI.  ---      ",
+    "required_concepts": [
+      "Deep Learning",
+      "Subset of Machine Learning based on multi-layered artificial neural networks (Deep ANN)",
+      "Autonomous feature extraction from complex data (images, voice)"
+    ],
+    "existing_location": "Sheet 1 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_076",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Most current Artificial Intelligence systems are designed to perform:**",
+    "required_concepts": [
+      "How AI Works core concepts"
+    ],
+    "existing_location": "Sheet 1 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_077",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following technologies is most suitable for complex image analysis** and advanced speech recognition?",
+    "required_concepts": [
+      "How AI Works core concepts"
+    ],
+    "existing_location": "Sheet 1 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_078",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the main benefit of the speed provided by Generative AI to students when** preparing reports?",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L12_079",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the appropriate procedure to follow when using Generative AI tools for** assignments and projects?",
+    "required_concepts": [
+      "Generative AI Definition",
+      "Creates new, original content (text, image, audio, code) from training patterns",
+      "Built on Deep Learning (LLMs, Diffusion models)"
+    ],
+    "existing_location": "Sheet 1 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_080",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how technologies such as video platforms and voice assistants have become part** of everyday services, and what the main role of Artificial Intelligence is in these services. ",
+    "required_concepts": [
+      "Voice Assistants",
+      "Speech recognition + Natural Language Processing (NLP)",
+      "Examples: Siri, Alexa, Google Assistant"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_081",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain what is meant by “AI-based image diagnosis” in healthcare and how it contributes** to detecting diseases.   ",
+    "required_concepts": [
+      "AI in Healthcare",
+      "Medical image analysis (X-rays, MRI, CT scans), early disease detection, drug discovery"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_082",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following is an example of a system that predicts preferences based** on past behavioral data and provides recommendations?",
+    "required_concepts": [
+      "Recommendation Systems",
+      "Analyzes past viewing/purchase history to predict preferences",
+      "Examples: YouTube, Amazon, Netflix"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_083",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which service automatically translates text into different languages as part of** everyday Artificial Intelligence services?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_084",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention four basic Artificial Intelligence services used in everyday life and state the role** of Artificial Intelligence in each service. ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_085",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "What role does Artificial Intelligence play in the manufacturing sector? Mention two** examples to illustrate your answer.  ---      ",
+    "required_concepts": [
+      "AI in Manufacturing",
+      "Predictive maintenance, defect inspection on assembly lines, robotics automation"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_086",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which term refers to an Artificial Intelligence system that recognizes speech,** understands commands, and carries them out, such as (Siri) and Google Assistant?",
+    "required_concepts": [
+      "Voice Assistants",
+      "Speech recognition + Natural Language Processing (NLP)",
+      "Examples: Siri, Alexa, Google Assistant"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_087",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following industrial sectors is associated with the task of** Optimization of delivery routes?",
+    "required_concepts": [
+      "AI in Logistics",
+      "Route optimization, autonomous warehouse robots, demand forecasting"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_088",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how Artificial Intelligence is used in the agricultural sector and its role in** monitoring crops and pests. ",
+    "required_concepts": [
+      "AI in Agriculture",
+      "Monitoring crop health, detecting pests/weeds, automated harvesting, optimizing irrigation"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_089",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention four tasks that Artificial Intelligence can perform in processing complex data and** recognizing images and speech.   ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_090",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which industry uses Artificial Intelligence to detect diseases from X-ray and CT** scan images?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_091",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following represents the main task of Artificial Intelligence in the** agricultural sector?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_092",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the statement: “Artificial Intelligence is good at finding patterns in data, but human** judgment is still necessary.” ",
+    "required_concepts": [
+      "What AI is Good At: Pattern recognition, processing massive datasets, repetitive calculations, image/speech analysis"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_093",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention three precautions for using Artificial Intelligence.**   ",
+    "required_concepts": [
+      "Precautions: Critical human oversight in high-stakes decisions, data bias, verification of hallucinations"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_094",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the term used to describe the generation of incorrect or unsupported** information by Artificial Intelligence that appears convincing?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_095",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is meant by the “Black- Box Problem” in the context of Artificial Intelligence** applications?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_096",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how recommendation systems are used in daily life, giving practical examples** such as YouTube and Amazon. ………………………………………………………………………………………………….. ",
+    "required_concepts": [
+      "Recommendation Systems",
+      "Analyzes past viewing/purchase history to predict preferences",
+      "Examples: YouTube, Amazon, Netflix"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_097",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention the uses of Artificial Intelligence in healthcare.** ………………………………………………………………………………………………….. ",
+    "required_concepts": [
+      "AI in Healthcare",
+      "Medical image analysis (X-rays, MRI, CT scans), early disease detection, drug discovery"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_098",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention four major industrial sectors in which Artificial Intelligence technologies are** used, briefly explaining the role of AI in each sector. …………………………………………………………………………………………………….  ---    ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_099",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain what Artificial Intelligence excels at and what requires caution when using it,** particularly with regard to ethical decisions and privacy. ………………………………………………………………………………………………….   ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_100",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following services is used to unlock a smartphone as well as detect** and recognize faces in photos?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_101",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What technology is used to inspect product quality and predict machine failures** before they occur?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_102",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Among the precautions for using artificial intelligence: What does \"hallucination\"** mean?",
+    "required_concepts": [
+      "Precautions: Critical human oversight in high-stakes decisions, data bias, verification of hallucinations"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_103",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following is the correct description of what artificial intelligence** excels at?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_104",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Describe the role of artificial intelligence in voice assistants, providing two examples.** ………………………………………………………………………………………………….. ",
+    "required_concepts": [
+      "Voice Assistants",
+      "Speech recognition + Natural Language Processing (NLP)",
+      "Examples: Siri, Alexa, Google Assistant"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_105",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Discuss the role of artificial intelligence in the agriculture and logistics sectors regarding** the improvement of operations and productivity. ………………………………………………………………………………………………….. ",
+    "required_concepts": [
+      "AI in Agriculture",
+      "Monitoring crop health, detecting pests/weeds, automated harvesting, optimizing irrigation"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_106",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Briefly explain the usage considerations associated with biased training data, high-** impact decisions, and the determination of accountability. …………………………………………………………………………………………………….  ---    ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_107",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain why confirmation from a human physician is necessary for a medical diagnosis,** rather than relying solely on artificial intelligence. …………………………………………………………………………………………………………   ",
+    "required_concepts": [
+      "AI in Healthcare",
+      "Medical image analysis (X-rays, MRI, CT scans), early disease detection, drug discovery"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_108",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A daily service used to understand speech and execute voice commands, such as** (Siri) and Google Assistant?",
+    "required_concepts": [
+      "Voice Assistants",
+      "Speech recognition + Natural Language Processing (NLP)",
+      "Examples: Siri, Alexa, Google Assistant"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_109",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "An industrial sector using artificial intelligence to optimize delivery routes**",
+    "required_concepts": [
+      "AI in Logistics",
+      "Route optimization, autonomous warehouse robots, demand forecasting"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_110",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the term used to describe the lack of clarity regarding how artificial** intelligence arrives at a judgment or decision?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_111",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Among the tasks that artificial intelligence excels at?**",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_112",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain three services that artificial intelligence can provide in daily life.** .…………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_113",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention two examples of artificial intelligence's contribution to the manufacturing sector.** ………………………………………………………………………………………………….. ",
+    "required_concepts": [
+      "AI in Manufacturing",
+      "Predictive maintenance, defect inspection on assembly lines, robotics automation"
+    ],
+    "existing_location": "Sheet 2 Col 2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_114",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the dimensions related to the \"black box\" problem and rights-related issues when** using copyright-protected works as training data. ……………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_115",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the fundamental differences between areas where artificial intelligence excels** such as pattern recognition and aspects that require extreme caution, such as privacy and ethics. …………………………………………………………………………………………  ---      ",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_116",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A system that predicts preferences based on past behavior data and displays** recommendations on platforms such as YouTube and Amazon is called.",
+    "required_concepts": [
+      "Recommendation Systems",
+      "Analyzes past viewing/purchase history to predict preferences",
+      "Examples: YouTube, Amazon, Netflix"
+    ],
+    "existing_location": "Sheet 2 Col 1",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_117",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following industries uses artificial intelligence to predict harvest** times and detect pests and diseases?",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_118",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Issues with an ethical dimension that may lead to discrimination or bias fall within** the scope of.",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L13_119",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Bias in artificial intelligence systems is defined as**",
+    "required_concepts": [
+      "AI in Daily Life and Industry general"
+    ],
+    "existing_location": "Sheet 2 Col 1-2",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_120",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "What is meant by the term \"algorithmic bias\" in artificial intelligence systems, and what** are its most prominent forms or examples? .…………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_121",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the main reasons behind the emergence of algorithmic bias in artificial** intelligence systems. …………………………………………………………………………………………………..   ",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_122",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following options is an inappropriate or incorrect reason for the** emergence of algorithmic bias?",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_123",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "What does the term \"algorithmic bias\" represent in artificial intelligence systems?**",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_124",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how the development of artificial intelligence technology has led to the** emergence of new issues regarding privacy and surveillance in public spaces. .…………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "Privacy Protection",
+      "Risks of mass surveillance, personal biometric data harvesting, unauthorized profiling"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_125",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "What is meant by the term \"training data\" in artificial intelligence systems, and how does** its lack of representation affect the outputs? …………………………………………………………………………………………………..  ---      ",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_126",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following options represents the precise concept of \"training data\"?**",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_127",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is one of the privacy issues associated with artificial intelligence?**",
+    "required_concepts": [
+      "Privacy Protection",
+      "Risks of mass surveillance, personal biometric data harvesting, unauthorized profiling"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_128",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "What is meant by the term \"Explainable AI\" (XAI), and why is it considered a method for** overcoming the \"black box\" problem? ",
+    "required_concepts": [
+      "Black Box Problem",
+      "Opaque inner workings of deep neural networks where reasoning cannot be directly inspected or explained by humans"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_129",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "question": "Compare briefly the concepts of responsibility and accountability in the context of artificial** intelligence systems?   ",
+    "required_concepts": [
+      "Accountability & Responsibility Distribution",
+      "Developers (fair algorithm design), Operators/Companies (safe deployment), Users (ethical prompts and human verification)"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_130",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the term that describes the technology enabling humans to understand the** factors and reasons that led an artificial intelligence to make a specific decision?",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_131",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the fundamental difference between responsibility and accountability, as** explained in the lesson?",
+    "required_concepts": [
+      "Accountability & Responsibility Distribution",
+      "Developers (fair algorithm design), Operators/Companies (safe deployment), Users (ethical prompts and human verification)"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_132",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "List the four fundamental principles of AI ethics and briefly explain the principle of** \"fairness\". .…………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "4 Principles of AI Ethics: 1. Fairness, 2. Transparency, 3. Privacy Protection, 4. Accountability"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_133",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the meaning of the principles of “transparency”and “privacy protection”within** the framework of the responsible use of artificial intelligence. …………………………………………………………………………………………………..   ",
+    "required_concepts": [
+      "Privacy Protection",
+      "Risks of mass surveillance, personal biometric data harvesting, unauthorized profiling"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_134",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Among the fundamental principles of AI ethics, which principle requires avoiding** unfair discrimination against any specific individual or group?",
+    "required_concepts": [
+      "4 Principles of AI Ethics: 1. Fairness, 2. Transparency, 3. Privacy Protection, 4. Accountability"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_135",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "What is the principle that refers to providing clear and appropriate information** about the system, its use, the decision-making process, and its limitations?",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_136",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the concept of \"algorithmic bias\" in artificial intelligence systems, detailing how it** arises from training data, system design, its method of use, including examples. ..…………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_137",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Discuss in detail Explainable AI (XAI) and the \"black box\" problem, and how it contributes** to system evaluation and error detection. ………………………………………………………………………………………………….. ",
+    "required_concepts": [
+      "Black Box Problem",
+      "Opaque inner workings of deep neural networks where reasoning cannot be directly inspected or explained by humans"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_138",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Compare precisely the concepts of \"responsibility\" and \"accountability,\" explaining why** the distribution of responsibility varies depending on the context and the parties involved (developer, operator, and user). ……………………………………………………………………………………………………. ",
+    "required_concepts": [
+      "Accountability & Responsibility Distribution",
+      "Developers (fair algorithm design), Operators/Companies (safe deployment), Users (ethical prompts and human verification)"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_139",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "List the four fundamental principles of AI ethics and briefly explain what is meant by** \"fairness,\" \"transparency,\" \"privacy protection,\" and \"accountability.\" …………………………………………………………………………………………………………   ",
+    "required_concepts": [
+      "Privacy Protection",
+      "Risks of mass surveillance, personal biometric data harvesting, unauthorized profiling"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_140",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A pattern in the outputs of Artificial Intelligence that leads to unfair or harmful** results and arises from data or system design is called:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_141",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A technique that allows humans to understand the reason behind an AI system’s** decision, provides meaningful judgment, and helps avoid the Black Box problem is:",
+    "required_concepts": [
+      "Black Box Problem",
+      "Opaque inner workings of deep neural networks where reasoning cannot be directly inspected or explained by humans"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_142",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "The principle concerned with handling personal information appropriately and** protecting it is:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_143",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Identifying the parties responsible for the system, its decisions, its impacts, and** ensuring that they can be held accountable according to their roles represents the principle of:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_144",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how unrepresentative or biased training data (such as data reflecting previous** human biases) can cause an AI system to reproduce and reinforce such bias in its judgments. ",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_145",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the “Black Box” problem in complex Artificial Intelligence algorithms, and why it** makes understanding how the system works and detecting errors difficult without using explainable techniques. ",
+    "required_concepts": [
+      "Black Box Problem",
+      "Opaque inner workings of deep neural networks where reasoning cannot be directly inspected or explained by humans"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_146",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Mention the privacy issues associated with the widespread use of facial recognition** technologies in public places and the mass collection of data and online behavior. ",
+    "required_concepts": [
+      "Privacy Protection",
+      "Risks of mass surveillance, personal biometric data harvesting, unauthorized profiling"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_147",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain in detail the four fundamental principles of AI ethics and how each of them guides** the responsible use of these technologies in society.   ",
+    "required_concepts": [
+      "4 Principles of AI Ethics: 1. Fairness, 2. Transparency, 3. Privacy Protection, 4. Accountability"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_148",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "The examples from which an Artificial Intelligence system learns its patterns** before being used, and which directly affect the quality of its outputs, are called:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_149",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Providing clear and appropriate information about the system, its use, the** decision-making process, and its limitations is an accurate definition of the principle of:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_150",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Avoiding unfair discrimination against any individual or specific group in Artificial** Intelligence judgments and outputs represents the principle of:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_151",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "The method or technique that helps humans understand the factors that** contributed to the system reaching a specific output or decision is:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_152",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Discuss the causes of algorithmic bias and how it may arise from an inappropriate choice** of variables or from using an alternative variable that indirectly represents a protected characteristic. ",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_153",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the importance of Explainable Artificial Intelligence (XAI) in addressing the** difficulty of understanding how a result is reached when the reasons are not clear to the human eye. ",
+    "required_concepts": [
+      "Explainable AI (XAI)",
+      "Techniques to make AI decisions and reasoning transparent and understandable to human operators, essential in medical and legal domains"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_154",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain the different dimensions of responsibility among multiple parties (the developer,** operating company, and user) when an Artificial Intelligence system makes an incorrect or unfair decision. ",
+    "required_concepts": [
+      "Accountability & Responsibility Distribution",
+      "Developers (fair algorithm design), Operators/Companies (safe deployment), Users (ethical prompts and human verification)"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_155",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "question": "Explain how the four principles of AI ethics (fairness, transparency, privacy protection,** and accountability) complement one another to form an integrated framework for responsible use.   ",
+    "required_concepts": [
+      "Privacy Protection",
+      "Risks of mass surveillance, personal biometric data harvesting, unauthorized profiling"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_156",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Identifying the roles and duties of the parties involved in developing, operating,** and using the system (developer, operator, and user) refers to the concept of:",
+    "required_concepts": [
+      "Accountability & Responsibility Distribution",
+      "Developers (fair algorithm design), Operators/Companies (safe deployment), Users (ethical prompts and human verification)"
+    ],
+    "existing_location": "Sheet 2 Col 4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_157",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "A system or technology that collects large amounts of online behavioral data and** allows individuals to be tracked in public places may create concerns related to:",
+    "required_concepts": [
+      "Ethical Issues with AI general"
+    ],
+    "existing_location": "Sheet 2 Col 3-4",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  },
+  {
+    "id": "U1_L14_158",
+    "lesson": "1-4",
+    "page": 29,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "question": "Which of the following options is a clear example of bias in artificial intelligence** systems?",
+    "required_concepts": [
+      "Algorithmic Bias Definition",
+      "4 Causes: Biased historical data, Insufficient/unrepresentative data, Inappropriate variables/proxy variables, Developer subjectivity"
+    ],
+    "existing_location": "Sheet 2 Col 3",
+    "coverage": "Full",
+    "missing_details": [],
+    "proposed_improvement": ""
+  }
+]

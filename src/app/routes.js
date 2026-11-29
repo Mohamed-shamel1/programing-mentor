@@ -68,12 +68,20 @@ export const VIEWS = {
   LESSON_2_3_PAGE3: 'LESSON_2_3_PAGE3',
   LESSON_2_3_EXAM: 'LESSON_2_3_EXAM',
   LESSON_2_3_BOOKLET: 'LESSON_2_3_BOOKLET',
+  // Digital Textbook Table of Contents (Option B Classic Index)
+  TABLE_OF_CONTENTS: 'TABLE_OF_CONTENTS',
   // Unit 1 Master Summary (A4 Landscape 2-Page Spread)
   UNIT_01_MASTER_SUMMARY: 'UNIT_01_MASTER_SUMMARY',
+  // Unit 1 Ministry Assessments (159 Questions Teacher Presentation Mode)
+  UNIT_01_MINISTRY_ASSESSMENTS: 'UNIT_01_MINISTRY_ASSESSMENTS',
+  // Unit 1 Quick Revision Mode (Curated 28 High-Yield Questions)
+  UNIT_01_QUICK_REVISION: 'UNIT_01_QUICK_REVISION',
   // Unit 2 Master Summary (A4 Landscape Single Sheet)
   UNIT_02_MASTER_SUMMARY: 'UNIT_02_MASTER_SUMMARY',
   // Unit 2 Ministry Assessments (Teacher In-Class Presentation Mode)
   UNIT_02_MINISTRY_ASSESSMENTS: 'UNIT_02_MINISTRY_ASSESSMENTS',
+  // Chapter 3: Web Applications - The Three Tiers (A4 Portrait Booklet)
+  CHAPTER_03_THREE_TIERS_BOOKLET: 'CHAPTER_03_THREE_TIERS_BOOKLET',
 };
 
 export const NAVIGATION_SECTIONS = [
@@ -208,6 +216,24 @@ export const NAVIGATION_SECTIONS = [
       { id: VIEWS.LESSON_2_3_BOOKLET, label: 'معاينة وطباعة كتيب الدرس (A4)', labelEn: 'Preview & Print Booklet (A4)', badge: 'A4', badgeEn: 'A4', icon: 'print', isPrint: true },
       { id: VIEWS.UNIT_02_MASTER_SUMMARY, label: 'المراجعة النهائية للوحدة الثانية (A4)', labelEn: 'Unit 2 Final Master Revision (A4)', badge: 'A4 أفقي', badgeEn: 'A4 Land', icon: 'shield', isPrint: true },
       { id: VIEWS.UNIT_02_MINISTRY_ASSESSMENTS, label: 'تقييمات الوزارة التفاعلية (حل تفاعلي للحصة)', labelEn: 'Ministry Assessments (Teacher Mode)', badge: 'حصة تفاعلية', badgeEn: 'Classroom', icon: 'quiz' },
+    ],
+  },
+  {
+    id: 'CHAPTER_03_SECTION',
+    title: 'الوحدة 3: تطبيقات الويب (The Three Tiers)',
+    titleEn: 'Unit 3: Web Applications',
+    icon: 'web',
+    defaultView: VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET,
+    pages: [
+      {
+        id: VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET,
+        label: 'ملزمة الطبقات الثلاث لتطبيقات الويب (A4 رأسي)',
+        labelEn: 'Three Tiers Booklet (A4 Portrait)',
+        badge: 'A4 رأسي',
+        badgeEn: 'A4 Port',
+        icon: 'description',
+        isPrint: true,
+      },
     ],
   },
 ];

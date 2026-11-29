@@ -348,19 +348,23 @@ export default function Sheet1TechFoundations({ sheet1, data, isEn, isRTL, zoomL
               </div>
             </div>
 
-            {/* 5 Social Shifts Chips */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3px', fontSize: '8.5px' }}>
-              <div style={{ backgroundColor: '#eff6ff', border: '1px solid #bfdbfe', borderRadius: '2px', padding: '3px 5px', color: '#1e40af' }}>
-                <strong>SNS: </strong>{isEn ? 'Instant flow' : 'تواصل وتدفق فوري'}
+            {/* 5 Social Shifts (Official Curriculum pp. 6-7) */}
+            <div style={{ backgroundColor: '#ffffff', border: '1px solid #fed7aa', borderRadius: '4px', padding: '4px 6px', fontSize: '7.8px', lineHeight: 1.25 }}>
+              <div style={{ fontWeight: 800, color: '#92400e', marginBottom: '2px', fontSize: '8.5px' }}>
+                {isEn ? 'Five Social Changes (Book p. 6):' : 'التحولات الاجتماعية الخمسة (ص 6):'}
               </div>
-              <div style={{ backgroundColor: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '2px', padding: '3px 5px', color: '#166534' }}>
-                <strong>E-commerce: </strong>{isEn ? 'Global 24/7' : 'تجارة أونلاين 24/7'}
-              </div>
-              <div style={{ backgroundColor: '#faf5ff', border: '1px solid #e9d5ff', borderRadius: '2px', padding: '3px 5px', color: '#6b21a8' }}>
-                <strong>Remote Work: </strong>{isEn ? 'Less traffic' : 'عمل عن بعد ومرونة'}
-              </div>
-              <div style={{ backgroundColor: '#fff7ed', border: '1px solid #fed7aa', borderRadius: '2px', padding: '3px 5px', color: '#9a3412' }}>
-                <strong>Online Learning: </strong>{isEn ? 'Fair access' : 'تعلم رقمي عادل'}
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                <div>• <strong style={{ color: '#1e40af' }}>SNS: </strong>{isEn ? 'Connect, post, and share information rapidly (e.g. Facebook, X).' : 'التواصل ونشر ومشاركة المعلومات بسرعة فائقة (مثل Facebook وX).'}</div>
+                <div>• <strong style={{ color: '#15803d' }}>E-commerce (EC): </strong>{isEn ? 'Buying and selling goods/services online via the Internet (e.g. Amazon, eBay).' : 'بيع وشراء السلع والخدمات عبر الإنترنت (مثل Amazon وeBay).'}</div>
+                <div>• <strong style={{ color: '#b45309' }}>Cashless Payment: </strong>{isEn ? 'Digital payments without cash (Credit cards, Debit cards, Mobile payment apps, QR codes).' : 'الدفع الإلكتروني دون نقد ورقي (بطاقات ائتمان، خصم مباشر، تطبيقات هاتف، QR codes).'}</div>
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3px', marginTop: '1px' }}>
+                  <div style={{ backgroundColor: '#f8fafc', padding: '2px 4px', borderRadius: '2px' }}>
+                    <strong style={{ color: '#6b21a8' }}>Remote Work: </strong>{isEn ? 'Work from home via Internet.' : 'العمل من المنزل عبر الإنترنت.'}
+                  </div>
+                  <div style={{ backgroundColor: '#f8fafc', padding: '2px 4px', borderRadius: '2px' }}>
+                    <strong style={{ color: '#c2410c' }}>Online Learning: </strong>{isEn ? 'Classes & study online.' : 'توصيل الدروس والمواد رقمياً.'}
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -403,137 +407,60 @@ export default function Sheet1TechFoundations({ sheet1, data, isEn, isRTL, zoomL
                   <span style={{ color: '#14532d' }}>{isEn ? 'Brake' : 'فرملة'}</span>
                 </div>
               </div>
-              <div style={{ backgroundColor: '#fef2f2', border: '1px solid #fecaca', borderRadius: '2px', padding: '3px 5px', marginTop: '2.5px', fontSize: '8.4px', color: '#991b1b' }}>
-                <strong>{isEn ? 'Exam Alert: ' : 'تنبيه الامتحان: '}</strong>
-                <span>{isEn ? 'Emergency braking MUST be local Edge! Cloud causes fatal lag (Latency).' : 'الفرملة الطارئة حصراً حوسبة طرفية (Edge)؛ السحابة خطر بسبب الـ Latency!'}</span>
+              <div style={{ backgroundColor: '#eff6ff', border: '1px solid #bfdbfe', borderRadius: '2px', padding: '3px 5px', marginTop: '2.5px', fontSize: '7.8px', color: '#1e40af', lineHeight: 1.25 }}>
+                <strong style={{ color: '#1d4ed8' }}>{isEn ? 'Edge Computing in Autonomous Vehicles: ' : 'الحوسبة الطرفية في القيادة الذاتية: '}</strong>
+                <span>{isEn ? 'Edge Computing processes data locally on the vehicle, reducing latency and enabling faster decisions. Sending data to the remote cloud causes latency; in high-speed driving, delayed decisions may increase accident risks.' : 'الحوسبة الطرفية تعالج البيانات محلياً على متن المركبة، مما يقلل زمن التأخير ويتيح اتخاذ قرارات أسرع. إرسال البيانات للسحابة يسبب تأخيراً زمنياً (Latency) قد يزيد خطر الحوادث عند السرعات العالية.'}</span>
               </div>
             </div>
 
-            {/* MASTER QUANTUM COMPUTING & QUBIT MATH LAB (معمل الحوسبة الكمومية والمسائل) */}
-            <div style={{ backgroundColor: '#ffffff', border: '1.5px solid #c084fc', borderRadius: '4px', padding: '3px 5px', fontSize: '7.6px', lineHeight: 1.22 }}>
+            {/* QUANTUM COMPUTING & SUPERPOSITION (Official Curriculum pp. 6-7) */}
+            <div style={{ backgroundColor: '#ffffff', border: '1.5px solid #c084fc', borderRadius: '4px', padding: '3.5px 5.5px', fontSize: '7.8px', lineHeight: 1.25 }}>
               
               {/* Header */}
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #e9d5ff', paddingBottom: '1.5px', marginBottom: '2px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '1px solid #e9d5ff', paddingBottom: '2px', marginBottom: '2.5px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '3px', color: '#6b21a8', fontWeight: 900, fontSize: '8.4px' }}>
                   <Icon name="memory" size={13} style={{ color: '#7c3aed' }} />
-                  <span>{isEn ? 'Quantum Computing & Qubit Math Lab:' : 'معمل الحوسبة الكمومية والكيوبيت والمسائل:'}</span>
+                  <span>{isEn ? 'Quantum Computing & Qubit (Book pp. 6-7):' : 'الحوسبة الكمومية والكيوبت (كتاب الوزارة ص 6-7):'}</span>
                 </div>
                 <span style={{ fontSize: '7.2px', color: '#7c3aed', fontWeight: 800, backgroundColor: '#f3e8ff', padding: '1px 5px', borderRadius: '2px' }}>
-                  {isEn ? 'Book p. 6 & Math Law 2^n' : 'كتاب الوزارة ص 6 وقانون 2^n'}
+                  {isEn ? 'Superposition' : 'التراكب الكمي'}
                 </span>
               </div>
 
-              {/* Bit vs Qubit Visual */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2.5px', textAlign: 'center', marginBottom: '2.5px' }}>
-                <div style={{ backgroundColor: '#f1f5f9', border: '1px solid #cbd5e1', borderRadius: '2px', padding: '2px' }}>
-                  <div style={{ fontWeight: 900, fontSize: '10.5px', color: '#334155', fontFamily: "'Outfit', sans-serif" }}>0 OR 1</div>
-                  <strong style={{ color: '#0369a1', display: 'block', fontSize: '7.8px' }}>{isEn ? 'Classical Bit' : 'البت الكلاسيكي (Bit)'}</strong>
-                  <span style={{ color: '#64748b', fontSize: '7.2px' }}>{isEn ? 'Strictly 1 state at a time' : 'حالة واحدة فقط في اللحظة'}</span>
-                </div>
-                <div style={{ backgroundColor: '#faf5ff', border: '1px solid #d8b4fe', borderRadius: '2px', padding: '2px' }}>
-                  <div style={{ fontWeight: 900, fontSize: '10.5px', color: '#7c3aed', fontFamily: "'Outfit', sans-serif" }}>0 & 1</div>
-                  <strong style={{ color: '#6b21a8', display: 'block', fontSize: '7.8px' }}>{isEn ? 'Quantum Qubit' : 'الكيوبت (Qubit)'}</strong>
-                  <span style={{ color: '#7c3aed', fontSize: '7.2px' }}>{isEn ? 'Superposition (التراكب معاً)' : 'التراكب الكمي معاً بنفس اللحظة'}</span>
-                </div>
-              </div>
-
-              {/* Math Law & Problems Box (قانون المسائل الحسابية 2^n) */}
-              <div style={{ backgroundColor: '#faf5ff', border: '1px solid #d8b4fe', borderRadius: '3px', padding: '2.5px 4.5px', marginBottom: '2px' }}>
-                <div style={{ color: '#581c87', fontWeight: 900, fontSize: '8.0px', marginBottom: '1px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                  <span>{isEn ? 'Math Formula & Exam Questions:' : 'قانون الامتحان والمسائل الحسابية:'}</span>
-                  <span style={{ fontFamily: "'Outfit', sans-serif", backgroundColor: '#7c3aed', color: '#fff', padding: '0 4px', borderRadius: '2px', fontSize: '7.5px' }}>
-                    N = 2^n States
-                  </span>
-                </div>
-                <div style={{ color: '#3b0764', fontSize: '7.4px', lineHeight: 1.2 }}>
-                  <div>
-                    • <strong style={{ color: '#581c87' }}>{isEn ? 'Formula: ' : 'القانون الوزاري: '}</strong>
-                    {isEn ? (
-                      <span>An n-qubit system represents and processes <strong style={{ color: '#6b21a8' }}>2^n states simultaneously</strong> in superparallelism.</span>
-                    ) : (
-                      <span>نظام من n كيوبت يمثل ويعالج <strong style={{ color: '#6b21a8', backgroundColor: '#f3e8ff', padding: '0 3px', borderRadius: '2px' }}>(2^n) حالة معاً في نفس اللحظة</strong> بالتوازي الفائق.</span>
-                    )}
+              {/* Bit vs Qubit Structured Comparison */}
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3px', marginBottom: '3px' }}>
+                <div style={{ backgroundColor: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: '3px', padding: '2.5px 4px' }}>
+                  <div style={{ fontWeight: 900, color: '#0369a1', fontSize: '8.0px', marginBottom: '1px' }}>
+                    {isEn ? 'Classical Bit (البت الكلاسيكي):' : 'البت الكلاسيكي (Classical Bit):'}
                   </div>
-                  <div>
-                    • <strong style={{ color: '#581c87' }}>{isEn ? 'Exam Problem (3 Qubits): ' : 'مسألة الامتحان (3 كيوبت): '}</strong>
-                    {isEn ? (
-                      <span><strong style={{ color: '#7c3aed' }}>3 Qubits = 2^3 = 8 states superimposed at once</strong> (from 000 to 111).</span>
-                    ) : (
-                      <span><strong style={{ color: '#7c3aed', backgroundColor: '#f3e8ff', padding: '0 3px', borderRadius: '2px' }}>3 كيوبت = 2^3 = 8 حالات متراكبة معاً في اللحظة</strong> (من 000 إلى 111).</span>
-                    )}
+                  <div style={{ color: '#334155', fontSize: '7.6px' }}>
+                    {isEn ? 'Represents either 0 or 1 (holds strictly 1 state at a time).' : 'يمثل إما 0 أو 1 (يحمل حالة واحدة فقط في اللحظة الزمنية الواحدة).'}
                   </div>
-                  <div>
-                    • <strong style={{ color: '#581c87' }}>{isEn ? 'Crucial Contrast: ' : 'المقارنة الحاسمة: '}</strong>
-                    {isEn ? (
-                      <span>3 Classical bits represent <strong style={{ color: '#0369a1' }}>ONLY 1 state</strong> of 8, while 3 qubits represent <strong style={{ color: '#7c3aed' }}>ALL 8 states simultaneously</strong>!</span>
-                    ) : (
-                      <span>3 بت كلاسيكي تمثل <strong style={{ color: '#0369a1', textDecoration: 'underline' }}>حالة واحدة فقط</strong> من الـ 8، بينما 3 كيوبت تمثل <strong style={{ color: '#7c3aed', backgroundColor: '#f3e8ff', padding: '0 3px', borderRadius: '2px' }}>كل الـ 8 حالات معاً</strong>!</span>
-                    )}
+                </div>
+                <div style={{ backgroundColor: '#faf5ff', border: '1px solid #d8b4fe', borderRadius: '3px', padding: '2.5px 4px' }}>
+                  <div style={{ fontWeight: 900, color: '#7c3aed', fontSize: '8.0px', marginBottom: '1px' }}>
+                    {isEn ? 'Quantum Qubit (الكيوبت):' : 'الكيوبت (Quantum Qubit):'}
+                  </div>
+                  <div style={{ color: '#581c87', fontSize: '7.6px' }}>
+                    {isEn ? 'Can exist in a superposition of 0 and 1 before measurement.' : 'يمكن أن يوجد في حالة تراكب كمي (Superposition) من 0 و 1 معاً قبل القياس.'}
                   </div>
                 </div>
               </div>
 
-              {/* Applications: What Quantum Excels At (فيما يُستخدم وما يبرع فيه) */}
-              <div style={{ backgroundColor: '#fdf4ff', border: '1px solid #f5d0fe', borderRadius: '3px', padding: '2.5px 4.5px', marginBottom: '2px' }}>
-                <strong style={{ color: '#86198f', display: 'block', fontSize: '8.0px', marginBottom: '1px' }}>
-                  {isEn ? 'What Quantum Excels At (4 Core Applications):' : 'فيما يبرع الجهاز الكمومي ويُستخدم؟ (4 تطبيقات رئيسية):'}
-                </strong>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '1px', color: '#701a75', fontSize: '7.4px', lineHeight: 1.2 }}>
-                  <div>
-                    • <strong style={{ color: '#86198f' }}>{isEn ? '1. Cryptography: ' : '1. كسر وتأمين التشفير: '}</strong>
-                    {isEn ? (
-                      <span>Factoring massive prime numbers & breaking RSA keys in minutes (<strong style={{ color: '#7c3aed' }}>Shor’s algorithm</strong>).</span>
-                    ) : (
-                      <span>تحليل الأعداد الأولية الفلكية وفك تشفير مفاتيح RSA في دقائق (<strong style={{ color: '#7c3aed' }}>خوارزمية شور</strong>).</span>
-                    )}
-                  </div>
-                  <div>
-                    • <strong style={{ color: '#86198f' }}>{isEn ? '2. Drug Discovery: ' : '2. محاكاة الجزيئات والأدوية: '}</strong>
-                    {isEn ? (
-                      <span>Simulating complex chemical bonds & protein folding to engineer cures.</span>
-                    ) : (
-                      <span>محاكاة الروابط الكيميائية وتفاعلات البروتينات المعقدة لابتكار علاجات جديدة.</span>
-                    )}
-                  </div>
-                  <div>
-                    • <strong style={{ color: '#86198f' }}>{isEn ? '3. Massive Optimization: ' : '3. مسائل التحسين اللوجستي: '}</strong>
-                    {isEn ? (
-                      <span>Evaluating billions of global flight routes, power grids & supply chains in seconds.</span>
-                    ) : (
-                      <span>فحص مليارات المسارات اللوجستية وشبكات الطاقة والطيران واختيار الأمثل فورياً.</span>
-                    )}
-                  </div>
-                  <div>
-                    • <strong style={{ color: '#86198f' }}>{isEn ? '4. Superconductors: ' : '4. المواد فائقة التوصيل: '}</strong>
-                    {isEn ? (
-                      <span>Designing room-temperature lossless conductors & sustainable materials.</span>
-                    ) : (
-                      <span>تصميم مواد فائقة التوصيل تعمل في درجات حرارة عادية دون مقاومة أو هدر للطاقة.</span>
-                    )}
-                  </div>
-                </div>
+              {/* Core Principle & Role */}
+              <div style={{ backgroundColor: '#fdf4ff', border: '1px solid #f5d0fe', borderRadius: '3px', padding: '2.5px 4.5px', marginBottom: '2.5px', color: '#701a75', fontSize: '7.6px' }}>
+                • <strong style={{ color: '#86198f' }}>{isEn ? 'Superposition & Speedup: ' : 'مبدأ التراكب والسرعة الفائقة: '}</strong>
+                {isEn ? (
+                  <span>Uses principles of quantum mechanics; expected to dramatically speed up computations that are difficult or impossible for traditional computers (e.g. cryptography, molecular simulation).</span>
+                ) : (
+                  <span>تعتمد على مبادئ ميكانيكا الكم؛ ويُتوقع أن تسرع بشكل هائل العمليات الحسابية المعقدة التي يصعب أو يستحيل على الحواسيب التقليدية حلها (مثل التشفير ومحاكاة الجزيئات).</span>
+                )}
               </div>
 
-              {/* Official Analogy (Car vs Bike) & Exam Traps */}
-              <div style={{ backgroundColor: '#f8fafc', border: '1px solid #cbd5e1', borderRadius: '3px', padding: '2.5px 4.5px' }}>
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2px', marginBottom: '1.5px', fontSize: '7.3px' }}>
-                  <div style={{ backgroundColor: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '2px', padding: '1.5px 3px' }}>
-                    <strong style={{ color: '#1e293b' }}>🚗 {isEn ? 'Car (Classical):' : 'السيارة (الكلاسيكي):'}</strong>
-                    <span style={{ color: '#475569' }}> {isEn ? 'Fast on open highways (daily PC tasks).' : 'سريعة ومثالية للطرق المفتوحة والمهام اليومية.'}</span>
-                  </div>
-                  <div style={{ backgroundColor: '#ffffff', border: '1px solid #d8b4fe', borderRadius: '2px', padding: '1.5px 3px' }}>
-                    <strong style={{ color: '#7c3aed' }}>🚲 {isEn ? 'Bike (Quantum):' : 'الدراجة (الكمومي):'}</strong>
-                    <span style={{ color: '#581c87' }}> {isEn ? 'Winding alleys (cryptography & molecules).' : 'تنفذ في الأزقة الضيقة (المسائل التشفيرية المستحيلة).'}</span>
-                  </div>
-                </div>
-                <div style={{ color: '#991b1b', fontSize: '7.3px', lineHeight: 1.2 }}>
-                  ⚡ <strong style={{ color: '#991b1b' }}>{isEn ? 'Exam Traps: ' : 'فخاخ الامتحان: '}</strong>
-                  {isEn ? (
-                    <span>Quantum is <strong style={{ color: '#b91c1c' }}>NOT a PC replacement</strong>; requires extreme cooling near absolute zero (-273°C), and <strong style={{ color: '#b91c1c' }}>will NOT speed up web browsing or gaming</strong>!</span>
-                  ) : (
-                    <span>الحاسوب الكمومي <strong style={{ color: '#b91c1c', textDecoration: 'underline' }}>ليس بديلاً للحاسوب الشخصي (PC)</strong>؛ يتطلب تبريداً فائقاً (الصفر المطلق -273°C)، و<strong style={{ color: '#b91c1c' }}>لن يسرع تصفح الويب أو الألعاب</strong>!</span>
-                  )}
-                </div>
+              {/* Exam Trap */}
+              <div style={{ backgroundColor: '#fef2f2', border: '1px solid #fecaca', borderRadius: '2px', padding: '2px 4px', color: '#991b1b', fontSize: '7.4px' }}>
+                ⚡ <strong>{isEn ? 'Exam Trap: ' : 'فخ الامتحان: '}</strong>
+                {isEn ? 'Quantum computing is NOT a general PC replacement; does not speed up daily web browsing or office tasks, and requires cryogenic cooling near absolute zero (-273°C).' : 'الحوسبة الكمومية ليست بديلاً عاماً للحواسيب الشخصية (PC)؛ ولا تسرع تصفح الويب اليومي، وتتطلب تبريداً فائقاً يقترب من الصفر المطلق (-273°C).'}
               </div>
 
             </div>
@@ -684,10 +611,10 @@ export default function Sheet1TechFoundations({ sheet1, data, isEn, isRTL, zoomL
                 <span style={{ color: '#dc2626', fontWeight: 800 }}>⟶</span>
                 <span style={{ border: '1px dashed #cbd5e1', padding: '2px 4px' }}>{isEn ? 'Output Layer' : 'طبقة الإخراج'}</span>
               </div>
-              <div style={{ backgroundColor: '#fef2f2', color: '#991b1b', padding: '2.5px 5px', borderRadius: '2px', marginTop: '2.5px', fontWeight: 700, fontSize: '8.4px', lineHeight: 1.34 }}>
+              <div style={{ backgroundColor: '#eff6ff', border: '1px solid #bfdbfe', color: '#1e40af', padding: '2.5px 5px', borderRadius: '2px', marginTop: '2.5px', fontWeight: 700, fontSize: '8.0px', lineHeight: 1.25 }}>
                 {isEn
-                  ? 'Learning happens strictly by adjusting Synaptic Weights; neuron count remains constant!'
-                  : 'التعلم يتم حصراً بتعديل أوزان الروابط المشبكية؛ عدد الخلايا العصبية ثابت لا يزيد!'}
+                  ? 'Neural Learning Mechanism: Learning occurs by iteratively adjusting connection weights during training to minimize output errors.'
+                  : 'آلية تعلم الشبكة العصبية: يحدث التعلم عبر التعديل التدريجي لأوزان الروابط (Connection Weights) أثناء التدريب لتقليل نسبة الخطأ.'}
               </div>
             </div>
 
@@ -711,22 +638,24 @@ export default function Sheet1TechFoundations({ sheet1, data, isEn, isRTL, zoomL
               </div>
             </div>
 
-            {/* Case Studies */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '3px', fontSize: '8.4px' }}>
-              <div style={{ backgroundColor: '#fff7ed', border: '1px solid #fed7aa', borderRadius: '2px', padding: '3px 5px' }}>
-                <strong style={{ color: '#9a3412', display: 'block' }}>Mata v. Avianca:</strong>
-                <span style={{ color: '#7c2d12' }}>{isEn ? 'Lawyer penalized: fake legal precedents.' : 'تغريم محامٍ: سوابق وهمية بهلوسة خادعة.'}</span>
+            {/* Generative AI Hallucination & School Verification Rule (Book p. 16) */}
+            <div style={{ backgroundColor: "#fffbeb", border: "1px solid #fde68a", borderRadius: "3px", padding: "3px 5px", fontSize: "7.8px", lineHeight: 1.25 }}>
+              <div style={{ fontWeight: 800, color: "#b45309", marginBottom: "1px" }}>
+                {isEn ? "GenAI Hallucination & Reliable Sources (Book p. 16):" : "هلوسة الذكاء التوليدي والتحقق من المصادر (ص 16):"}
               </div>
-              <div style={{ backgroundColor: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '2px', padding: '3px 5px' }}>
-                <strong style={{ color: '#166534', display: 'block' }}>{isEn ? 'Precision Ag:' : 'الزراعة الدقيقة:'}</strong>
-                <span style={{ color: '#14532d' }}>{isEn ? 'Satellite + soil sensors save water.' : 'دمج صور الأقمار وحساسات التربة.'}</span>
+              <div style={{ color: "#78350f" }}>
+                {isEn ? (
+                  <span><strong>Hallucination: </strong>AI produces text that sounds plausible but is factually incorrect. In school reports, learners must never copy outputs blindly; always verify claims using <strong style={{ color: "#9a3412" }}>Reliable Sources</strong> (primary authoritative references).</span>
+                ) : (
+                  <span><strong>الهلوسة (Hallucination): </strong>توليد نصوص تبدو مقنعة لكنها غير صحيحة واقعياً. في الواجبات المدرسية، يحظر نسخ المخرجات دون تدقيق؛ ويجب دائماً التحقق عبر <strong style={{ color: "#9a3412" }}>المصادر الموثوقة (Reliable Sources)</strong> كالمراجع والكتب المعتمدة.</span>
+                )}
               </div>
             </div>
 
             {/* Narrow AI & Exam Traps */}
-            <div style={{ backgroundColor: '#fef2f2', border: '1.5px solid #fecaca', borderRadius: '4px', padding: '4px 6px', fontSize: '8.6px', color: '#7f1d1d', lineHeight: 1.35 }}>
-              <strong style={{ color: '#991b1b' }}>{isEn ? 'Exam Traps (1-2): ' : 'فخاخ امتحانية حاسمة (1-2): '}</strong>
-              <span>{isEn ? 'All current AI is Narrow AI. All DL is ML, but NOT all ML is deep. Hallucination is NOT lying with intent!' : 'كل الـ AI الحالي ضيق (Narrow). كل DL هو ML، ولكن ليس كل ML عميق. الهلوسة ليست كذباً متعمداً بل استدلال احتمالي!'}</span>
+            <div style={{ backgroundColor: "#fef2f2", border: "1.5px solid #fecaca", borderRadius: "4px", padding: "3.5px 5.5px", fontSize: "8.0px", color: "#7f1d1d", lineHeight: 1.28 }}>
+              <strong style={{ color: "#991b1b" }}>{isEn ? "Exam Traps (1-2): " : "فخاخ امتحانية حاسمة (1-2): "}</strong>
+              <span>{isEn ? "All current AI is Narrow AI. All DL is ML, but NOT all ML is deep. Hallucination is NOT lying with intent!" : "كل الـ AI الحالي ضيق (Narrow AI). كل DL هو ML، ولكن ليس كل ML عميقاً. الهلوسة ليست كذباً متعمداً بل استدلال احتمالي!"}</span>
             </div>
           </div>
 

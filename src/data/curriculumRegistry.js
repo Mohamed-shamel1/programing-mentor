@@ -56,6 +56,7 @@ export const CURRICULUM_LESSONS = [
     examEn: lesson01ExamDataEn,
     examHash: '#exam-1-1',
   },
+
   {
     id: 'lesson-1-2',
     code: '1-2',

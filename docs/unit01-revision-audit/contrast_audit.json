@@ -1,0 +1,322 @@
+[
+  {
+    "tag": "span",
+    "text": "SHEET 1 // TECH FOUNDATIONS & AI AR",
+    "color": "rgb(255, 255, 255)",
+    "bgColor": "rgb(15, 23, 42)",
+    "fontSize": "10.5px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "h2",
+    "text": "المعمارية التقنية والتأسيس الهندسي ",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "13.5px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "span",
+    "text": "تطور تكنولوجيا المعلومات وقانون مور",
+    "color": "rgb(71, 85, 105)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "10px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "01 / 02",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(226, 232, 240)",
+    "fontSize": "10px",
+    "fontWeight": "800"
+  },
+  {
+    "tag": "strong",
+    "text": "قاعدة الإطلاق غلط:",
+    "color": "rgb(180, 83, 9)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "9.3px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "أي اختيار يحتوي على صيغ الجزم المطل",
+    "color": "rgb(69, 26, 3)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "8.8px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "strong",
+    "text": "المشتت العابر للدروس:",
+    "color": "rgb(180, 83, 9)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "9.3px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "واضع الامتحان يضع خيارات صحيحة علمي",
+    "color": "rgb(69, 26, 3)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "8.8px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "strong",
+    "text": "سؤال النفي الخفي:",
+    "color": "rgb(180, 83, 9)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "9.3px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "انتبه بشدة لألفاظ النفي: (ما عدا، ل",
+    "color": "rgb(69, 26, 3)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "8.8px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "strong",
+    "text": "يُقلل مش يمنع:",
+    "color": "rgb(180, 83, 9)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "9.3px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "التقنيات الحديثة مثل الحوسبة الطرفي",
+    "color": "rgb(69, 26, 3)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "8.8px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "span",
+    "text": "1-1",
+    "color": "rgb(255, 255, 255)",
+    "bgColor": "rgb(37, 99, 235)",
+    "fontSize": "9px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "strong",
+    "text": "الحقب الخمس لتطور تكنولوجيا المعلوم",
+    "color": "rgb(30, 58, 138)",
+    "bgColor": "rgb(248, 250, 252)",
+    "fontSize": "11px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "جدول الوزارة ص 4",
+    "color": "rgb(30, 64, 175)",
+    "bgColor": "rgb(219, 234, 254)",
+    "fontSize": "8px",
+    "fontWeight": "800"
+  },
+  {
+    "tag": "strong",
+    "text": "مفهوم IT الوزاري:",
+    "color": "rgb(30, 64, 175)",
+    "bgColor": "rgb(239, 246, 255)",
+    "fontSize": "7.8px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "strong",
+    "text": "(جمع، وتخزين، ومعالجة، ونقل، واستخد",
+    "color": "rgb(29, 78, 216)",
+    "bgColor": "rgb(219, 234, 254)",
+    "fontSize": "7.8px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "th",
+    "text": "الفترة الزمنية",
+    "color": "rgb(6, 12, 26)",
+    "bgColor": "rgb(243, 246, 251)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "th",
+    "text": "التقنيات والأحداث الرئيسية",
+    "color": "rgb(6, 12, 26)",
+    "bgColor": "rgb(243, 246, 251)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "th",
+    "text": "التأثير على المجتمع",
+    "color": "rgb(6, 12, 26)",
+    "bgColor": "rgb(243, 246, 251)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "td",
+    "text": "الأربعينيات - الستينيات",
+    "color": "rgb(159, 18, 57)",
+    "bgColor": "rgb(255, 241, 242)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "strong",
+    "text": "الحواسيب الإلكترونية والصمامات المف",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.9px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "ظهور الحواسيب الإلكترونية الأولى (و",
+    "color": "rgb(51, 65, 85)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "span",
+    "text": "استُخدم أساساً للأغراض العسكرية وال",
+    "color": "rgb(30, 41, 59)",
+    "bgColor": "rgb(248, 250, 252)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "td",
+    "text": "السبعينيات - الثمانينيات",
+    "color": "rgb(159, 18, 57)",
+    "bgColor": "rgb(255, 241, 242)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "strong",
+    "text": "انتشار الحواسيب الشخصية (PCs)",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.9px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "انتشار الحواسيب الشخصية (PCs)؛ ابتك",
+    "color": "rgb(51, 65, 85)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "span",
+    "text": "بداية استخدام الأفراد للحاسب بالمنا",
+    "color": "rgb(30, 41, 59)",
+    "bgColor": "rgb(248, 250, 252)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "td",
+    "text": "التسعينيات",
+    "color": "rgb(159, 18, 57)",
+    "bgColor": "rgb(255, 241, 242)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "strong",
+    "text": "الإنترنت التجاري وظهور الويب",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.9px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "إتاحة الإنترنت للاستخدام التجاري؛ ظ",
+    "color": "rgb(51, 65, 85)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "span",
+    "text": "انتشار الوصول العالمي إلى المعلومات",
+    "color": "rgb(30, 41, 59)",
+    "bgColor": "rgb(248, 250, 252)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "td",
+    "text": "العقد الأول من الألفية (2000s)",
+    "color": "rgb(159, 18, 57)",
+    "bgColor": "rgb(255, 241, 242)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "strong",
+    "text": "ظهور الهواتف الذكية",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.9px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "ظهور الهواتف الذكية (آيفون 2007 وغي",
+    "color": "rgb(51, 65, 85)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "span",
+    "text": "انتشار سريع وواسع للإنترنت عبر الهو",
+    "color": "rgb(30, 41, 59)",
+    "bgColor": "rgb(248, 250, 252)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "td",
+    "text": "العقد الثاني فصاعداً (2010+)",
+    "color": "rgb(159, 18, 57)",
+    "bgColor": "rgb(255, 241, 242)",
+    "fontSize": "7.8px",
+    "fontWeight": "900"
+  },
+  {
+    "tag": "strong",
+    "text": "انتشار الحوسبة السحابية و AI",
+    "color": "rgb(15, 23, 42)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.9px",
+    "fontWeight": "700"
+  },
+  {
+    "tag": "span",
+    "text": "انتشار الحوسبة السحابية (Cloud Comp",
+    "color": "rgb(51, 65, 85)",
+    "bgColor": "rgb(255, 255, 255)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  },
+  {
+    "tag": "span",
+    "text": "تحليل البيانات الضخمة والذكاء الاصط",
+    "color": "rgb(30, 41, 59)",
+    "bgColor": "rgb(248, 250, 252)",
+    "fontSize": "7.6px",
+    "fontWeight": "400"
+  }
+]

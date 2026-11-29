@@ -159,6 +159,24 @@ export default function HomePage({ onNavigate }) {
                 </button>
                 <button
                   type="button"
+                  onClick={() => onNavigate(VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET)}
+                  style={{
+                    backgroundColor: 'var(--color-navy-900, #0f172a)',
+                    color: '#c4b5fd',
+                    border: '1px solid #7c3aed',
+                    padding: '8px 16px',
+                    borderRadius: 'var(--radius-xs)',
+                    fontFamily: 'var(--font-heading)',
+                    fontSize: 'var(--font-size-sm)',
+                    fontWeight: 'bold',
+                    cursor: 'pointer',
+                    boxShadow: '0 2px 8px rgba(124, 58, 237, 0.25)',
+                  }}
+                >
+                  {language === 'en' ? 'Chapter 3: Three Tiers Booklet (A4)' : 'ملزمة تطبيقات الويب (A4)'}
+                </button>
+                <button
+                  type="button"
                   onClick={() => onNavigate(VIEWS.LESSON_1_1_CHEAT_SHEET)}
                   style={{
                     backgroundColor: 'var(--color-amber-600)',

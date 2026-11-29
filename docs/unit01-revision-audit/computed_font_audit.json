@@ -1,0 +1,320 @@
+[
+  {
+    "sheet": 1,
+    "totalTextElements": 254,
+    "minFontSizePx": 6.5,
+    "minFontSizePt": "4.88pt",
+    "maxFontSizePx": 16,
+    "maxFontSizePt": "12.00pt",
+    "avgFontSizePx": "8.11",
+    "avgFontSizePt": "6.09pt",
+    "medianFontSizePx": 7.8,
+    "fontSizeDistribution": {
+      "10.5px": 1,
+      "13.5px": 1,
+      "10.0px": 2,
+      "9.0px": 13,
+      "9.3px": 4,
+      "8.8px": 13,
+      "11.0px": 2,
+      "8.0px": 10,
+      "7.8px": 54,
+      "16.0px": 1,
+      "7.6px": 39,
+      "7.9px": 6,
+      "8.4px": 25,
+      "8.2px": 9,
+      "7.2px": 3,
+      "6.5px": 4,
+      "8.3px": 3,
+      "7.5px": 31,
+      "7.4px": 10,
+      "9.5px": 2,
+      "11.2px": 2,
+      "8.5px": 4,
+      "8.6px": 10,
+      "8.1px": 4,
+      "8.7px": 1
+    },
+    "countUnder9px": 226,
+    "countUnder10px": 19,
+    "sampleUnder9px": [
+      {
+        "tag": "span",
+        "fontSizePx": 8.8,
+        "fontSizePt": "6.60pt",
+        "fontWeight": "400",
+        "lineHeightPx": "11.8px",
+        "text": "أي اختيار يحتوي على صيغ الجزم المطلق مثل (فقط، حصرياً، دائماً، تماماً،"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8.8,
+        "fontSizePt": "6.60pt",
+        "fontWeight": "400",
+        "lineHeightPx": "11.8px",
+        "text": "واضع الامتحان يضع خيارات صحيحة علمياً لكنها تنتمي لدرس آخر (مثال: سؤال"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8.8,
+        "fontSizePt": "6.60pt",
+        "fontWeight": "400",
+        "lineHeightPx": "11.8px",
+        "text": "انتبه بشدة لألفاظ النفي: (ما عدا، لا يُعد، ليس من، العبارة غير الصحيحة"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8.8,
+        "fontSizePt": "6.60pt",
+        "fontWeight": "400",
+        "lineHeightPx": "11.8px",
+        "text": "التقنيات الحديثة مثل الحوسبة الطرفية والصيانة التنبؤية \"تقلل زمن الاست"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "800",
+        "lineHeightPx": "12.8px",
+        "text": "جدول الوزارة ص 4"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "مفهوم IT الوزاري: استخدام الأجهزة والبرمجيات والشبكات لـ (جمع، وتخزين،"
+      },
+      {
+        "tag": "strong",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "700",
+        "lineHeightPx": "9.8px",
+        "text": "مفهوم IT الوزاري:"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "استخدام الأجهزة والبرمجيات والشبكات لـ (جمع، وتخزين، ومعالجة، ونقل، وا"
+      },
+      {
+        "tag": "strong",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "700",
+        "lineHeightPx": "9.8px",
+        "text": "(جمع، وتخزين، ومعالجة، ونقل، واستخدام)"
+      },
+      {
+        "tag": "table",
+        "fontSizePx": 7.6,
+        "fontSizePt": "5.70pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.3px",
+        "text": "الفترة الزمنيةالتقنيات والأحداث الرئيسيةالتأثير على المجتمعالأربعينيات"
+      },
+      {
+        "tag": "thead",
+        "fontSizePx": 7.6,
+        "fontSizePt": "5.70pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.3px",
+        "text": "الفترة الزمنيةالتقنيات والأحداث الرئيسيةالتأثير على المجتمع"
+      },
+      {
+        "tag": "tr",
+        "fontSizePx": 7.6,
+        "fontSizePt": "5.70pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.3px",
+        "text": "الفترة الزمنيةالتقنيات والأحداث الرئيسيةالتأثير على المجتمع"
+      },
+      {
+        "tag": "th",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "900",
+        "lineHeightPx": "9.5px",
+        "text": "الفترة الزمنية"
+      },
+      {
+        "tag": "th",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "900",
+        "lineHeightPx": "9.5px",
+        "text": "التقنيات والأحداث الرئيسية"
+      },
+      {
+        "tag": "th",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "900",
+        "lineHeightPx": "9.5px",
+        "text": "التأثير على المجتمع"
+      }
+    ]
+  },
+  {
+    "sheet": 2,
+    "totalTextElements": 268,
+    "minFontSizePx": 7,
+    "minFontSizePt": "5.25pt",
+    "maxFontSizePx": 13.5,
+    "maxFontSizePt": "10.13pt",
+    "avgFontSizePx": "8.22",
+    "avgFontSizePt": "6.17pt",
+    "medianFontSizePx": 8.3,
+    "fontSizeDistribution": {
+      "10.5px": 1,
+      "13.5px": 1,
+      "10.0px": 3,
+      "7.8px": 7,
+      "8.0px": 30,
+      "8.3px": 77,
+      "7.4px": 5,
+      "9.0px": 11,
+      "11.0px": 4,
+      "7.2px": 17,
+      "8.5px": 7,
+      "8.4px": 30,
+      "8.9px": 2,
+      "8.8px": 11,
+      "8.2px": 33,
+      "7.7px": 12,
+      "7.0px": 7,
+      "7.6px": 2,
+      "7.5px": 8
+    },
+    "countUnder9px": 248,
+    "countUnder10px": 11,
+    "sampleUnder9px": [
+      {
+        "tag": "span",
+        "fontSizePx": 7.8,
+        "fontSizePt": "5.85pt",
+        "fontWeight": "800",
+        "lineHeightPx": "12.5px",
+        "text": "مصفوفة فك الاشتباك الوزارية ومفاتيح الحل السريعة"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "فحص الجودة (Quality Inspection): كاميرات رؤية على السير تفحص المنتج ال"
+      },
+      {
+        "tag": "strong",
+        "fontSizePx": 8.3,
+        "fontSizePt": "6.23pt",
+        "fontWeight": "700",
+        "lineHeightPx": "10.1px",
+        "text": "فحص الجودة (Quality Inspection):"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "كاميرات رؤية على السير تفحص المنتج النهائي لرصد العيب الحالي فوراً وعز"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "الصيانة التنبؤية (Predictive Maint): حساسات اهتزاز/حرارة على الماكينة "
+      },
+      {
+        "tag": "strong",
+        "fontSizePx": 8.3,
+        "fontSizePt": "6.23pt",
+        "fontWeight": "700",
+        "lineHeightPx": "10.1px",
+        "text": "الصيانة التنبؤية (Predictive Maint):"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "حساسات اهتزاز/حرارة على الماكينة لتحليل القياسات وتوقع العطل المستقبلي"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 7.4,
+        "fontSizePt": "5.55pt",
+        "fontWeight": "800",
+        "lineHeightPx": "8.5px",
+        "text": "⚡ كاميرا + منتج نهائي = جودة | حساسات + ماكينة = صيانة تنبؤية"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "الشفافية (Transparency): إعلام المستخدم مسبقاً بوجود نظام AI وتوضيح حد"
+      },
+      {
+        "tag": "strong",
+        "fontSizePx": 8.3,
+        "fontSizePt": "6.23pt",
+        "fontWeight": "700",
+        "lineHeightPx": "10.1px",
+        "text": "الشفافية (Transparency):"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "إعلام المستخدم مسبقاً بوجود نظام AI وتوضيح حدوده العامة (لا تكفي وحدها"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "الذكاء المفسر (XAI): كشف أوزان ونسب أسباب قرار فردي محدد لتمكين التدقي"
+      },
+      {
+        "tag": "strong",
+        "fontSizePx": 8.3,
+        "fontSizePt": "6.23pt",
+        "fontWeight": "700",
+        "lineHeightPx": "10.1px",
+        "text": "الذكاء المفسر (XAI):"
+      },
+      {
+        "tag": "span",
+        "fontSizePx": 8,
+        "fontSizePt": "6.00pt",
+        "fontWeight": "400",
+        "lineHeightPx": "9.8px",
+        "text": "كشف أوزان ونسب أسباب قرار فردي محدد لتمكين التدقيق البشري والطعن والاس"
+      },
+      {
+        "tag": "div",
+        "fontSizePx": 7.4,
+        "fontSizePt": "5.55pt",
+        "fontWeight": "800",
+        "lineHeightPx": "8.5px",
+        "text": "⚡ إعلام بوجود النظام = شفافية | كشف أوزان وأسباب القرار = XAI"
+      }
+    ]
+  }
+]

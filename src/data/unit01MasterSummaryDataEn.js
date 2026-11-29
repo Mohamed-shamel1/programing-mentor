@@ -120,36 +120,28 @@ export const unit01MasterSummaryDataEn = {
           { name: 'LiDAR Sensors (LiDAR)', role: 'Pulsed 3D laser scanning to build an instant 3D depth map around the car.' },
           { name: 'Edge Computing (Edge)', role: 'Onboard processors executing emergency braking in milliseconds (0-Latency).' }
         ],
-        examTip: 'Exam Alert: Cloud computing CANNOT be used for emergency braking due to latency and signal loss risks! Cloud is strictly for weekly trip logs and map updates.'
+        examTip: 'Edge Computing processes data locally, reducing latency and enabling faster decisions in autonomous vehicles. Sending data to the remote cloud causes latency; in high-speed driving, delayed decisions may increase accident risks.'
       },
 
       // Quantum Computing, Qubit & Math Problems (Textbook p. 6)
       quantumComputing: {
-        title: 'Quantum Computing, Qubit & Math Problems Hub (Textbook p. 6)',
-        coreLaw: 'Superposition Math Law: An n-qubit quantum register represents and processes (2^n) states simultaneously.',
+        title: 'Quantum Computing & Qubit (Textbook pp. 6-7)',
+        coreLaw: 'Classical Bit represents either 0 or 1. A Qubit can exist in a superposition of 0 and 1 before measurement.',
         bitVsQubit: {
-          bit: 'Classical Bit: Strictly binary deterministic value (either 0 or 1); 3 bits represent only 1 of 8 states at any single instant.',
-          qubit: 'Quantum Qubit: Harnesses Superposition to exist as a probability mixture of 0 and 1 simultaneously.'
+          bit: 'Classical Bit: Represents either 0 or 1 (holds strictly 1 state at a time).',
+          qubit: 'Quantum Qubit: Can exist in a superposition of 0 and 1 before measurement.'
         },
-        mathProblems: [
-          { qubits: '1 Qubit', states: '2^1 = 2 states simultaneously (0 and 1 at the same split-second).' },
-          { qubits: '2 Qubits', states: '2^2 = 4 states simultaneously (00, 01, 10, 11).' },
-          { qubits: '3 Qubits', states: '2^3 = 8 states simultaneously (Crucial Exam Question!).' },
-          { qubits: 'n Qubits', states: '2^n simultaneous states in parallel.' }
-        ],
         applications: [
-          { domain: 'Cryptographic Ciphers (Cryptography)', desc: 'Factoring astronomical prime numbers and cracking RSA encryption in minutes (Shor’s algorithm).' },
-          { domain: 'Molecular Simulation & Drug Discovery', desc: 'Simulating quantum molecular bonds and complex proteins to engineer breakthrough medications.' },
-          { domain: 'Massive Optimization Problems', desc: 'Analyzing billions of flight logistics, power grid distributions, and routing combinations in seconds.' },
-          { domain: 'Superconductors & Materials Science', desc: 'Designing room-temperature lossless energy conductors.' }
+          { domain: 'Cryptography & Molecular Simulation', desc: 'Harnesses quantum mechanics principles to dramatically speed up computations that are difficult or impossible for traditional computers.' },
+          { domain: 'Complex Optimization', desc: 'Evaluating vast problem spaces in a fraction of traditional computing time.' }
         ],
         analogy: {
           classicalCar: 'The Car (Classical PC): Fast and perfect on open highways for everyday tasks and office software.',
-          quantumBike: 'The Bicycle (Quantum Computer): Expertly maneuvers through winding alleys (cryptography and molecular modeling).'
+          quantumBike: 'The Bicycle (Quantum Computer): Expertly maneuvers through winding alleys (specific complex mathematical challenges).'
         },
         examTraps: [
-          'A quantum computer is NOT a general PC replacement; it requires cryogenic cooling near absolute zero (-273°C).',
-          'Quantum computers do NOT accelerate daily web browsing or video gaming; advantage is strictly for specific quantum algorithms.'
+          'A quantum computer is NOT a general PC replacement; it will not speed up daily web browsing or gaming, and requires cryogenic cooling near absolute zero (-273°C).',
+          'Quantum computing speedup applies specifically to quantum-mechanical algorithms, not routine computing tasks.'
         ]
       },
 
@@ -439,7 +431,7 @@ export const unit01MasterSummaryDataEn = {
         'Recommender systems operate on probabilistic estimation; phrases claiming "100% guaranteed accuracy" are incorrect distractors.',
         'Ethical judgments, privacy, and fairness fall under "Demands Caution", NEVER choose them under "What AI Excels At".',
         'Predictive maintenance requires continuous historical sensor telemetry (data); without real-time sensors, failure forecasting is impossible.',
-        'In medical diagnosis: AI assists the human doctor; automatic unverified clinical treatment decisions violate official safety guidelines.'
+        'In healthcare: AI assists in medical image diagnosis; Human Judgment by a licensed doctor is necessary to review and confirm important medical decisions.'
       ]
     },
 

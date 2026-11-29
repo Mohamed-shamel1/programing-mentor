@@ -1,9 +1,15 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import {
-  MINISTRY_ASSESSMENTS_HIERARCHY,
-  getQuestionsByFilter,
-  getAssessmentMeta,
+  MINISTRY_ASSESSMENTS_HIERARCHY as U2_HIERARCHY,
+  getQuestionsByFilter as getU2QuestionsByFilter,
+  getAssessmentMeta as getU2AssessmentMeta,
 } from '../../../data/ministryUnit02AssessmentsData.js';
+import {
+  MINISTRY_ASSESSMENTS_HIERARCHY as U1_HIERARCHY,
+  getQuestionsByFilter as getU1QuestionsByFilter,
+  getAssessmentMeta as getU1AssessmentMeta,
+  getQuickRevisionQuestions as getU1QuickRevisionQuestions,
+} from '../../../data/ministryUnit01AssessmentsData.js';
 import AssessmentSelector from './AssessmentSelector.jsx';
 import InteractiveQuestionStage from './InteractiveQuestionStage.jsx';
 import './styles/ministryAssessments.css';
@@ -12,6 +18,8 @@ import './styles/ministryAssessments.css';
  * MinistryAssessmentPortal
  * Main orchestrator for Ministry Official Assessments (Teacher Classroom Mode).
  * Supports:
+ *   - Unit 1 (Information Technology) and Unit 2 (Cybersecurity)
+ *   - Quick Revision Mode (curated 28 high-yield questions for Unit 1)
  *   - Hierarchical assessment selector (Lesson -> Type -> Model)
  *   - Single question presentation stage
  *   - Automatic hide-state reset on question changes
@@ -21,20 +29,41 @@ import './styles/ministryAssessments.css';
  *   - Seamless state preservation when jumping to/from the A4 revision sheet
  */
 export default function MinistryAssessmentPortal({
+  unitId = 'unit-02',
+  initialMode = 'standard',
   onBackToApp,
   onNavigateToRevisionSheet,
   initialState = null,
 }) {
+  const isUnit01 = unitId === 'unit-01';
+
+  // Appropriate Hierarchy & Helpers
+  const hierarchy = isUnit01 ? U1_HIERARCHY : U2_HIERARCHY;
+  const defaultLessonId = isUnit01 ? 'lesson-1-1' : 'lesson-2-1';
+  const defaultTypeId = isUnit01 ? 'performance_tasks' : 'weekly_assessment';
+  const defaultModelId = isUnit01 ? 'period_1' : 'model_a';
+  const unitTitleAr = isUnit01
+    ? 'الوحدة الأولى: تكنولوجيا المعلومات والمجتمع'
+    : 'الوحدة الثانية: الأمن السيبراني';
+
+  // Mode: 'standard' (by section) vs 'quick' (28 high-yield questions)
+  const [mode, setMode] = useState(() => initialState?.mode || initialMode);
+
   // Navigation & Selection State
-  const [viewMode, setViewMode] = useState(() => (initialState ? 'stage' : 'selector'));
+  const [viewMode, setViewMode] = useState(() => {
+    if (initialState) return 'stage';
+    if (initialMode === 'quick') return 'stage';
+    return 'selector';
+  });
+
   const [selectedLessonId, setSelectedLessonId] = useState(
-    () => initialState?.lessonId || 'lesson-2-1'
+    () => initialState?.lessonId || defaultLessonId
   );
   const [selectedTypeId, setSelectedTypeId] = useState(
-    () => initialState?.assessmentTypeId || 'weekly_assessment'
+    () => initialState?.assessmentTypeId || defaultTypeId
   );
   const [selectedModelId, setSelectedModelId] = useState(
-    () => initialState?.periodOrModelId || 'model_a'
+    () => initialState?.periodOrModelId || defaultModelId
   );
   const [filterType, setFilterType] = useState(
     () => initialState?.filterType || 'all'
@@ -52,23 +81,65 @@ export default function MinistryAssessmentPortal({
   // Fullscreen State
   const [isFullscreen, setIsFullscreen] = useState(false);
 
-  // Retrieve current questions based on selection and filter
+  // Retrieve current questions based on mode, selection and filter
   const questionsList = useMemo(() => {
-    return getQuestionsByFilter({
+    if (mode === 'quick' && isUnit01) {
+      const allQuick = getU1QuickRevisionQuestions();
+      if (filterType === 'essay') return allQuick.filter((q) => q.type === 'essay');
+      if (filterType === 'mcq') return allQuick.filter((q) => q.type === 'mcq');
+      return allQuick;
+    }
+
+    if (isUnit01) {
+      return getU1QuestionsByFilter({
+        lessonId: selectedLessonId,
+        assessmentTypeId: selectedTypeId,
+        periodOrModelId: selectedModelId,
+        filterType,
+      });
+    }
+
+    return getU2QuestionsByFilter({
       lessonId: selectedLessonId,
       assessmentTypeId: selectedTypeId,
       periodOrModelId: selectedModelId,
       filterType,
     });
-  }, [selectedLessonId, selectedTypeId, selectedModelId, filterType]);
+  }, [mode, isUnit01, selectedLessonId, selectedTypeId, selectedModelId, filterType]);
 
   // Current question object
   const currentQuestion = questionsList[currentQuestionIndex] || questionsList[0] || null;
 
   // Metadata
   const assessmentMeta = useMemo(() => {
-    return getAssessmentMeta(selectedLessonId, selectedTypeId, selectedModelId);
-  }, [selectedLessonId, selectedTypeId, selectedModelId]);
+    if (mode === 'quick' && isUnit01) {
+      return {
+        lesson: {
+          code: '⚡ U1',
+          shortTitleAr: 'المراجعة السريعة',
+          titleAr: 'المراجعة السريعة المركزة — الوحدة الأولى',
+          titleEn: 'Unit 1 Quick Revision',
+        },
+        assessmentType: {
+          id: 'quick_revision',
+          titleAr: '28 سؤالاً نموذجياً',
+          titleEn: '28 Curated Questions',
+        },
+        periodOrModel: {
+          id: 'curated_28',
+          titleAr: '7 أسئلة لكل درس (شاملة المنهج)',
+          titleEn: '7 Questions per Lesson',
+          sourcePage: 'Pages 3–29',
+          sourcePageAr: 'ص 3–29',
+        },
+      };
+    }
+
+    if (isUnit01) {
+      return getU1AssessmentMeta(selectedLessonId, selectedTypeId, selectedModelId);
+    }
+    return getU2AssessmentMeta(selectedLessonId, selectedTypeId, selectedModelId);
+  }, [mode, isUnit01, selectedLessonId, selectedTypeId, selectedModelId]);
 
   // Reset all revealed states (Crucial requirement: clean slate for new questions)
   const resetRevealStates = useCallback(() => {
@@ -147,7 +218,6 @@ export default function MinistryAssessmentPortal({
     if (viewMode !== 'stage') return;
 
     const handleKeyDown = (e) => {
-      // Don't intercept if user is typing in an input
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
 
       switch (e.key) {
@@ -203,10 +273,12 @@ export default function MinistryAssessmentPortal({
     handleToggleFullscreen,
   ]);
 
-  // Review Concept: Jump to Unit 2 Revision Sheet with state preserved
+  // Review Concept: Jump to Unit Revision Sheet with state preserved
   const handleReviewConcept = useCallback(() => {
     if (onNavigateToRevisionSheet) {
       onNavigateToRevisionSheet({
+        unitId,
+        mode,
         lessonId: selectedLessonId,
         assessmentTypeId: selectedTypeId,
         periodOrModelId: selectedModelId,
@@ -217,6 +289,8 @@ export default function MinistryAssessmentPortal({
     }
   }, [
     onNavigateToRevisionSheet,
+    unitId,
+    mode,
     selectedLessonId,
     selectedTypeId,
     selectedModelId,
@@ -228,8 +302,7 @@ export default function MinistryAssessmentPortal({
   // Step selection handlers
   const handleSelectLesson = (lessonId) => {
     setSelectedLessonId(lessonId);
-    // Auto-adjust type and model to first valid if needed
-    const lesson = MINISTRY_ASSESSMENTS_HIERARCHY.lessons.find((l) => l.id === lessonId);
+    const lesson = hierarchy.lessons.find((l) => l.id === lessonId);
     if (lesson && lesson.assessmentTypes.length > 0) {
       const type = lesson.assessmentTypes[0];
       setSelectedTypeId(type.id);
@@ -241,7 +314,7 @@ export default function MinistryAssessmentPortal({
 
   const handleSelectType = (typeId) => {
     setSelectedTypeId(typeId);
-    const lesson = MINISTRY_ASSESSMENTS_HIERARCHY.lessons.find((l) => l.id === selectedLessonId);
+    const lesson = hierarchy.lessons.find((l) => l.id === selectedLessonId);
     const type = lesson?.assessmentTypes.find((t) => t.id === typeId);
     if (type && type.periodsOrModels.length > 0) {
       setSelectedModelId(type.periodsOrModels[0].id);
@@ -253,6 +326,14 @@ export default function MinistryAssessmentPortal({
   };
 
   const handleLaunchSession = () => {
+    setMode('standard');
+    setCurrentQuestionIndex(0);
+    resetRevealStates();
+    setViewMode('stage');
+  };
+
+  const handleLaunchQuickRevision = () => {
+    setMode('quick');
     setCurrentQuestionIndex(0);
     resetRevealStates();
     setViewMode('stage');
@@ -267,7 +348,9 @@ export default function MinistryAssessmentPortal({
   if (viewMode === 'selector') {
     return (
       <AssessmentSelector
-        hierarchy={MINISTRY_ASSESSMENTS_HIERARCHY}
+        hierarchy={hierarchy}
+        unitTitleAr={unitTitleAr}
+        isUnit01={isUnit01}
         selectedLessonId={selectedLessonId}
         onSelectLesson={handleSelectLesson}
         selectedTypeId={selectedTypeId}
@@ -275,6 +358,7 @@ export default function MinistryAssessmentPortal({
         selectedModelId={selectedModelId}
         onSelectModel={handleSelectModel}
         onLaunchSession={handleLaunchSession}
+        onLaunchQuickRevision={isUnit01 ? handleLaunchQuickRevision : undefined}
         onBackToApp={onBackToApp}
         onOpenRevisionSheet={handleReviewConcept}
       />

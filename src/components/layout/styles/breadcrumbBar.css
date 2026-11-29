@@ -1,0 +1,103 @@
+/**
+ * BreadcrumbBar Styles
+ * Minimalist, academic breadcrumbs and contextual pagination controls.
+ */
+
+.breadcrumb-bar-container {
+  background-color: #0b1526;
+  border-bottom: 1px solid #1e293b;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  direction: rtl;
+  font-family: var(--font-cairo, 'Cairo', 'Segoe UI', system-ui, sans-serif);
+  font-size: 0.85rem;
+  color: #94a3b8;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-path {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb-link {
+  color: #94a3b8;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.breadcrumb-link:hover {
+  color: #38bdf8;
+}
+
+.breadcrumb-separator {
+  color: #475569;
+  font-size: 0.75rem;
+}
+
+.breadcrumb-active {
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
+.breadcrumb-pager-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breadcrumb-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background-color: #1e293b;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.breadcrumb-nav-btn:hover:not(:disabled) {
+  background-color: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+.breadcrumb-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.breadcrumb-btn-toc {
+  background-color: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.25);
+}
+.breadcrumb-btn-toc:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
+}
+
+@media (max-width: 640px) {
+  .breadcrumb-bar-container {
+    padding: 6px 14px;
+  }
+  .breadcrumb-pager-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

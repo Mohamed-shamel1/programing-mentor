@@ -185,8 +185,8 @@
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 3px;
-  padding: 1mm 1.5mm;
-  margin-bottom: 1mm;
+  padding: 0.8mm 1.2mm;
+  margin-bottom: 0.8mm;
   box-sizing: border-box;
 }
 
@@ -198,9 +198,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 0.8mm;
+  margin-bottom: 0.5mm;
   border-bottom: 1px solid #f1f5f9;
-  padding-bottom: 0.4mm;
+  padding-bottom: 0.3mm;
 }
 
 .unit02-card-title {
@@ -237,7 +237,7 @@
 }
 
 .compact-summary-table td {
-  padding: 0.55mm 1mm;
+  padding: 0.4mm 0.8mm;
   border-bottom: 1px solid #f8fafc;
   vertical-align: top;
 }
@@ -246,7 +246,107 @@
   border-bottom: none;
 }
 
-/* Visual 1: TLS Handshake Flow (4 stages) */
+/* Visual 1: TLS Handshake & CA Trust Cycle (4 Steps Grid + Roles Banner) */
+.tls-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8mm;
+  background: #f0fdf4;
+  border: 1px solid #a7f3d0;
+  border-radius: 3px;
+  padding: 0.8mm;
+  box-sizing: border-box;
+}
+
+.tls-step-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 2px;
+  padding: 0.5mm 0.8mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.tls-step-card-header {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 0.2mm;
+}
+
+.tls-step-num {
+  background: #047857;
+  color: #ffffff;
+  font-size: 5.4pt;
+  font-weight: 800;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.tls-step-name {
+  font-size: 6.1pt;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+  flex: 1;
+}
+
+.tls-step-desc-en {
+  font-size: 5.4pt;
+  color: #1e293b;
+  line-height: 1.15;
+  margin-bottom: 0.2mm;
+}
+
+.tls-step-desc-ar {
+  font-size: 5.1pt;
+  color: #475569;
+  font-family: 'Cairo', sans-serif;
+  line-height: 1.1;
+}
+
+/* Division of Roles Banner */
+.tls-roles-banner {
+  margin-top: 0.6mm;
+  padding: 0.4mm 0.8mm;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 2px;
+  font-size: 5.4pt;
+  line-height: 1.15;
+}
+
+.tls-roles-title {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #1d4ed8;
+  font-weight: 800;
+  font-size: 5.8pt;
+  margin-bottom: 0.1mm;
+}
+
+.tls-roles-text-en {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.tls-roles-text-ar {
+  color: #2563eb;
+  font-family: 'Cairo', sans-serif;
+  font-weight: 600;
+  margin-top: 0.1mm;
+}
+
+/* Legacy TLS flow fallback */
 .tls-flow-box {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -488,6 +588,8 @@
   grid-template-columns: repeat(4, 1fr);
   gap: 1.5mm;
 }
+
+
 
 .trap-item {
   background: #ffffff;

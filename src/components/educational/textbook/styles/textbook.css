@@ -1,0 +1,432 @@
+/**
+ * Academic Digital Textbook Styles
+ * Option B: Classic Textbook Aesthetic with Cream Paper (#fcfbf7), Deep Navy (#0f172a),
+ * and Dotted Leader Lines.
+ */
+
+.textbook-toc-wrapper {
+  min-height: 100vh;
+  background-color: #f4f1eb;
+  padding: 40px 20px 80px;
+  direction: rtl;
+  font-family: var(--font-cairo, 'Cairo', 'Segoe UI', system-ui, sans-serif);
+  color: #0f172a;
+}
+
+.textbook-paper {
+  max-width: 1060px;
+  margin: 0 auto;
+  background: #fcfbf7;
+  border: 1px solid #e7e2d6;
+  border-radius: 12px;
+  box-shadow:
+    0 1px 3px rgba(15, 23, 42, 0.05),
+    0 10px 30px -5px rgba(15, 23, 42, 0.08),
+    0 0 0 1px rgba(220, 215, 201, 0.4);
+  padding: 48px 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle book spine accent on the right in RTL */
+.textbook-paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 6px;
+  background: linear-gradient(to bottom, #d97706, #0284c7);
+  opacity: 0.85;
+}
+
+/* Header & Book Meta */
+.textbook-header {
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 24px;
+  margin-bottom: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.textbook-title-group h1 {
+  margin: 0 0 6px;
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.textbook-title-group h1 .book-icon {
+  color: #d97706;
+}
+
+.textbook-title-group .book-subtitle {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.textbook-meta-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  background: #f1ede4;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #e2dcce;
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+.textbook-meta-badge strong {
+  color: #0f172a;
+}
+
+/* Quick Navigation Anchor Bar */
+.toc-quick-anchors {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  background: #f8f6f0;
+  border-radius: 8px;
+  border: 1px dashed #d5cfc0;
+}
+
+.toc-anchor-pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1e293b;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.toc-anchor-pill:hover {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+  transform: translateY(-1px);
+}
+
+/* Unit Section Block */
+.toc-unit-block {
+  margin-bottom: 40px;
+  border-bottom: 1px solid #e5dfd2;
+  padding-bottom: 32px;
+}
+
+.toc-unit-block:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* Unit Header Banner */
+.toc-unit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.toc-unit-title-area {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toc-unit-badge {
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.toc-unit-title {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.toc-unit-english-title {
+  font-size: 0.95rem;
+  color: #64748b;
+  font-weight: 500;
+  direction: ltr;
+  display: inline-block;
+}
+
+/* Unit Action Buttons (Master Blueprint, Quick Revision, Ministry Bank) */
+.toc-unit-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.toc-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.toc-action-btn.btn-summary {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-color: #bae6fd;
+}
+.toc-action-btn.btn-summary:hover {
+  background: #0284c7;
+  color: #ffffff;
+}
+
+.toc-action-btn.btn-quick {
+  background: #fef3c7;
+  color: #b45309;
+  border-color: #fde68a;
+}
+.toc-action-btn.btn-quick:hover {
+  background: #d97706;
+  color: #ffffff;
+}
+
+.toc-action-btn.btn-bank {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #cbd5e1;
+}
+.toc-action-btn.btn-bank:hover {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.toc-action-btn.btn-booklet {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+.toc-action-btn.btn-booklet:hover {
+  background: #059669;
+  color: #ffffff;
+}
+
+/* Lesson Listing & Dotted Leader Lines */
+.toc-lessons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.toc-lesson-row {
+  display: flex;
+  align-items: baseline;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.toc-lesson-row:hover {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.toc-lesson-row.disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+.toc-lesson-row.disabled:hover {
+  background: transparent;
+}
+
+.toc-lesson-info {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.toc-lesson-num {
+  font-weight: 800;
+  color: #0284c7;
+  font-size: 0.95rem;
+}
+
+.toc-lesson-title-ar {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.toc-lesson-title-en {
+  font-size: 0.88rem;
+  color: #64748b;
+  font-weight: 500;
+  direction: ltr;
+  display: inline-block;
+}
+
+/* The Classic Dotted Leader Line */
+.toc-dotted-leader {
+  flex-grow: 1;
+  border-bottom: 2px dotted #cbd5e1;
+  margin: 0 12px;
+  height: 1px;
+}
+
+.toc-lesson-row:hover .toc-dotted-leader {
+  border-bottom-color: #64748b;
+}
+
+/* Page Number & Tag */
+.toc-lesson-tail {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.toc-status-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.toc-status-tag.available {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.toc-status-tag.coming-soon {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.toc-page-num {
+  font-family: var(--font-mono, monospace, sans-serif);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #334155;
+  min-width: 48px;
+  text-align: left;
+}
+
+/* Front Matter & Booklets Box */
+.toc-special-section {
+  background: #f7f5ed;
+  border: 1px solid #e4decb;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 36px;
+}
+
+.toc-special-title {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toc-special-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.toc-special-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.toc-special-item:hover {
+  border-color: #0f172a;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+  transform: translateY(-1px);
+}
+
+.toc-special-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toc-special-item-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.toc-special-item-desc {
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .textbook-paper {
+    padding: 24px 18px;
+  }
+  .textbook-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .toc-unit-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .toc-lesson-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .toc-dotted-leader {
+    display: none;
+  }
+  .toc-lesson-tail {
+    margin-right: auto;
+  }
+}

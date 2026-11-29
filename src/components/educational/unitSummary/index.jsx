@@ -12,7 +12,11 @@ import './styles/unitSummary.css';
  * 2-Page A4 Landscape Blueprint & Visual Concept Poster for Unit 1
  * Modularized Architecture for Egyptian Thanawya Amma AI Curriculum
  */
-export default function UnitMasterSummaryLandscape({ onBack }) {
+export default function UnitMasterSummaryLandscape({
+  onBack,
+  onGoToAssessments,
+  returnToAssessmentsActive = false,
+}) {
   const { language, isRTL } = useLanguage();
   const isEn = language === 'en';
 
@@ -90,7 +94,30 @@ export default function UnitMasterSummaryLandscape({ onBack }) {
               }}
             >
               <Icon name={isRTL ? 'arrow_forward' : 'arrow_back'} size={15} />
-              <span>{isEn ? 'Back to App' : 'العودة للتطبيق'}</span>
+              <span>{returnToAssessmentsActive ? (isEn ? 'Return to Question' : 'العودة للسؤال ↩') : (isEn ? 'Back to App' : 'العودة للتطبيق')}</span>
+            </button>
+          )}
+
+          {onGoToAssessments && (
+            <button
+              onClick={onGoToAssessments}
+              style={{
+                backgroundColor: returnToAssessmentsActive ? '#0284c7' : '#1e293b',
+                color: '#ffffff',
+                border: '1px solid ' + (returnToAssessmentsActive ? '#38bdf8' : '#334155'),
+                borderRadius: '6px',
+                padding: '5px 12px',
+                fontSize: '11.5px',
+                fontWeight: 700,
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '5px',
+                fontFamily: "'Cairo', sans-serif"
+              }}
+            >
+              <Icon name="verified" size={15} color={returnToAssessmentsActive ? '#ffffff' : '#f97316'} />
+              <span>{isEn ? 'Ministry Question Bank' : 'بنك تقييمات الوزارة'}</span>
             </button>
           )}
 

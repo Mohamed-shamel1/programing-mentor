@@ -11,6 +11,8 @@ import Icon from '../../ui/Icon.jsx';
  */
 export default function AssessmentSelector({
   hierarchy,
+  unitTitleAr = 'الوحدة الثانية: الأمن السيبراني',
+  isUnit01 = false,
   selectedLessonId,
   onSelectLesson,
   selectedTypeId,
@@ -18,6 +20,7 @@ export default function AssessmentSelector({
   selectedModelId,
   onSelectModel,
   onLaunchSession,
+  onLaunchQuickRevision,
   onBackToApp,
   onOpenRevisionSheet,
 }) {
@@ -53,7 +56,7 @@ export default function AssessmentSelector({
         <div className="ministry-header-center">
           <div className="selector-hero-badge">
             <Icon name="verified" size={18} />
-            <span>كراسة تقييمات الوزارة الرسمية — الوحدة الثانية: الأمن السيبراني</span>
+            <span>كراسة تقييمات الوزارة الرسمية — {unitTitleAr}</span>
           </div>
         </div>
 
@@ -72,6 +75,66 @@ export default function AssessmentSelector({
 
       {/* Main Selector Container */}
       <main className="selector-view-container">
+        {/* Quick Revision Direct Action Banner */}
+        {isUnit01 && onLaunchQuickRevision && (
+          <div
+            style={{
+              background: 'linear-gradient(135deg, rgba(234, 179, 8, 0.12), rgba(249, 115, 22, 0.12))',
+              border: '1.5px solid rgba(234, 179, 8, 0.4)',
+              borderRadius: '16px',
+              padding: '16px 24px',
+              marginBottom: '24px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '16px',
+              flexWrap: 'wrap',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
+              <div
+                style={{
+                  width: '42px',
+                  height: '42px',
+                  borderRadius: '10px',
+                  background: 'linear-gradient(135deg, #eab308, #f97316)',
+                  color: '#fff',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '22px',
+                }}
+              >
+                ⚡
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 4px', fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+                  المراجعة السريعة المركزة — 28 سؤالاً نموذجياً
+                </h3>
+                <p style={{ margin: 0, fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                  بنك أسئلة منتقى بعناية يغطي أهم أفكار امتحانات الوزارة للوحدة الأولى (7 أسئلة لكل درس: 3 اختيار من متعدد + 4 مقالي).
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={onLaunchQuickRevision}
+              className="ministry-btn ministry-btn-launch"
+              style={{
+                background: 'linear-gradient(135deg, #d97706, #ea580c)',
+                boxShadow: '0 4px 12px rgba(234, 88, 12, 0.25)',
+                padding: '10px 22px',
+                fontSize: '0.95rem',
+                whiteSpace: 'nowrap',
+              }}
+              data-testid="launch-quick-revision-btn"
+            >
+              <Icon name="bolt" size={20} />
+              <span>بدء المراجعة السريعة (28 سؤال)</span>
+            </button>
+          </div>
+        )}
+
         <div className="selector-hero">
           <h1 className="selector-hero-title">
             نظام حل تقييمات الوزارة تفاعليًا داخل الفصل

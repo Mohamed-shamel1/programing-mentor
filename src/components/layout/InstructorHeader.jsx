@@ -5,36 +5,56 @@ import Icon from '../ui/Icon.jsx';
 import { CURRICULUM_LESSONS } from '../../data/curriculumRegistry.js';
 
 /**
- * InstructorHeader
- * Modern, authoritative top application header.
- * Features a sleek lessons dropdown, clean brand identity, and language switcher.
+ * InstructorHeader (Option B Streamlined)
+ * Authoritative top application header with 5 core academic anchors:
+ *   1. Table of Contents (فهرس الكتاب 📖)
+ *   2. Curriculum Guide (دليل المنهج 📚)
+ *   3. Master Revisions (المراجعات الشاملة 📄) [Dropdown: Unit 1 A4, Unit 2 A4]
+ *   4. Ministry Assessments (تقييمات الوزارة 🏛️) [Dropdown: Unit 1 Bank 159 Qs, Unit 1 Quick 28 Qs, Unit 2 Bank 120 Qs]
+ *   5. Educational Booklets (الملزمات والكتيبات 📘) [Dropdown: Three Tiers A4, Opening Trilogy A4]
+ * Plus:
+ *   - Quick Lessons Dropdown
+ *   - Collapsible Reader Sidebar Toggle Button (Ctrl+B)
+ *   - Brand Identity & Language Switcher
  */
 export default function InstructorHeader({
-  activeNavTab, // 'HOME' | 'FRONT_MATTER' | 'LESSON' | 'UNIT_SUMMARY' | 'UNIT_02_SUMMARY' | 'MINISTRY_ASSESSMENTS'
+  activeNavTab,
   activeLessonId,
   onSelectHome,
+  onSelectTableOfContents,
   onSelectFrontMatter,
   onSelectLesson,
   onSelectUnitSummary,
   onSelectUnit02Summary,
+  onSelectUnit01Assessments,
+  onSelectUnit01QuickRevision,
   onSelectMinistryAssessments,
+  onSelectChapter03Booklet,
+  onSelectBookletTrilogy,
+  onToggleSidebar,
+  isSidebarOpen,
 }) {
   const { language, t } = useLanguage();
   const isEn = language === 'en';
 
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-  const dropdownRef = useRef(null);
+  // Active Dropdown States
+  const [activeDropdown, setActiveDropdown] = useState(null); // 'LESSONS' | 'REVISIONS' | 'ASSESSMENTS' | 'BOOKLETS' | null
+  const headerNavRef = useRef(null);
 
-  // Close dropdown on outside click
+  // Close dropdowns on outside click
   useEffect(() => {
     const handleOutsideClick = (e) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
-        setIsDropdownOpen(false);
+      if (headerNavRef.current && !headerNavRef.current.contains(e.target)) {
+        setActiveDropdown(null);
       }
     };
     document.addEventListener('mousedown', handleOutsideClick);
     return () => document.removeEventListener('mousedown', handleOutsideClick);
   }, []);
+
+  const toggleDropdown = (name) => {
+    setActiveDropdown((prev) => (prev === name ? null : name));
+  };
 
   const currentLesson =
     CURRICULUM_LESSONS.find((l) => l.id === activeLessonId) ||
@@ -48,113 +68,146 @@ export default function InstructorHeader({
     <header
       className="screen-only instructor-top-header"
       style={{
-        backgroundColor: 'var(--color-navy-950, #091322)',
+        backgroundColor: '#091322',
         color: '#ffffff',
         padding: '8px 20px',
         display: 'flex',
         justifyContent: 'space-between',
         alignItems: 'center',
-        borderBottom: '1px solid var(--color-navy-800, #1e293b)',
+        borderBottom: '1px solid #1e293b',
         position: 'sticky',
         top: 0,
         zIndex: 100,
-        boxShadow: '0 2px 12px rgba(0, 0, 0, 0.25)',
+        boxShadow: '0 2px 12px rgba(0, 0, 0, 0.3)',
+        gap: '12px',
+        flexWrap: 'wrap',
       }}
     >
-      {/* 1. Brand Mark */}
-      <div
-        role="button"
-        tabIndex={0}
-        onClick={onSelectHome}
-        onKeyDown={(e) => e.key === 'Enter' && onSelectHome()}
-        title={t('returnHomeTooltip')}
-        style={{
-          display: 'flex',
-          alignItems: 'center',
-          gap: '10px',
-          cursor: 'pointer',
-        }}
-      >
+      {/* 1. Brand Mark & Sidebar Toggle */}
+      <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+        {/* Reader Sidebar Drawer Button */}
+        {onToggleSidebar && (
+          <button
+            type="button"
+            onClick={onToggleSidebar}
+            title={isEn ? 'Toggle Reader Sidebar (Ctrl+B)' : 'فتح/إغلاق الفهرس السريع (Ctrl+B)'}
+            style={{
+              background: isSidebarOpen ? '#0284c7' : '#1e293b',
+              color: '#ffffff',
+              border: '1px solid #334155',
+              borderRadius: '8px',
+              padding: '6px 10px',
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              fontSize: '12px',
+              fontWeight: 700,
+              transition: 'all 0.15s ease',
+            }}
+          >
+            <Icon name="view_sidebar" size={17} />
+            <span className="hidden-mobile">{isEn ? 'Index' : 'الفهرس'}</span>
+          </button>
+        )}
+
+        {/* Brand Link */}
         <div
+          role="button"
+          tabIndex={0}
+          onClick={onSelectHome}
+          onKeyDown={(e) => e.key === 'Enter' && onSelectHome()}
+          title={t('returnHomeTooltip')}
           style={{
-            width: '32px',
-            height: '32px',
-            borderRadius: '8px',
-            backgroundColor: 'var(--color-cobalt-600, #2563eb)',
             display: 'flex',
             alignItems: 'center',
-            justifyContent: 'center',
-            boxShadow: '0 0 12px rgba(56, 189, 248, 0.35)',
+            gap: '10px',
+            cursor: 'pointer',
           }}
         >
-          <Icon name="psychology" size={20} color="#ffffff" />
-        </div>
-        <div>
-          <span
+          <div
             style={{
-              fontFamily: 'var(--font-heading)',
-              fontWeight: '900',
-              fontSize: '14px',
-              color: '#ffffff',
-              display: 'block',
-              lineHeight: 1.15,
+              width: '32px',
+              height: '32px',
+              borderRadius: '8px',
+              backgroundColor: '#2563eb',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              boxShadow: '0 0 12px rgba(56, 189, 248, 0.35)',
             }}
           >
-            {t('platformName')}
-          </span>
-          <span
-            style={{
-              fontSize: '10px',
-              color: '#94a3b8',
-              display: 'block',
-            }}
-          >
-            {t('platformSubtitle')}
-          </span>
+            <Icon name="psychology" size={20} color="#ffffff" />
+          </div>
+          <div>
+            <span
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontWeight: '900',
+                fontSize: '13.5px',
+                color: '#ffffff',
+                display: 'block',
+                lineHeight: 1.15,
+              }}
+            >
+              {t('platformName')}
+            </span>
+            <span
+              style={{
+                fontSize: '9.5px',
+                color: '#94a3b8',
+                display: 'block',
+              }}
+            >
+              {t('platformSubtitle')}
+            </span>
+          </div>
         </div>
       </div>
 
-      {/* 2. Primary Navigation Tabs with Lessons Dropdown */}
+      {/* 2. Primary Navigation Tabs (5 Core Anchors + Lessons Dropdown) */}
       <nav
+        ref={headerNavRef}
         style={{
           display: 'flex',
           alignItems: 'center',
           backgroundColor: 'rgba(15, 23, 42, 0.85)',
-          border: '1px solid var(--color-navy-800, #1e293b)',
+          border: '1px solid #1e293b',
           borderRadius: '10px',
           padding: '3px',
           gap: '3px',
         }}
         aria-label="Instructor Main Navigation"
       >
-        {/* Home Tab */}
+        {/* Anchor 1: Table of Contents (فهرس الكتاب 📖) */}
         <button
           type="button"
-          onClick={onSelectHome}
+          onClick={onSelectTableOfContents}
           style={{
             display: 'flex',
             alignItems: 'center',
             gap: '6px',
-            padding: '6px 14px',
-            fontSize: '12.5px',
+            padding: '6px 12px',
+            fontSize: '12px',
             fontFamily: 'var(--font-heading)',
-            fontWeight: activeNavTab === 'HOME' ? 'bold' : '500',
+            fontWeight: activeNavTab === 'TABLE_OF_CONTENTS' ? 'bold' : '600',
             border: 'none',
             borderRadius: '8px',
             cursor: 'pointer',
             backgroundColor:
-              activeNavTab === 'HOME'
-                ? 'var(--color-cobalt-600, #2563eb)'
+              activeNavTab === 'TABLE_OF_CONTENTS'
+                ? '#0284c7'
                 : 'transparent',
-            color: activeNavTab === 'HOME' ? '#ffffff' : '#94a3b8',
+            color: activeNavTab === 'TABLE_OF_CONTENTS' ? '#ffffff' : '#cbd5e1',
             transition: 'all 0.15s ease',
           }}
+          title="فهرس الكتاب المدرسي الرقمي الكامل"
         >
-          <Icon name="home" size={15} />
-          <span>{isEn ? 'Home' : 'الرئيسية'}</span>
+          <Icon name="menu_book" size={15} />
+          <span>{isEn ? 'Table of Contents' : 'فهرس الكتاب'}</span>
         </button>
 
-        {/* Front Matter Tab */}
+        {/* Anchor 2: Curriculum Guide (دليل المنهج 📚) */}
         <button
           type="button"
           onClick={onSelectFrontMatter}
@@ -162,66 +215,64 @@ export default function InstructorHeader({
             display: 'flex',
             alignItems: 'center',
             gap: '6px',
-            padding: '6px 14px',
-            fontSize: '12.5px',
+            padding: '6px 12px',
+            fontSize: '12px',
             fontFamily: 'var(--font-heading)',
-            fontWeight: activeNavTab === 'FRONT_MATTER' ? 'bold' : '500',
+            fontWeight: activeNavTab === 'FRONT_MATTER' ? 'bold' : '600',
             border: 'none',
             borderRadius: '8px',
             cursor: 'pointer',
             backgroundColor:
               activeNavTab === 'FRONT_MATTER'
-                ? 'var(--color-cobalt-600, #2563eb)'
+                ? '#2563eb'
                 : 'transparent',
-            color: activeNavTab === 'FRONT_MATTER' ? '#ffffff' : '#94a3b8',
+            color: activeNavTab === 'FRONT_MATTER' ? '#ffffff' : '#cbd5e1',
             transition: 'all 0.15s ease',
           }}
         >
-          <Icon name="menu_book" size={15} />
+          <Icon name="route" size={15} />
           <span>{isEn ? 'Curriculum Guide' : 'دليل المنهج'}</span>
         </button>
 
-        {/* Lessons Dropdown Selector */}
-        <div style={{ position: 'relative' }} ref={dropdownRef}>
+        {/* Lessons Dropdown */}
+        <div style={{ position: 'relative' }}>
           <button
             type="button"
-            onClick={() => setIsDropdownOpen((prev) => !prev)}
+            onClick={() => toggleDropdown('LESSONS')}
             style={{
               display: 'flex',
               alignItems: 'center',
               gap: '6px',
-              padding: '6px 14px',
-              fontSize: '12.5px',
+              padding: '6px 12px',
+              fontSize: '12px',
               fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'LESSON' ? 'bold' : '500',
+              fontWeight: activeNavTab === 'LESSON' ? 'bold' : '600',
               border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
                 activeNavTab === 'LESSON'
-                  ? 'var(--color-cobalt-600, #2563eb)'
+                  ? '#2563eb'
                   : 'transparent',
-              color: activeNavTab === 'LESSON' ? '#ffffff' : '#94a3b8',
+              color: activeNavTab === 'LESSON' ? '#ffffff' : '#cbd5e1',
               transition: 'all 0.15s ease',
             }}
           >
             <Icon name="auto_stories" size={15} />
             <span>{currentLessonTitle}</span>
             <Icon
-              name={isDropdownOpen ? 'expand_less' : 'expand_more'}
-              size={15}
+              name={activeDropdown === 'LESSONS' ? 'expand_less' : 'expand_more'}
+              size={14}
             />
           </button>
 
-          {/* Dropdown Menu */}
-          {isDropdownOpen && (
+          {activeDropdown === 'LESSONS' && (
             <div
               style={{
                 position: 'absolute',
                 top: 'calc(100% + 6px)',
-                left: isEn ? 0 : 'auto',
-                right: isEn ? 'auto' : 0,
-                width: '290px',
+                right: 0,
+                width: '280px',
                 backgroundColor: '#0f172a',
                 border: '1px solid #334155',
                 borderRadius: '10px',
@@ -240,7 +291,6 @@ export default function InstructorHeader({
                   marginBottom: '4px',
                   display: 'flex',
                   justifyContent: 'space-between',
-                  alignItems: 'center',
                 }}
               >
                 <span>{isEn ? 'CURRICULUM LESSONS' : 'فهرس دروس المنهج'}</span>
@@ -259,7 +309,7 @@ export default function InstructorHeader({
                     onClick={() => {
                       if (!isUpcoming) {
                         onSelectLesson(l.id);
-                        setIsDropdownOpen(false);
+                        setActiveDropdown(null);
                       }
                     }}
                     style={{
@@ -270,20 +320,13 @@ export default function InstructorHeader({
                       padding: '8px 10px',
                       borderRadius: '6px',
                       border: 'none',
-                      backgroundColor: isSelected
-                        ? 'rgba(37, 99, 235, 0.25)'
-                        : 'transparent',
-                      color: isSelected
-                        ? '#38bdf8'
-                        : isUpcoming
-                        ? '#64748b'
-                        : '#cbd5e1',
+                      backgroundColor: isSelected ? 'rgba(37, 99, 235, 0.25)' : 'transparent',
+                      color: isSelected ? '#38bdf8' : isUpcoming ? '#64748b' : '#cbd5e1',
                       cursor: isUpcoming ? 'not-allowed' : 'pointer',
                       fontSize: '12px',
                       fontFamily: 'var(--font-heading)',
                       fontWeight: isSelected ? 'bold' : '500',
-                      textAlign: isEn ? 'left' : 'right',
-                      transition: 'background-color 0.15s',
+                      textAlign: 'right',
                     }}
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -294,30 +337,9 @@ export default function InstructorHeader({
                       />
                       <span>{title}</span>
                     </div>
-
-                    {isUpcoming ? (
-                      <span
-                        style={{
-                          fontSize: '10px',
-                          padding: '1px 6px',
-                          borderRadius: '4px',
-                          backgroundColor: 'rgba(255, 255, 255, 0.06)',
-                          color: '#64748b',
-                        }}
-                      >
-                        {isEn ? 'Soon' : 'قريباً'}
-                      </span>
-                    ) : (
-                      <span
-                        style={{
-                          fontSize: '10px',
-                          padding: '1px 6px',
-                          borderRadius: '4px',
-                          backgroundColor: 'rgba(16, 185, 129, 0.15)',
-                          color: '#34d399',
-                        }}
-                      >
-                        {isEn ? 'Active' : 'جاهز'}
+                    {isUpcoming && (
+                      <span style={{ fontSize: '9px', background: '#334155', padding: '1px 5px', borderRadius: '4px' }}>
+                        قريباً
                       </span>
                     )}
                   </button>
@@ -327,124 +349,377 @@ export default function InstructorHeader({
           )}
         </div>
 
-        {/* Master Blueprint Button (A4 Landscape 2-Page Spread) */}
-        {onSelectUnitSummary && (
+        {/* Anchor 3: Master Revisions Dropdown (المراجعات الشاملة 📄) */}
+        <div style={{ position: 'relative' }}>
           <button
             type="button"
-            onClick={onSelectUnitSummary}
-            title={isEn ? 'Unit 1 Master Blueprint (A4 Landscape 2-Page Spread)' : 'مخطط إتقان الوحدة الأولى الشامل وتركات الامتحانات (A4 أفقي)'}
+            onClick={() => toggleDropdown('REVISIONS')}
             style={{
               display: 'flex',
               alignItems: 'center',
               gap: '6px',
-              padding: '6px 14px',
-              fontSize: '12.5px',
+              padding: '6px 12px',
+              fontSize: '12px',
               fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'UNIT_SUMMARY' ? 'bold' : '600',
+              fontWeight:
+                activeNavTab === 'UNIT_SUMMARY' || activeNavTab === 'UNIT_02_SUMMARY'
+                  ? 'bold'
+                  : '600',
+              border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
-                activeNavTab === 'UNIT_SUMMARY'
-                  ? 'var(--color-amber-600, #d97706)'
-                  : 'rgba(245, 158, 11, 0.12)',
-              color: activeNavTab === 'UNIT_SUMMARY' ? '#ffffff' : '#fbbf24',
-              border: activeNavTab === 'UNIT_SUMMARY' ? 'none' : '1px solid rgba(245, 158, 11, 0.3)',
+                activeNavTab === 'UNIT_SUMMARY' || activeNavTab === 'UNIT_02_SUMMARY'
+                  ? '#0d9488'
+                  : 'transparent',
+              color:
+                activeNavTab === 'UNIT_SUMMARY' || activeNavTab === 'UNIT_02_SUMMARY'
+                  ? '#ffffff'
+                  : '#cbd5e1',
               transition: 'all 0.15s ease',
             }}
           >
-            <Icon name="dashboard" size={15} color={activeNavTab === 'UNIT_SUMMARY' ? '#ffffff' : '#fbbf24'} />
-            <span>{isEn ? 'Unit 1 Blueprint (A4)' : 'مخطط الوحدة الأولى (A4 أفقي)'}</span>
+            <Icon name="dashboard" size={15} />
+            <span>{isEn ? 'Master Blueprints' : 'المراجعات الشاملة'}</span>
+            <Icon
+              name={activeDropdown === 'REVISIONS' ? 'expand_less' : 'expand_more'}
+              size={14}
+            />
           </button>
-        )}
 
-        {/* Master Revision Button for Unit 2 (A4 Landscape Single Sheet) */}
-        {onSelectUnit02Summary && (
-          <button
-            type="button"
-            onClick={onSelectUnit02Summary}
-            title={isEn ? 'Unit 2: Cybersecurity Final Master Revision (A4 Landscape)' : 'المراجعة النهائية الشاملة للوحدة الثانية — الأمن السيبراني (A4 أفقي)'}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '6px',
-              padding: '6px 14px',
-              fontSize: '12.5px',
-              fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'UNIT_02_SUMMARY' ? 'bold' : '600',
-              border: activeNavTab === 'UNIT_02_SUMMARY' ? 'none' : '1px solid rgba(5, 150, 105, 0.4)',
-              borderRadius: '8px',
-              cursor: 'pointer',
-              backgroundColor:
-                activeNavTab === 'UNIT_02_SUMMARY'
-                  ? 'var(--color-emerald-600, #059669)'
-                  : 'rgba(5, 150, 105, 0.15)',
-              color: activeNavTab === 'UNIT_02_SUMMARY' ? '#ffffff' : '#34d399',
-              transition: 'all 0.15s ease',
-            }}
-          >
-            <Icon name="shield" size={15} color={activeNavTab === 'UNIT_02_SUMMARY' ? '#ffffff' : '#34d399'} />
-            <span>{isEn ? 'Unit 2 Revision (A4)' : 'مراجعة الوحدة الثانية (A4)'}</span>
-          </button>
-        )}
+          {activeDropdown === 'REVISIONS' && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 'calc(100% + 6px)',
+                right: 0,
+                width: '240px',
+                backgroundColor: '#0f172a',
+                border: '1px solid #334155',
+                borderRadius: '10px',
+                padding: '6px',
+                boxShadow: '0 10px 25px rgba(0, 0, 0, 0.4)',
+                zIndex: 110,
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => {
+                  onSelectUnitSummary();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: activeNavTab === 'UNIT_SUMMARY' ? 'rgba(13, 148, 136, 0.25)' : 'transparent',
+                  color: activeNavTab === 'UNIT_SUMMARY' ? '#2dd4bf' : '#cbd5e1',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              >
+                <Icon name="dashboard" size={16} color="#2dd4bf" />
+                <span>ملخص الوحدة الأولى (A4 أفقي)</span>
+              </button>
 
-        {/* Ministry Assessments (Interactive Class Presentation) */}
-        {onSelectMinistryAssessments && (
+              <button
+                type="button"
+                onClick={() => {
+                  onSelectUnit02Summary();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: activeNavTab === 'UNIT_02_SUMMARY' ? 'rgba(13, 148, 136, 0.25)' : 'transparent',
+                  color: activeNavTab === 'UNIT_02_SUMMARY' ? '#2dd4bf' : '#cbd5e1',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              >
+                <Icon name="shield" size={16} color="#38bdf8" />
+                <span>ملخص الوحدة الثانية (A4 أفقي)</span>
+              </button>
+            </div>
+          )}
+        </div>
+
+        {/* Anchor 4: Ministry Assessments Dropdown (تقييمات الوزارة 🏛️) */}
+        <div style={{ position: 'relative' }}>
           <button
             type="button"
-            onClick={onSelectMinistryAssessments}
-            title={isEn ? 'Ministry Official Assessments — Interactive In-Class Mode' : 'تقييمات الوزارة التفاعلية — وضع المعلم داخل الفصل'}
+            onClick={() => toggleDropdown('ASSESSMENTS')}
             style={{
               display: 'flex',
               alignItems: 'center',
               gap: '6px',
-              padding: '6px 14px',
-              fontSize: '12.5px',
+              padding: '6px 12px',
+              fontSize: '12px',
               fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'MINISTRY_ASSESSMENTS' ? 'bold' : '600',
-              border: activeNavTab === 'MINISTRY_ASSESSMENTS' ? 'none' : '1px solid rgba(14, 165, 233, 0.4)',
+              fontWeight:
+                activeNavTab === 'MINISTRY_ASSESSMENTS' ||
+                activeNavTab === 'UNIT_01_MINISTRY_ASSESSMENTS' ||
+                activeNavTab === 'UNIT_01_QUICK_REVISION'
+                  ? 'bold'
+                  : '600',
+              border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
-                activeNavTab === 'MINISTRY_ASSESSMENTS'
-                  ? 'var(--color-sky-600, #0284c7)'
-                  : 'rgba(14, 165, 233, 0.15)',
-              color: activeNavTab === 'MINISTRY_ASSESSMENTS' ? '#ffffff' : '#38bdf8',
+                activeNavTab === 'MINISTRY_ASSESSMENTS' ||
+                activeNavTab === 'UNIT_01_MINISTRY_ASSESSMENTS' ||
+                activeNavTab === 'UNIT_01_QUICK_REVISION'
+                  ? '#ea580c'
+                  : 'transparent',
+              color:
+                activeNavTab === 'MINISTRY_ASSESSMENTS' ||
+                activeNavTab === 'UNIT_01_MINISTRY_ASSESSMENTS' ||
+                activeNavTab === 'UNIT_01_QUICK_REVISION'
+                  ? '#ffffff'
+                  : '#cbd5e1',
               transition: 'all 0.15s ease',
             }}
           >
-            <Icon name="quiz" size={15} color={activeNavTab === 'MINISTRY_ASSESSMENTS' ? '#ffffff' : '#38bdf8'} />
-            <span>{isEn ? 'Ministry Assessments' : 'تقييمات الوزارة'}</span>
+            <Icon name="verified" size={15} />
+            <span>{isEn ? 'Ministry Bank' : 'تقييمات الوزارة'}</span>
+            <Icon
+              name={activeDropdown === 'ASSESSMENTS' ? 'expand_less' : 'expand_more'}
+              size={14}
+            />
           </button>
-        )}
+
+          {activeDropdown === 'ASSESSMENTS' && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 'calc(100% + 6px)',
+                right: 0,
+                width: '280px',
+                backgroundColor: '#0f172a',
+                border: '1px solid #334155',
+                borderRadius: '10px',
+                padding: '6px',
+                boxShadow: '0 10px 25px rgba(0, 0, 0, 0.4)',
+                zIndex: 110,
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => {
+                  if (onSelectUnit01QuickRevision) onSelectUnit01QuickRevision();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: 'rgba(234, 179, 8, 0.15)',
+                  color: '#fbbf24',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '700',
+                  textAlign: 'right',
+                  marginBottom: '4px',
+                }}
+              >
+                <Icon name="bolt" size={16} color="#fbbf24" />
+                <span>المراجعة السريعة ⚡ (28 سؤالاً)</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  if (onSelectUnit01Assessments) onSelectUnit01Assessments();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: 'transparent',
+                  color: '#cbd5e1',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              >
+                <Icon name="verified" size={16} color="#f97316" />
+                <span>تقييمات الوحدة الأولى (159 سؤالاً)</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  onSelectMinistryAssessments();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: 'transparent',
+                  color: '#cbd5e1',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              >
+                <Icon name="shield" size={16} color="#38bdf8" />
+                <span>تقييمات الوحدة الثانية (120 سؤالاً)</span>
+              </button>
+            </div>
+          )}
+        </div>
+
+        {/* Anchor 5: Educational Booklets Dropdown (الملزمات والكتيبات 📘) */}
+        <div style={{ position: 'relative' }}>
+          <button
+            type="button"
+            onClick={() => toggleDropdown('BOOKLETS')}
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '6px 12px',
+              fontSize: '12px',
+              fontFamily: 'var(--font-heading)',
+              fontWeight:
+                activeNavTab === 'CHAPTER_03_THREE_TIERS_BOOKLET' ||
+                activeNavTab === 'BOOKLET_TRILOGY'
+                  ? 'bold'
+                  : '600',
+              border: 'none',
+              borderRadius: '8px',
+              cursor: 'pointer',
+              backgroundColor:
+                activeNavTab === 'CHAPTER_03_THREE_TIERS_BOOKLET' ||
+                activeNavTab === 'BOOKLET_TRILOGY'
+                  ? '#059669'
+                  : 'transparent',
+              color:
+                activeNavTab === 'CHAPTER_03_THREE_TIERS_BOOKLET' ||
+                activeNavTab === 'BOOKLET_TRILOGY'
+                  ? '#ffffff'
+                  : '#cbd5e1',
+              transition: 'all 0.15s ease',
+            }}
+          >
+            <Icon name="layers" size={15} />
+            <span>{isEn ? 'Booklets' : 'الملزمات'}</span>
+            <Icon
+              name={activeDropdown === 'BOOKLETS' ? 'expand_less' : 'expand_more'}
+              size={14}
+            />
+          </button>
+
+          {activeDropdown === 'BOOKLETS' && (
+            <div
+              style={{
+                position: 'absolute',
+                top: 'calc(100% + 6px)',
+                right: 0,
+                width: '260px',
+                backgroundColor: '#0f172a',
+                border: '1px solid #334155',
+                borderRadius: '10px',
+                padding: '6px',
+                boxShadow: '0 10px 25px rgba(0, 0, 0, 0.4)',
+                zIndex: 110,
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => {
+                  onSelectChapter03Booklet();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: 'transparent',
+                  color: '#34d399',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              >
+                <Icon name="menu_book" size={16} color="#34d399" />
+                <span>ملزمة The Three Tiers (الوحدة 3 - A4)</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  if (onSelectBookletTrilogy) onSelectBookletTrilogy();
+                  setActiveDropdown(null);
+                }}
+                style={{
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 10px',
+                  borderRadius: '6px',
+                  border: 'none',
+                  backgroundColor: 'transparent',
+                  color: '#cbd5e1',
+                  cursor: 'pointer',
+                  fontSize: '12px',
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: '600',
+                  textAlign: 'right',
+                }}
+              >
+                <Icon name="print" size={16} color="#f87171" />
+                <span>كتيب افتتاحية المنهج المجمع (A4)</span>
+              </button>
+            </div>
+          )}
+        </div>
       </nav>
 
-      {/* 3. Language Switcher & Direct Print */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+      {/* 3. Language Switcher */}
+      <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
         <LanguageSwitcher />
-
-        <button
-          type="button"
-          onClick={() => window.print()}
-          title={t('printTooltip')}
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: '6px',
-            backgroundColor: 'rgba(30, 41, 59, 0.8)',
-            border: '1px solid var(--color-navy-700, #334155)',
-            color: '#cbd5e1',
-            borderRadius: 'var(--radius-xs, 4px)',
-            padding: '5px 12px',
-            fontSize: '11px',
-            cursor: 'pointer',
-            fontFamily: 'var(--font-heading)',
-            fontWeight: '600',
-            transition: 'all 0.15s ease',
-          }}
-        >
-          <Icon name="print" size={14} color="#2dd4bf" />
-          <span>{t('printA4')}</span>
-        </button>
       </div>
     </header>
   );

@@ -1,0 +1,2287 @@
+[
+  {
+    "id": "U1_L11_001",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain the development of information technology from the 1940s to the 1960s,** highlighting its main uses during this period. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_002",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain what is meant by “Moore’s Law.” Is it a fixed physical law? Explain your answer.**   ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_003",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following options represents the main technology or event associated** with the 1970s and 1980s?",
+    "options": [
+      "- **A.** The emergence of smartphones",
+      "- **B.** The widespread use of personal computers (PCs)",
+      "- **C.** The spread of cloud computing",
+      "- **D.** The availability of the Internet for commercial use and the emergence of the World Wide"
+    ]
+  },
+  {
+    "id": "U1_L11_004",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is the empirical observation that describes a historical trend in which the** number of transistors in integrated circuits approximately doubles every two years?",
+    "options": [
+      "- **A.** Cloud computing",
+      "- **B.** Moore’s Law",
+      "- **C.** Edge computing",
+      "- **D.** Quantum superposition"
+    ]
+  },
+  {
+    "id": "U1_L11_005",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Mention three social changes resulting from information technology.** ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_006",
+    "lesson": "1-1",
+    "page": null,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "What is meant by the term E-commerce? Explain your answer using two examples.**  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_007",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "What term refers to a working style in which a person performs their tasks from** home or another remote location using the Internet?",
+    "options": [
+      "- **A.** Online Learning",
+      "- **B.** E-commerce",
+      "- **C.** Remote Work",
+      "- **D.** Cashless Payment"
+    ]
+  },
+  {
+    "id": "U1_L11_008",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is meant by “Social Networking Service” (SNS)?**",
+    "options": [
+      "- **A.** Platforms that allow users to communicate, post and share information.",
+      "- **B.** Buying and selling goods and services through the Internet.",
+      "- **C.** Paying for goods or services using non-cash methods.",
+      "- **D.** A learning style in which lessons are delivered online."
+    ]
+  },
+  {
+    "id": "U1_L11_009",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how Edge Computing enhances security and speeds up decision-making in** autonomous driving technology without the need to send data to the cloud. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_010",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Briefly compare Augmented Reality (AR) and Virtual Reality (VR) in terms of their** definitions and how they work.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_011",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which technology processes data directly on the device instead of sending it to** the cloud, in order to reduce delays in decision-making?",
+    "options": [
+      "- **A.** Cloud Computing",
+      "- **B.** Quantum Computing",
+      "- **C.** Edge Computing",
+      "- **D.** Social Networking Services"
+    ]
+  },
+  {
+    "id": "U1_L11_012",
+    "lesson": "1-1",
+    "page": 4,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which of the following accurately describes Augmented Reality (AR)?**",
+    "options": [
+      "- **A.** A technology that places the user in a completely computer-generated virtual",
+      "- **B.** A technology that adds digital elements or information to a real-world scene.",
+      "- **C.** A computing style that uses the principles of quantum mechanics to process",
+      "- **D.** A system for making payments using electronic money and QR codes."
+    ]
+  },
+  {
+    "id": "U1_L11_013",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain the principle behind a (qubit) in quantum computing and how it differs from a** classical bit. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_014",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "How has the spread of cloud computing since the second decade of the 21st century** changed the way information technology resources are provided?   ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_015",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "What distinguishes a (qubit) from a classical bit in quantum computing?**",
+    "options": [
+      "- **A.** It holds one definite state, either 0 or 1, at any given time.",
+      "- **B.** It uses the principle of quantum superposition to exist as a combination of 0 and 1 at the",
+      "- **C.** It relies only on traditional integrated circuits and a stable electric current.",
+      "- **D.** Its use is limited exclusively to simple calculations."
+    ]
+  },
+  {
+    "id": "U1_L11_016",
+    "lesson": "1-1",
+    "page": 5,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is meant by “Cashless Payment”?**",
+    "options": [
+      "- **A.** Buying and selling goods and services in physical stores using paper money.",
+      "- **B.** Paying for goods or services using non-cash methods, such as cards, mobile",
+      "- **C.** Working from home using the Internet and email.",
+      "- **D.** Providing lessons and study materials to users online."
+    ]
+  },
+  {
+    "id": "U1_L11_017",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain the historical stages of information technology evolution from the emergence of** electronic computers in the 1940s through the 1960s, outlining the primary purpose of their use. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_018",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain Moore’s Law, describing what it refers to and the engineering and physical** challenges that face the continued miniaturization of circuit components. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_019",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "List the five social transformations resulting from information technology. Explain the** concepts of Remote Work and E-commerce. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_020",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain the characteristics and uses of the three prominent emerging technologies** mentioned in the lesson: autonomous driving, augmented/virtual reality, and quantum computing.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_021",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "During which period did the Internet become available for commercial use and the** World Wide Web emerge, leading to wider global access to information?",
+    "options": [
+      "- **A.** The 1940s and 1960s",
+      "- **B.** The 1990s",
+      "- **C.** The 1970s and 1980s",
+      "- **D.** From the second decade of the 21st century onward"
+    ]
+  },
+  {
+    "id": "U1_L11_022",
+    "lesson": "1-1",
+    "page": 6,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which technology uses artificial intelligence to assist in driving a vehicle by using** cameras and sensors to perceive its surroundings and make decisions?",
+    "options": [
+      "- **A.** Cloud Computing",
+      "- **B.** Autonomous Driving",
+      "- **C.** Virtual Reality",
+      "- **D.** Quantum Computing"
+    ]
+  },
+  {
+    "id": "U1_L11_023",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "Which term refers to information technology resources provided as a service over** the Internet to support big data analysis and artificial intelligence?",
+    "options": [
+      "- **A.** Cloud Computing",
+      "- **B.** Edge Computing",
+      "- **C.** Classical Bit",
+      "- **D.** Quantum Superposition"
+    ]
+  },
+  {
+    "id": "U1_L11_024",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "Which of the following correctly describes Virtual Reality (VR)?**",
+    "options": [
+      "- **A.** A technology that adds digital information to images of the real world.",
+      "- **B.** A technology that places the user in a computer-generated virtual environment.",
+      "- **C.** A technology that processes data directly on the device without using the cloud.",
+      "- **D.** A system for making payments using electronic money and QR codes."
+    ]
+  },
+  {
+    "id": "U1_L11_025",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how the emergence of personal computers (PCs) and the spread of global** access to information and email affected society during the 1970s and 1980s. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_026",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain how the continued miniaturization of circuit components, as described by Moore’s** Law, leads to engineering and physical challenges such as leakage currents, quantum effects, and quantum tunneling. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_027",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Briefly explain the concept of each of the following as social transformations: Social** Networking Services (SNS), Online Learning, and Cashless Payment. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_028",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain how Edge Computing processes data locally on board a self-driving vehicle in** real time to reduce response time and ensure safety.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_029",
+    "lesson": "1-1",
+    "page": 7,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "The period that witnessed the emergence of smartphones and the rapid spread of** mobile Internet was:",
+    "options": [
+      "- **A.** The 1960s and 1970s",
+      "- **B.** The 2000s",
+      "- **C.** The 1990s",
+      "- **D.** The 1940s"
+    ]
+  },
+  {
+    "id": "U1_L11_030",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "A technology that adds digital elements or information to a real-world scene is** known as:",
+    "options": [
+      "- **A.** Virtual Reality (VR)",
+      "- **B.** Autonomous Driving",
+      "- **C.** Augmented Reality (AR)",
+      "- **D.** Quantum Computing"
+    ]
+  },
+  {
+    "id": "U1_L11_031",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "Which of the following observations accurately describes what Moore’s Law** states?",
+    "options": [
+      "- **A.** The number of transistors in an integrated circuit approximately doubles every two",
+      "- **B.** The number of transistors remains constant and never changes over time.",
+      "- **C.** Power consumption in traditional computers doubles every year.",
+      "- **D.** Computing and data-processing capabilities decrease over the years."
+    ]
+  },
+  {
+    "id": "U1_L11_032",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "A learning and training style in which lessons and study materials are delivered** entirely or partially over the Internet is called:",
+    "options": [
+      "- **A.** E-commerce",
+      "- **B.** Remote Work",
+      "- **C.** Online Learning",
+      "- **D.** Cashless Payment"
+    ]
+  },
+  {
+    "id": "U1_L11_033",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Discuss the impact of the emergence of the World Wide Web and the spread of the** Internet in the 1990s on making information available for commercial and global use. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_034",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain why autonomous driving is considered one of the prominent emerging** technologies. ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_035",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Explain the concepts of E-commerce and Cashless Payment.** ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_036",
+    "lesson": "1-1",
+    "page": 8,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain the key differences between a classical bit and a qubit, using the concept of** quantum superposition in quantum computing.  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L11_037",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Electronic computers began to emerge and were mainly used for military purposes** and scientific calculations, such as the ENIAC, which used vacuum tubes, during the:",
+    "options": [
+      "- **A.** 1940s",
+      "- **B.** 1970s",
+      "- **C.** 1990s",
+      "- **D.** 2000s"
+    ]
+  },
+  {
+    "id": "U1_L11_038",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "A computing style that uses the principles of quantum mechanics to process** information and may provide an advantage for certain types of problems is:",
+    "options": [
+      "- **A.** Edge Computing",
+      "- **B.** Quantum Computing",
+      "- **C.** Cashless Payment",
+      "- **D.** Social Networking Services"
+    ]
+  },
+  {
+    "id": "U1_L11_039",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "Platforms that allow users to communicate, post, and share content quickly and** are highly effective at spreading information are:",
+    "options": [
+      "- **A.** Social Networking Services (SNS)",
+      "- **B.** E-commerce",
+      "- **C.** Remote Work",
+      "- **D.** Cloud Computing"
+    ]
+  },
+  {
+    "id": "U1_L11_040",
+    "lesson": "1-1",
+    "page": 9,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "A working style in which a person performs their tasks and duties from home or** another remote location using communication technologies and the Internet is called:",
+    "options": [
+      "- **A.** Online Learning",
+      "- **B.** Remote Work",
+      "- **C.** Autonomous Driving",
+      "- **D.** Edge Computing"
+    ]
+  },
+  {
+    "id": "U1_L12_041",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Define Artificial Intelligence (AI), explaining the differences among Machine Learning,** Deep Learning, and Generative AI in three points. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_042",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain how models learn patterns in Machine Learning compared with traditional** methods that rely on explicit programming of rules.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_043",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following represents the broad field that includes computer systems** capable of performing tasks such as learning, prediction, and speech and image recognition?",
+    "options": [
+      "- **A.** Deep Learning",
+      "- **B.** Artificial Intelligence",
+      "- **C.** Machine Learning",
+      "- **D.** Generative AI"
+    ]
+  },
+  {
+    "id": "U1_L12_044",
+    "lesson": "1-2",
+    "page": 10,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is Machine Learning in the context of the hierarchy of AI technologies?**",
+    "options": [
+      "- **A.** A branch of Artificial Intelligence in which models learn patterns from data.",
+      "- **B.** A style that relies exclusively on unconnected neural networks.",
+      "- **C.** A system for generating images and videos exclusively without training data.",
+      "- **D.** A set of strictly programmed and fixed rules."
+    ]
+  },
+  {
+    "id": "U1_L12_045",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "What are the basic components of an Artificial Neural Network (ANN)?** ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_046",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain the concept of Generative Artificial Intelligence (GenAI), giving examples.**   ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_047",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which term describes a Machine Learning style that relies on multi-layer neural** networks to learn complex representations and patterns?",
+    "options": [
+      "- **A.** Machine Learning",
+      "- **B.** Generative AI",
+      "- **C.** Deep Learning",
+      "- **D.** Spam Filter"
+    ]
+  },
+  {
+    "id": "U1_L12_048",
+    "lesson": "1-2",
+    "page": 11,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is the primary function of Generative AI systems?**",
+    "options": [
+      "- **A.** Programming explicit rules for old computers.",
+      "- **B.** Creating new content such as text, images, audio, and software.",
+      "- **C.** Classifying spam emails only without generating content.",
+      "- **D.** Operating integrated circuits according to Moore’s Law."
+    ]
+  },
+  {
+    "id": "U1_L12_049",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain the relationship among Artificial Intelligence (AI), Machine Learning, Deep** Learning, and Generative AI. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_050",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain what the term “hallucination” means in the context of Generative AI.**   ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_051",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following technologies do most modern Generative AI systems rely** on to create new content?",
+    "options": [
+      "- **A.** Explicitly programmed rules",
+      "- **B.** Deep Learning models and neural networks",
+      "- **C.** Edge Computing and Moore’s Law",
+      "- **D.** Fixed classical bits"
+    ]
+  },
+  {
+    "id": "U1_L12_052",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What does the term “hallucination” mean when Generative AI produces text?**",
+    "options": [
+      "- **A.** Producing text that appears reasonable and logical but is factually incorrect.",
+      "- **B.** Completely stopping the response due to an Internet connection failure.",
+      "- **C.** Generating images that are 100% accurate and perfectly match reality.",
+      "- **D.** Classifying spam emails with extremely high accuracy."
+    ]
+  },
+  {
+    "id": "U1_L12_053",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Suppose a farmer wants to use an AI system to distinguish between images of healthy** crops and those affected by diseases. Explain what type of data the system needs for training, and identify one factor that could cause its prediction to be incorrect. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_054",
+    "lesson": "1-2",
+    "page": 12,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Discuss one benefit and one risk of using Generative AI to write a school report. What** should learners do to verify the generated output?  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_055",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following is NOT an appropriate example of a Generative AI** application?",
+    "options": [
+      "- **A.** ChatGPT for generating text",
+      "- **B.** AI tools for generating images",
+      "- **C.** A spam filter",
+      "- **D.** Tools for generating audio and sound clips"
+    ]
+  },
+  {
+    "id": "U1_L12_056",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What are the basic components of an Artificial Neural Network (ANN) that enable it** to learn complex patterns from data?",
+    "options": [
+      "- **A.** Connected layers containing neurons whose weights change during training",
+      "- **B.** A set of vacuum tubes and simple electrical circuits",
+      "- **C.** Fixed programming rules written using purely linear algorithms",
+      "- **D.** Manual switches for controlling the flow of electric current in the processor"
+    ]
+  },
+  {
+    "id": "U1_L12_057",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Define Artificial Intelligence and explain how intelligent systems today differ from** traditional computers programmed with fixed rules. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_058",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain in detail the relationship among Artificial Intelligence, Machine Learning, and** Deep Learning, supporting your answer with the basic concepts of each. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_059",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "What is Generative Artificial Intelligence, and how does it rely on Deep Learning models** to create new content such as text and images? ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_060",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Discuss the problem of hallucination in Generative AI, explaining why it is dangerous and** what should be done to verify the outputs.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_061",
+    "lesson": "1-2",
+    "page": 13,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following is a branch of Artificial Intelligence in which models learn** patterns from data to make predictions or classifications without explicitly programming every rule?",
+    "options": [
+      "- **A.** Deep Learning                 B. Generative Artificial Intelligence",
+      "- **C.** Machine Learning            D. Cloud Computing"
+    ]
+  },
+  {
+    "id": "U1_L12_062",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "A Machine learning style that relies on multi-layer neural networks to learn** complex representations and patterns, such as image analysis and speech recognition, is:",
+    "options": [
+      "- **A.** Deep Learning",
+      "- **B.** Artificial Intelligence",
+      "- **C.** Generative Artificial Intelligence",
+      "- **D.** Traditional Programming"
+    ]
+  },
+  {
+    "id": "U1_L12_063",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "A computer system inspired, in a simplified way, by the idea of interconnected** neurons, whose weights change during training, is:",
+    "options": [
+      "- **A.** Qubit",
+      "- **B.** Artificial Neural Network",
+      "- **C.** Classical Bit",
+      "- **D.** Moore’s Law"
+    ]
+  },
+  {
+    "id": "U1_L12_064",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "When Generative AI produces text that appears reasonable but is factually** incorrect, this phenomenon is called:",
+    "options": [
+      "- **A.** Hallucination",
+      "- **B.** Quantum Superposition",
+      "- **C.** Edge Computing",
+      "- **D.** Linear Processing"
+    ]
+  },
+  {
+    "id": "U1_L12_065",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how everyday examples, such as spam classification, product recommendations,** and translation, help us understand applications of Artificial Intelligence. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_066",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Clearly compare Machine Learning with Deep Learning in terms of their use of neural** networks and the amount of data required for training. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_067",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Explain how Generative AI can create new and diverse content, such as text, images,** and audio, based on training data. ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_068",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "State an appropriate rule for using Generative AI in school assignments, and give two** convincing reasons why it is necessary to verify the accuracy of sources.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_069",
+    "lesson": "1-2",
+    "page": 14,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following is a direct example of a Machine Learning application?**",
+    "options": [
+      "- **A.** Spam filters and product recommendations",
+      "- **B.** Generating complex artistic images and videos",
+      "- **C.** Processing data on edge devices in vehicles",
+      "- **D.** Operating integrated circuits according to Moore’s Law"
+    ]
+  },
+  {
+    "id": "U1_L12_070",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is the accurate description of Generative Artificial Intelligence (GenAI)?**",
+    "options": [
+      "- **A.** A system limited to classifying spam emails and removing viruses.",
+      "- **B.** Artificial Intelligence that uses Deep Learning to generate new data such as text and",
+      "- **C.** A computing technology that uses quantum mechanics and parallel processing.",
+      "- **D.** A simple neural network with only one input layer and one output layer."
+    ]
+  },
+  {
+    "id": "U1_L12_071",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "What are the layers between the input layer and the output layer in an Artificial** Neural Network called?",
+    "options": [
+      "- **A.** Hidden layers.",
+      "- **B.** Edge layers.",
+      "- **C.** Cloud layers.",
+      "- **D.** Linear layers."
+    ]
+  },
+  {
+    "id": "U1_L12_072",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "What should learners do to avoid the risks of hallucination when using Generative** AI to prepare their school reports?",
+    "options": [
+      "- **A.** Rely completely on the outputs without any human review.",
+      "- **B.** Verify the outputs and their sources and compare them with reliable facts.",
+      "- **C.** Completely and permanently avoid using phones and computers.",
+      "- **D.** Copy the generated texts exactly and submit them directly to the teacher."
+    ]
+  },
+  {
+    "id": "U1_L12_073",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Why are most current Artificial Intelligence systems considered Narrow AI?** ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_074",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Define an Artificial Neural Network.** ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_075",
+    "lesson": "1-2",
+    "page": 15,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Draw a simple diagram showing the relationship among Artificial Intelligence, Machine** Learning, Deep Learning, and Generative AI.  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L12_076",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Most current Artificial Intelligence systems are designed to perform:**",
+    "options": [
+      "- **A.** A specific task or a limited set of tasks (Narrow AI)",
+      "- **B.** Fully simulate human consciousness in all fields without limitations",
+      "- **C.** Manually program old household electrical devices",
+      "- **D.** Manage global military communication networks only"
+    ]
+  },
+  {
+    "id": "U1_L12_077",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which of the following technologies is most suitable for complex image analysis** and advanced speech recognition?",
+    "options": [
+      "- **A.** Deep Learning based on multi-layer neural networks",
+      "- **B.** Manually programmed rules using fixed linear methods",
+      "- **C.** Traditional Cloud Computing without Artificial Intelligence",
+      "- **D.** E-commerce and Cashless Payment"
+    ]
+  },
+  {
+    "id": "U1_L12_078",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "What is the main benefit of the speed provided by Generative AI to students when** preparing reports?",
+    "options": [
+      "- **A.** Helping complete tasks quickly while requiring attention to the risk of inaccurate",
+      "- **B.** Automatically guaranteeing that all information is 100% accurate",
+      "- **C.** Completely eliminating the need for books and official school sources",
+      "- **D.** Completely preventing hallucination"
+    ]
+  },
+  {
+    "id": "U1_L12_079",
+    "lesson": "1-2",
+    "page": 16,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "What is the appropriate procedure to follow when using Generative AI tools for** assignments and projects?",
+    "options": [
+      "- **A.** Always verify the accuracy of the information and review the original sources and",
+      "- **B.** Consider everything produced by AI tools to be absolute scientific facts that cannot be",
+      "- **C.** Avoid writing any school research and rely entirely on Artificial Intelligence",
+      "- **D.** Submit AI-generated outputs without reading or reviewing them"
+    ]
+  },
+  {
+    "id": "U1_L13_080",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how technologies such as video platforms and voice assistants have become part** of everyday services, and what the main role of Artificial Intelligence is in these services. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_081",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain what is meant by “AI-based image diagnosis” in healthcare and how it contributes** to detecting diseases.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_082",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following is an example of a system that predicts preferences based** on past behavioral data and provides recommendations?",
+    "options": [
+      "- **A.** Recommendation System",
+      "- **B.** Voice Assistant",
+      "- **C.** Machine Translation",
+      "- **D.** Facial Recognition"
+    ]
+  },
+  {
+    "id": "U1_L13_083",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which service automatically translates text into different languages as part of** everyday Artificial Intelligence services?",
+    "options": [
+      "- **A.** Recommendation System",
+      "- **B.** Voice Assistant",
+      "- **C.** Machine Translation",
+      "- **D.** Facial Recognition"
+    ]
+  },
+  {
+    "id": "U1_L13_084",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Mention four basic Artificial Intelligence services used in everyday life and state the role** of Artificial Intelligence in each service. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_085",
+    "lesson": "1-3",
+    "page": 17,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "What role does Artificial Intelligence play in the manufacturing sector? Mention two** examples to illustrate your answer.  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_086",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which term refers to an Artificial Intelligence system that recognizes speech,** understands commands, and carries them out, such as (Siri) and Google Assistant?",
+    "options": [
+      "- **A.** Recommendation System",
+      "- **B.** Voice Assistant",
+      "- **C.** Machine Translation",
+      "- **D.** Facial Recognition"
+    ]
+  },
+  {
+    "id": "U1_L13_087",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which of the following industrial sectors is associated with the task of** Optimization of delivery routes?",
+    "options": [
+      "- **A.** Healthcare",
+      "- **B.** Agriculture",
+      "- **C.** Manufacturing",
+      "- **D.** Logistics"
+    ]
+  },
+  {
+    "id": "U1_L13_088",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how Artificial Intelligence is used in the agricultural sector and its role in** monitoring crops and pests. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_089",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Mention four tasks that Artificial Intelligence can perform in processing complex data and** recognizing images and speech.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_090",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which industry uses Artificial Intelligence to detect diseases from X-ray and CT** scan images?",
+    "options": [
+      "- **A.** Healthcare",
+      "- **B.** Agriculture",
+      "- **C.** Manufacturing",
+      "- **D.** Logistics"
+    ]
+  },
+  {
+    "id": "U1_L13_091",
+    "lesson": "1-3",
+    "page": 18,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which of the following represents the main task of Artificial Intelligence in the** agricultural sector?",
+    "options": [
+      "- **A.** Optimization of delivery routes",
+      "- **B.** Predicting harvest time and detecting pests and diseases",
+      "- **C.** Product quality inspection and predictive maintenance",
+      "- **D.** Analyzing medical images and discovering drugs"
+    ]
+  },
+  {
+    "id": "U1_L13_092",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain the statement: “Artificial Intelligence is good at finding patterns in data, but human** judgment is still necessary.” ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_093",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Mention three precautions for using Artificial Intelligence.**   ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_094",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "What is the term used to describe the generation of incorrect or unsupported** information by Artificial Intelligence that appears convincing?",
+    "options": [
+      "- **A.** Black- Box Problem",
+      "- **B.** Hallucination",
+      "- **C.** Discrimination or Bias",
+      "- **D.** Insufficient Training Data"
+    ]
+  },
+  {
+    "id": "U1_L13_095",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is meant by the “Black- Box Problem” in the context of Artificial Intelligence** applications?",
+    "options": [
+      "- **A.** Generating incorrect information that appears convincing to the user",
+      "- **B.** Lack of clarity about how an AI reached its judgment",
+      "- **C.** Using copyrighted works as training data",
+      "- **D.** Insufficient training data or training data that does not accurately represent reality"
+    ]
+  },
+  {
+    "id": "U1_L13_096",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how recommendation systems are used in daily life, giving practical examples** such as YouTube and Amazon. ………………………………………………………………………………………………….. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_097",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Mention the uses of Artificial Intelligence in healthcare.** ………………………………………………………………………………………………….. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_098",
+    "lesson": "1-3",
+    "page": 19,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Mention four major industrial sectors in which Artificial Intelligence technologies are** used, briefly explaining the role of AI in each sector. …………………………………………………………………………………………………….  ---    ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_099",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain what Artificial Intelligence excels at and what requires caution when using it,** particularly with regard to ethical decisions and privacy. ………………………………………………………………………………………………….   ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_100",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following services is used to unlock a smartphone as well as detect** and recognize faces in photos?",
+    "options": [
+      "- **A.** Recommendation System",
+      "- **B.** Voice Assistant",
+      "- **C.** Machine Translation",
+      "- **D.** Facial Recognition"
+    ]
+  },
+  {
+    "id": "U1_L13_101",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What technology is used to inspect product quality and predict machine failures** before they occur?",
+    "options": [
+      "- **A.** Artificial Intelligence for Image-Based Diagnosis",
+      "- **B.** AI for image-based diagnosis; AI in manufacturing and predictive maintenance.",
+      "- **C.** Recommendation System and Voice Assistant",
+      "- **D.** Machine Translation and Social Networks"
+    ]
+  },
+  {
+    "id": "U1_L13_102",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "Among the precautions for using artificial intelligence: What does \"hallucination\"** mean?",
+    "options": [
+      "- **A.** Not knowing how the system arrived at its decision",
+      "- **B.** Generating incorrect or unsupported information that appears convincing.",
+      "- **C.** Presence of bias in the data",
+      "- **D.** Violation of copyright in data"
+    ]
+  },
+  {
+    "id": "U1_L13_103",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "Which of the following is the correct description of what artificial intelligence** excels at?",
+    "options": [
+      "- **A.** Identifying and classifying patterns in complex data and probabilistic inference.",
+      "- **B.** Making absolute ethical judgments without human involvement.",
+      "- **C.** Ensuring outputs are completely free from any future bias.",
+      "- **D.** Preserving and protecting personal data with complete confidentiality."
+    ]
+  },
+  {
+    "id": "U1_L13_104",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Describe the role of artificial intelligence in voice assistants, providing two examples.** ………………………………………………………………………………………………….. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_105",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Discuss the role of artificial intelligence in the agriculture and logistics sectors regarding** the improvement of operations and productivity. ………………………………………………………………………………………………….. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_106",
+    "lesson": "1-3",
+    "page": 20,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Briefly explain the usage considerations associated with biased training data, high-** impact decisions, and the determination of accountability. …………………………………………………………………………………………………….  ---    ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_107",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain why confirmation from a human physician is necessary for a medical diagnosis,** rather than relying solely on artificial intelligence. …………………………………………………………………………………………………………   ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_108",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "A daily service used to understand speech and execute voice commands, such as** (Siri) and Google Assistant?",
+    "options": [
+      "- **A.** Recommendation System",
+      "- **B.** Voice Assistant",
+      "- **C.** Machine Translation",
+      "- **D.** Facial Recognition"
+    ]
+  },
+  {
+    "id": "U1_L13_109",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "An industrial sector using artificial intelligence to optimize delivery routes**",
+    "options": [
+      "- **A.** Healthcare                                                       B. Agriculture",
+      "- **C.** Manufacturing                                                  D. Logistics"
+    ]
+  },
+  {
+    "id": "U1_L13_110",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "What is the term used to describe the lack of clarity regarding how artificial** intelligence arrives at a judgment or decision?",
+    "options": [
+      "- **A.** Healthcare",
+      "- **B.** Black- Box Problem",
+      "- **C.** Discrimination or Bias",
+      "- **D.** Probabilistic inference"
+    ]
+  },
+  {
+    "id": "U1_L13_111",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "Among the tasks that artificial intelligence excels at?**",
+    "options": [
+      "- **A.** Making complex ethical decisions.",
+      "- **B.** Image, audio, and text recognition and content generation.",
+      "- **C.** Ensuring absolute result accuracy without training data.",
+      "- **D.** Automatically protecting personal data."
+    ]
+  },
+  {
+    "id": "U1_L13_112",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain three services that artificial intelligence can provide in daily life.** .…………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_113",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Mention two examples of artificial intelligence's contribution to the manufacturing sector.** ………………………………………………………………………………………………….. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_114",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Explain the dimensions related to the \"black box\" problem and rights-related issues when** using copyright-protected works as training data. ……………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_115",
+    "lesson": "1-3",
+    "page": 21,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain the fundamental differences between areas where artificial intelligence excels** such as pattern recognition and aspects that require extreme caution, such as privacy and ethics. …………………………………………………………………………………………  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L13_116",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "A system that predicts preferences based on past behavior data and displays** recommendations on platforms such as YouTube and Amazon is called.",
+    "options": [
+      "- **A.** Recommendation System",
+      "- **B.** Voice Assistant",
+      "- **C.** Machine Translation",
+      "- **D.** Facial Recognition"
+    ]
+  },
+  {
+    "id": "U1_L13_117",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Which of the following industries uses artificial intelligence to predict harvest** times and detect pests and diseases?",
+    "options": [
+      "- **A.** Healthcare",
+      "- **B.** Agriculture",
+      "- **C.** Manufacturing",
+      "- **D.** Logistics"
+    ]
+  },
+  {
+    "id": "U1_L13_118",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "Issues with an ethical dimension that may lead to discrimination or bias fall within** the scope of.",
+    "options": [
+      "- **A.** What Artificial Intelligence Excels At.",
+      "- **B.** Caution is required when using artificial intelligence.",
+      "- **C.** Core Skills for Deep Learning",
+      "- **D.** The Role of dialy Recommendation Systems"
+    ]
+  },
+  {
+    "id": "U1_L13_119",
+    "lesson": "1-3",
+    "page": 22,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "Bias in artificial intelligence systems is defined as**",
+    "options": [
+      "- **A.** A pattern that could lead to unfair results.",
+      "- **B.** Hallucination",
+      "- **C.** Quantum superposition.",
+      "- **D.** Probabilistic inference."
+    ]
+  },
+  {
+    "id": "U1_L14_120",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "What is meant by the term \"algorithmic bias\" in artificial intelligence systems, and what** are its most prominent forms or examples? .…………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_121",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain the main reasons behind the emergence of algorithmic bias in artificial** intelligence systems. …………………………………………………………………………………………………..   ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_122",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following options is an inappropriate or incorrect reason for the** emergence of algorithmic bias?",
+    "options": [
+      "- **A.** Biased training data",
+      "- **B.** Reflection of prior discriminatory biases in the data",
+      "- **C.** The computer's processing speed is slow.",
+      "- **D.** Insufficient data on certain characteristics"
+    ]
+  },
+  {
+    "id": "U1_L14_123",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What does the term \"algorithmic bias\" represent in artificial intelligence systems?**",
+    "options": [
+      "- **A.** Biases in AI outputs can lead to unfair or harmful results.",
+      "- **B.** A technology that enables humans to understand why artificial intelligence has reached",
+      "- **C.** Proper handling and protection of personal data",
+      "- **D.** Identifying the entities responsible for the system, its decisions, and its effects."
+    ]
+  },
+  {
+    "id": "U1_L14_124",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how the development of artificial intelligence technology has led to the** emergence of new issues regarding privacy and surveillance in public spaces. .…………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_125",
+    "lesson": "1-4",
+    "page": 23,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "What is meant by the term \"training data\" in artificial intelligence systems, and how does** its lack of representation affect the outputs? …………………………………………………………………………………………………..  ---      ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_126",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Which of the following options represents the precise concept of \"training data\"?**",
+    "options": [
+      "- **A.** The examples from which an AI system learns its patterns prior to use.",
+      "- **B.** A technique that enables humans to understand the reason behind a specific judgment",
+      "- **C.** Identifying the parties responsible for the system, its decisions, and its impacts",
+      "- **D.** Avoiding unfair discrimination against any individual or group"
+    ]
+  },
+  {
+    "id": "U1_L14_127",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "First Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is one of the privacy issues associated with artificial intelligence?**",
+    "options": [
+      "- **A.** Improving AI computing speed",
+      "- **B.** Creating AI for creative work",
+      "- **C.** Identifying and tracking individuals using facial recognition technology.",
+      "- **D.** Increasing microprocessor efficiency"
+    ]
+  },
+  {
+    "id": "U1_L14_128",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "What is meant by the term \"Explainable AI\" (XAI), and why is it considered a method for** overcoming the \"black box\" problem? ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_129",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Compare briefly the concepts of responsibility and accountability in the context of artificial** intelligence systems?   ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_130",
+    "lesson": "1-4",
+    "page": 24,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "What is the term that describes the technology enabling humans to understand the** factors and reasons that led an artificial intelligence to make a specific decision?",
+    "options": [
+      "- **A.** Cloud Computing.",
+      "- **B.** Explainable artificial intelligence (XAI).",
+      "- **C.** edge computing",
+      "- **D.** algorithmic bias"
+    ]
+  },
+  {
+    "id": "U1_L14_131",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "📌 First: Performance Tasks",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is the fundamental difference between responsibility and accountability, as** explained in the lesson?",
+    "options": [
+      "- **A.** Responsibility entails demonstrating the decision-making process, whereas",
+      "- **B.** Responsibility relates to defining the roles and duties of the parties, whereas",
+      "- **C.** Accountability is the technique of understanding the logic of artificial intelligence,",
+      "- **D.** There is no difference between them; they are synonymous terms."
+    ]
+  },
+  {
+    "id": "U1_L14_132",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "List the four fundamental principles of AI ethics and briefly explain the principle of** \"fairness\". .…………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_133",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain the meaning of the principles of “transparency”and “privacy protection”within** the framework of the responsible use of artificial intelligence. …………………………………………………………………………………………………..   ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_134",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Among the fundamental principles of AI ethics, which principle requires avoiding** unfair discrimination against any specific individual or group?",
+    "options": [
+      "- **A.** Transparency",
+      "- **B.** Accountability",
+      "- **C.** Fairness",
+      "- **D.** Privacy Protection"
+    ]
+  },
+  {
+    "id": "U1_L14_135",
+    "lesson": "1-4",
+    "page": 25,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "What is the principle that refers to providing clear and appropriate information** about the system, its use, the decision-making process, and its limitations?",
+    "options": [
+      "- **A.** Fairness",
+      "- **B.** Transparency",
+      "- **C.** Privacy Protection",
+      "- **D.** Accountability"
+    ]
+  },
+  {
+    "id": "U1_L14_136",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain the concept of \"algorithmic bias\" in artificial intelligence systems, detailing how it** arises from training data, system design, its method of use, including examples. ..…………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_137",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Discuss in detail Explainable AI (XAI) and the \"black box\" problem, and how it contributes** to system evaluation and error detection. ………………………………………………………………………………………………….. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_138",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Compare precisely the concepts of \"responsibility\" and \"accountability,\" explaining why** the distribution of responsibility varies depending on the context and the parties involved (developer, operator, and user). ……………………………………………………………………………………………………. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_139",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "List the four fundamental principles of AI ethics and briefly explain what is meant by** \"fairness,\" \"transparency,\" \"privacy protection,\" and \"accountability.\" …………………………………………………………………………………………………………   ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_140",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "A pattern in the outputs of Artificial Intelligence that leads to unfair or harmful** results and arises from data or system design is called:",
+    "options": [
+      "- **A.** Explainable Artificial Intelligence (XAI)",
+      "- **B.** Algorithmic Bias",
+      "- **C.** Absolute Transparency",
+      "- **D.** Privacy Protection"
+    ]
+  },
+  {
+    "id": "U1_L14_141",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "A technique that allows humans to understand the reason behind an AI system’s** decision, provides meaningful judgment, and helps avoid the Black Box problem is:",
+    "options": [
+      "- **A.** Explainable Artificial Intelligence (XAI)",
+      "- **B.** edge computing",
+      "- **C.** Training Data",
+      "- **D.** Algorithmic Bias"
+    ]
+  },
+  {
+    "id": "U1_L14_142",
+    "lesson": "1-4",
+    "page": 26,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "The principle concerned with handling personal information appropriately and** protecting it is:",
+    "options": [
+      "- **A.** Fairness",
+      "- **B.** Transparency",
+      "- **C.** Privacy Protection",
+      "- **D.** Accountability"
+    ]
+  },
+  {
+    "id": "U1_L14_143",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "Identifying the parties responsible for the system, its decisions, its impacts, and** ensuring that they can be held accountable according to their roles represents the principle of:",
+    "options": [
+      "- **A.** Transparency",
+      "- **B.** Fairness",
+      "- **C.** Accountability",
+      "- **D.** Privacy Protection"
+    ]
+  },
+  {
+    "id": "U1_L14_144",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Explain how unrepresentative or biased training data (such as data reflecting previous** human biases) can cause an AI system to reproduce and reinforce such bias in its judgments. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_145",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain the “Black Box” problem in complex Artificial Intelligence algorithms, and why it** makes understanding how the system works and detecting errors difficult without using explainable techniques. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_146",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Mention the privacy issues associated with the widespread use of facial recognition** technologies in public places and the mass collection of data and online behavior. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_147",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain in detail the four fundamental principles of AI ethics and how each of them guides** the responsible use of these technologies in society.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_148",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "The examples from which an Artificial Intelligence system learns its patterns** before being used, and which directly affect the quality of its outputs, are called:",
+    "options": [
+      "- **A.** Training Data                           B. Operating Algorithms",
+      "- **C.** Peripheral Devices                  D. Random Memory"
+    ]
+  },
+  {
+    "id": "U1_L14_149",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "Providing clear and appropriate information about the system, its use, the** decision-making process, and its limitations is an accurate definition of the principle of:",
+    "options": [
+      "- **A.** Fairness                                   B. Transparency",
+      "- **C.** Accountability                          D. Privacy Protection"
+    ]
+  },
+  {
+    "id": "U1_L14_150",
+    "lesson": "1-4",
+    "page": 27,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "3",
+    "text": "Avoiding unfair discrimination against any individual or specific group in Artificial** Intelligence judgments and outputs represents the principle of:",
+    "options": [
+      "- **A.** Fairness                                    B. Transparency",
+      "- **C.** Privacy Protection                     D. Accountability"
+    ]
+  },
+  {
+    "id": "U1_L14_151",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "The method or technique that helps humans understand the factors that** contributed to the system reaching a specific output or decision is:",
+    "options": [
+      "- **A.** Algorithmic Bias",
+      "- **B.** Explainable Artificial Intelligence (XAI)",
+      "- **C.** Mass Data Collection",
+      "- **D.** Network Auditing"
+    ]
+  },
+  {
+    "id": "U1_L14_152",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "1",
+    "text": "Discuss the causes of algorithmic bias and how it may arise from an inappropriate choice** of variables or from using an alternative variable that indirectly represents a protected characteristic. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_153",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "2",
+    "text": "Explain the importance of Explainable Artificial Intelligence (XAI) in addressing the** difficulty of understanding how a result is reached when the reasons are not clear to the human eye. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_154",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "3",
+    "text": "Explain the different dimensions of responsibility among multiple parties (the developer,** operating company, and user) when an Artificial Intelligence system makes an incorrect or unfair decision. ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_155",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "Essay",
+    "number": "4",
+    "text": "Explain how the four principles of AI ethics (fairness, transparency, privacy protection,** and accountability) complement one another to form an integrated framework for responsible use.   ",
+    "options": []
+  },
+  {
+    "id": "U1_L14_156",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "1",
+    "text": "Identifying the roles and duties of the parties involved in developing, operating,** and using the system (developer, operator, and user) refers to the concept of:",
+    "options": [
+      "- **A.** Accountability",
+      "- **B.** Algorithmic Bias",
+      "- **C.** Training Data",
+      "- **D.** Transparency"
+    ]
+  },
+  {
+    "id": "U1_L14_157",
+    "lesson": "1-4",
+    "page": 28,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "2",
+    "text": "A system or technology that collects large amounts of online behavioral data and** allows individuals to be tracked in public places may create concerns related to:",
+    "options": [
+      "- **A.** Algorithm Efficiency",
+      "- **B.** Privacy Protection",
+      "- **C.** Memory Efficiency",
+      "- **D.** Moore’s Law",
+      "- **A.** Providing clear information about the system and its limitations",
+      "- **B.** Non-discrimination against any person or group",
+      "- **C.** Understanding the factors that contributed to the system reaching a specific outcome.",
+      "- **D.** Transparency"
+    ]
+  },
+  {
+    "id": "U1_L14_158",
+    "lesson": "1-4",
+    "page": 29,
+    "period": "Second Period",
+    "section": "🏠 Second: Homework",
+    "model": null,
+    "type": "MCQ",
+    "number": "4",
+    "text": "Which of the following options is a clear example of bias in artificial intelligence** systems?",
+    "options": [
+      "- **A.** A hiring system that unfairly favors a particular group, or a facial recognition system with",
+      "- **B.** A program for organizing personal folders and files on the local computer.",
+      "- **C.** An application for calculating simple mathematical operations and geometric operations.",
+      "- **D.** A tool for editing landscape photos and enhancing their lighting."
+    ]
+  }
+]

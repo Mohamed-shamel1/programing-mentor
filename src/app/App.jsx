@@ -10,7 +10,11 @@ import LessonMasterCheatSheet from '../components/educational/LessonMasterCheatS
 import UnitMasterSummaryLandscape from '../components/educational/UnitMasterSummaryLandscape.jsx';
 import Unit02MasterSummaryLandscape from '../components/educational/Unit02MasterSummaryLandscape.jsx';
 import MinistryAssessmentPortal from '../components/educational/ministryAssessments/MinistryAssessmentPortal.jsx';
+import Chapter03BookletPage from '../components/educational/chapter03Booklet/Chapter03BookletPage.jsx';
 import LessonExamPage from '../components/educational/exam/LessonExamPage.jsx';
+import TextbookTableOfContents from '../components/educational/textbook/TextbookTableOfContents.jsx';
+import CollapsibleReaderSidebar from '../components/layout/CollapsibleReaderSidebar.jsx';
+import BreadcrumbBar from '../components/layout/BreadcrumbBar.jsx';
 import InstructorHeader from '../components/layout/InstructorHeader.jsx';
 import LessonPager from '../components/layout/LessonPager.jsx';
 import { CURRICULUM_LESSONS } from '../data/curriculumRegistry.js';
@@ -55,9 +59,13 @@ function AppContent() {
   const [currentView, setCurrentView] = useState(() => {
     if (typeof window !== 'undefined') {
       const hash = window.location.hash;
+      if (hash === '#toc' || hash === '#table-of-contents') return VIEWS.TABLE_OF_CONTENTS;
+      if (hash === '#unit-01-assessments' || hash === '#ministry-unit-1' || hash === '#assessments-1') return VIEWS.UNIT_01_MINISTRY_ASSESSMENTS;
+      if (hash === '#unit-01-quick-revision' || hash === '#quick-revision' || hash === '#quick-28') return VIEWS.UNIT_01_QUICK_REVISION;
       if (hash === '#unit-summary' || hash === '#unit-01-summary' || hash === '#summary') return VIEWS.UNIT_01_MASTER_SUMMARY;
       if (hash === '#unit-02-summary' || hash === '#unit-2-summary' || hash === '#summary-2' || hash === '#cybersecurity-summary') return VIEWS.UNIT_02_MASTER_SUMMARY;
       if (hash === '#unit-02-assessments' || hash === '#ministry-unit-2' || hash === '#assessments-2') return VIEWS.UNIT_02_MINISTRY_ASSESSMENTS;
+      if (hash === '#chapter-3-booklet' || hash === '#three-tiers' || hash === '#ch03-booklet' || hash === '#chapter-03' || hash === '#web-apps') return VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET;
       if (hash === '#booklet-2-3' || hash === '#print-2-3') return VIEWS.LESSON_2_3_BOOKLET;
       if (hash === '#lesson-2-3' || hash === '#lesson23') return VIEWS.LESSON_2_3_PAGE1;
       if (hash === '#booklet-2-2' || hash === '#print-2-2') return VIEWS.LESSON_2_2_BOOKLET;
@@ -65,10 +73,24 @@ function AppContent() {
       if (hash === '#booklet-2-1' || hash === '#print-2-1') return VIEWS.LESSON_2_1_BOOKLET;
       if (hash === '#lesson-2-1' || hash === '#lesson21') return VIEWS.LESSON_2_1_PAGE1;
     }
-    return VIEWS.CURRICULUM_COVER;
+    return VIEWS.TABLE_OF_CONTENTS;
   });
   const { language, t } = useLanguage();
   const [ministryAssessmentsSavedState, setMinistryAssessmentsSavedState] = useState(null);
+  const [unit01AssessmentsSavedState, setUnit01AssessmentsSavedState] = useState(null);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
+
+  // Keyboard shortcut Ctrl+B / Cmd+B for Reader Sidebar Toggle
+  useEffect(() => {
+    const handleGlobalKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && (e.key === 'b' || e.key === 'B' || e.key === 'لا')) {
+        e.preventDefault();
+        setIsSidebarOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleGlobalKeyDown);
+    return () => window.removeEventListener('keydown', handleGlobalKeyDown);
+  }, []);
 
   // Standalone Student Exam Mode triggered by hash #exam-1-1 or #exam-1-2 or query param
   const [isStandaloneExam, setIsStandaloneExam] = useState(() => {
@@ -83,6 +105,26 @@ function AppContent() {
 
   useEffect(() => {
     const handleHashChange = () => {
+      if (
+        window.location.hash === '#toc' ||
+        window.location.hash === '#table-of-contents'
+      ) {
+        setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+      }
+      if (
+        window.location.hash === '#unit-01-assessments' ||
+        window.location.hash === '#ministry-unit-1' ||
+        window.location.hash === '#assessments-1'
+      ) {
+        setCurrentView(VIEWS.UNIT_01_MINISTRY_ASSESSMENTS);
+      }
+      if (
+        window.location.hash === '#unit-01-quick-revision' ||
+        window.location.hash === '#quick-revision' ||
+        window.location.hash === '#quick-28'
+      ) {
+        setCurrentView(VIEWS.UNIT_01_QUICK_REVISION);
+      }
       if (
         window.location.hash === '#unit-summary' ||
         window.location.hash === '#unit-01-summary' ||
@@ -105,19 +147,20 @@ function AppContent() {
       ) {
         setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS);
       }
+      if (
+        window.location.hash === '#chapter-3-booklet' ||
+        window.location.hash === '#three-tiers' ||
+        window.location.hash === '#ch03-booklet' ||
+        window.location.hash === '#chapter-03' ||
+        window.location.hash === '#web-apps'
+      ) {
+        setCurrentView(VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET);
+      }
       const isExam =
         window.location.hash.startsWith('#exam') ||
         window.location.search.includes('exam=');
       setIsStandaloneExam(isExam);
     };
-    if (
-      typeof window !== 'undefined' &&
-      (window.location.hash === '#unit-summary' ||
-        window.location.hash === '#unit-01-summary' ||
-        window.location.hash === '#summary')
-    ) {
-      setCurrentView(VIEWS.UNIT_01_MASTER_SUMMARY);
-    }
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, []);
@@ -222,6 +265,8 @@ function AppContent() {
   const activeNavTab =
     currentView === VIEWS.HOME
       ? 'HOME'
+      : currentView === VIEWS.TABLE_OF_CONTENTS
+      ? 'TABLE_OF_CONTENTS'
       : currentView === VIEWS.CURRICULUM_COVER ||
         currentView === VIEWS.ROADMAP_PAGE1 ||
         currentView === VIEWS.TRACKER_PAGE2 ||
@@ -232,8 +277,14 @@ function AppContent() {
       ? 'UNIT_SUMMARY'
       : currentView === VIEWS.UNIT_02_MASTER_SUMMARY
       ? 'UNIT_02_SUMMARY'
+      : currentView === VIEWS.UNIT_01_MINISTRY_ASSESSMENTS
+      ? 'UNIT_01_MINISTRY_ASSESSMENTS'
+      : currentView === VIEWS.UNIT_01_QUICK_REVISION
+      ? 'UNIT_01_QUICK_REVISION'
       : currentView === VIEWS.UNIT_02_MINISTRY_ASSESSMENTS
       ? 'MINISTRY_ASSESSMENTS'
+      : currentView === VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET
+      ? 'CHAPTER_03_THREE_TIERS_BOOKLET'
       : 'LESSON';
 
   const [currentLessonPageId, setCurrentLessonPageId] = useState('page-00');
@@ -368,6 +419,11 @@ function AppContent() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const handleSelectChapter03Booklet = () => {
+    setCurrentView(VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const handleSelectLesson = (lessonId) => {
     const targetLessonId = lessonId || 'lesson-1-1';
     setSelectedLessonId(targetLessonId);
@@ -450,9 +506,56 @@ function AppContent() {
       case VIEWS.HOME:
         return <HomePage onNavigate={setCurrentView} />;
 
+      case VIEWS.TABLE_OF_CONTENTS:
+        return <TextbookTableOfContents onNavigate={(v) => setCurrentView(v)} />;
+
+      case VIEWS.UNIT_01_MINISTRY_ASSESSMENTS:
+        return (
+          <MinistryAssessmentPortal
+            key="portal_unit_01_standard"
+            unitId="unit-01"
+            initialMode="standard"
+            initialState={unit01AssessmentsSavedState}
+            onBackToApp={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
+            onNavigateToRevisionSheet={(currentState) => {
+              setUnit01AssessmentsSavedState(currentState);
+              setCurrentView(VIEWS.UNIT_01_MASTER_SUMMARY);
+            }}
+          />
+        );
+
+      case VIEWS.UNIT_01_QUICK_REVISION:
+        return (
+          <MinistryAssessmentPortal
+            key="portal_unit_01_quick"
+            unitId="unit-01"
+            initialMode="quick"
+            initialState={unit01AssessmentsSavedState}
+            onBackToApp={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
+            onNavigateToRevisionSheet={(currentState) => {
+              setUnit01AssessmentsSavedState(currentState);
+              setCurrentView(VIEWS.UNIT_01_MASTER_SUMMARY);
+            }}
+          />
+        );
+
       case VIEWS.UNIT_01_MASTER_SUMMARY:
         return (
-          <UnitMasterSummaryLandscape onBack={() => setCurrentView(VIEWS.HOME)} />
+          <UnitMasterSummaryLandscape
+            onBack={() => {
+              if (unit01AssessmentsSavedState) {
+                setCurrentView(
+                  unit01AssessmentsSavedState.mode === 'quick'
+                    ? VIEWS.UNIT_01_QUICK_REVISION
+                    : VIEWS.UNIT_01_MINISTRY_ASSESSMENTS
+                );
+              } else {
+                setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              }
+            }}
+            onGoToAssessments={() => setCurrentView(VIEWS.UNIT_01_MINISTRY_ASSESSMENTS)}
+            returnToAssessmentsActive={Boolean(unit01AssessmentsSavedState)}
+          />
         );
 
       case VIEWS.UNIT_02_MASTER_SUMMARY:
@@ -462,7 +565,7 @@ function AppContent() {
               if (ministryAssessmentsSavedState) {
                 setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS);
               } else {
-                setCurrentView(VIEWS.HOME);
+                setCurrentView(VIEWS.TABLE_OF_CONTENTS);
               }
             }}
             onGoToAssessments={() => setCurrentView(VIEWS.UNIT_02_MINISTRY_ASSESSMENTS)}
@@ -473,12 +576,22 @@ function AppContent() {
       case VIEWS.UNIT_02_MINISTRY_ASSESSMENTS:
         return (
           <MinistryAssessmentPortal
+            key="portal_unit_02_standard"
+            unitId="unit-02"
+            initialMode="standard"
             initialState={ministryAssessmentsSavedState}
-            onBackToApp={() => setCurrentView(VIEWS.HOME)}
+            onBackToApp={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
             onNavigateToRevisionSheet={(currentState) => {
               setMinistryAssessmentsSavedState(currentState);
               setCurrentView(VIEWS.UNIT_02_MASTER_SUMMARY);
             }}
+          />
+        );
+
+      case VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET:
+        return (
+          <Chapter03BookletPage
+            onBack={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
           />
         );
 
@@ -1161,11 +1274,33 @@ function AppContent() {
         activeNavTab={activeNavTab}
         activeLessonId={selectedLessonId}
         onSelectHome={handleSelectHome}
+        onSelectTableOfContents={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
         onSelectFrontMatter={handleSelectFrontMatter}
         onSelectLesson={handleSelectLesson}
         onSelectUnitSummary={handleSelectUnitSummary}
         onSelectUnit02Summary={handleSelectUnit02Summary}
+        onSelectUnit01Assessments={() => setCurrentView(VIEWS.UNIT_01_MINISTRY_ASSESSMENTS)}
+        onSelectUnit01QuickRevision={() => setCurrentView(VIEWS.UNIT_01_QUICK_REVISION)}
         onSelectMinistryAssessments={handleSelectMinistryAssessments}
+        onSelectChapter03Booklet={handleSelectChapter03Booklet}
+        onSelectBookletTrilogy={() => setCurrentView(VIEWS.BOOKLET_TRILOGY)}
+        onToggleSidebar={() => setIsSidebarOpen((prev) => !prev)}
+        isSidebarOpen={isSidebarOpen}
+      />
+
+      {/* Academic Breadcrumbs Bar */}
+      <BreadcrumbBar
+        activeView={currentView}
+        onNavigate={(v) => setCurrentView(v)}
+        onOpenSidebar={() => setIsSidebarOpen(true)}
+      />
+
+      {/* Collapsible Reader Sidebar Drawer */}
+      <CollapsibleReaderSidebar
+        isOpen={isSidebarOpen}
+        onClose={() => setIsSidebarOpen(false)}
+        activeView={currentView}
+        onNavigate={(v) => setCurrentView(v)}
       />
 
       {/* Contextual Tier 2: Dedicated Lesson Pager when inside a lesson */}
