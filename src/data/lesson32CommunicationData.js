@@ -414,6 +414,19 @@ export const LESSON_32_SECTIONS = {
       captionEn: 'An API acts as a fixed plug-and-exchange contract between software components (Textbook p. 64)',
       captionAr: 'واجهة برمجة التطبيقات (API) تعمل كموصل قياسي لتبادل البيانات بين البرمجيات (الكتاب المدرسي ص ٦٤)',
     },
+    weatherAppExample: {
+      titleEn: 'Weather Application Example (Textbook p. 66)',
+      titleAr: 'تطبيق حالة الطقس عبر الـ API (الكتاب المدرسي ص ٦٦)',
+      scenarioEn:
+        'A weather service offers an API that returns today’s forecast when a client (browser or mobile app) sends a request.',
+      scenarioAr:
+        'تتيح خدمة الأرصاد واجهة API تعيد نشرة الطقس اليومية عند إرسال طلب من العميل.',
+      steps: [
+        'Method: Uses GET to retrieve today’s forecast data from the weather API.',
+        'Protocol: Uses HTTPS to encrypt requests/keys and prevent third-party tampering.',
+        'Format: Receives structured JSON (easy for humans to read & apps to parse directly).',
+      ],
+    },
     differentiationGuide: [
       {
         concept: 'HTTP',

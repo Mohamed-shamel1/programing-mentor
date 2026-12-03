@@ -126,12 +126,38 @@ export default function TextbookTableOfContents({ onNavigate }) {
         },
         {
           num: '3-2',
-          titleAr: 'طرق الاتصال في تطبيقات الويب (HTTP/HTTPS & API)',
+          titleAr: 'طرق الاتصال في تطبيقات الويب',
           titleEn: 'Web Application Communication Methods',
           pageAr: 'ص ٦٢',
           pageEn: 'p. 62',
           view: VIEWS.LESSON_3_2,
           status: 'available',
+          subActions: [
+            {
+              id: 'study',
+              label: '📖 Study Lesson — شرح الدرس',
+              view: VIEWS.LESSON_3_2,
+              tone: 'study',
+            },
+            {
+              id: 'booklet',
+              label: '🖨️ Print Booklet — طباعة الملزمة',
+              view: VIEWS.LESSON_3_2_BOOKLET,
+              tone: 'booklet',
+            },
+            {
+              id: 'quick',
+              label: '⚡ Quick Revision — مراجعة سريعة (10)',
+              view: VIEWS.LESSON_3_2_QUICK_REVISION,
+              tone: 'quick',
+            },
+            {
+              id: 'ministry',
+              label: '🏛️ Ministry Assessments — تقييمات الوزارة (16)',
+              view: VIEWS.LESSON_3_2_MINISTRY_ASSESSMENTS,
+              tone: 'ministry',
+            },
+          ],
         },
         {
           num: '3-3',
@@ -295,36 +321,53 @@ export default function TextbookTableOfContents({ onNavigate }) {
               {unit.lessons.map((lesson) => {
                 const isClickable = Boolean(lesson.view);
                 return (
-                  <div
-                    key={lesson.num}
-                    className={`toc-lesson-row ${!isClickable ? 'disabled' : ''}`}
-                    onClick={() => {
-                      if (isClickable) onNavigate(lesson.view);
-                    }}
-                    role={isClickable ? 'button' : 'presentation'}
-                    tabIndex={isClickable ? 0 : -1}
-                    onKeyDown={(e) => {
-                      if (isClickable && (e.key === 'Enter' || e.key === ' ')) {
-                        e.preventDefault();
-                        onNavigate(lesson.view);
-                      }
-                    }}
-                  >
-                    <div className="toc-lesson-info">
-                      <span className="toc-lesson-num">الدرس {lesson.num}:</span>
-                      <span className="toc-lesson-title-ar">{lesson.titleAr}</span>
-                      <span className="toc-lesson-title-en">({lesson.titleEn})</span>
+                  <React.Fragment key={lesson.num}>
+                    <div
+                      className={`toc-lesson-row ${!isClickable ? 'disabled' : ''}`}
+                      onClick={() => {
+                        if (isClickable) onNavigate(lesson.view);
+                      }}
+                      role={isClickable ? 'button' : 'presentation'}
+                      tabIndex={isClickable ? 0 : -1}
+                      onKeyDown={(e) => {
+                        if (isClickable && (e.key === 'Enter' || e.key === ' ')) {
+                          e.preventDefault();
+                          onNavigate(lesson.view);
+                        }
+                      }}
+                    >
+                      <div className="toc-lesson-info">
+                        <span className="toc-lesson-num">الدرس {lesson.num}:</span>
+                        <span className="toc-lesson-title-ar">{lesson.titleAr}</span>
+                        <span className="toc-lesson-title-en">({lesson.titleEn})</span>
+                      </div>
+
+                      <div className="toc-dotted-leader" aria-hidden="true" />
+
+                      <div className="toc-lesson-tail">
+                        <span className={`toc-status-tag ${lesson.status}`}>
+                          {lesson.status === 'available' ? 'متاح' : 'قريباً'}
+                        </span>
+                        <span className="toc-page-num">{lesson.pageAr}</span>
+                      </div>
                     </div>
 
-                    <div className="toc-dotted-leader" aria-hidden="true" />
-
-                    <div className="toc-lesson-tail">
-                      <span className={`toc-status-tag ${lesson.status}`}>
-                        {lesson.status === 'available' ? 'متاح' : 'قريباً'}
-                      </span>
-                      <span className="toc-page-num">{lesson.pageAr}</span>
-                    </div>
-                  </div>
+                    {lesson.subActions && lesson.subActions.length > 0 && (
+                      <div className="toc-lesson-subactions" data-testid={`toc-subactions-${lesson.num}`}>
+                        {lesson.subActions.map((act) => (
+                          <button
+                            key={act.id}
+                            type="button"
+                            className={`toc-subaction-pill ${act.tone}`}
+                            onClick={() => onNavigate(act.view)}
+                            data-testid={`toc-l32-${act.id}-btn`}
+                          >
+                            {act.label}
+                          </button>
+                        ))}
+                      </div>
+                    )}
+                  </React.Fragment>
                 );
               })}
             </div>

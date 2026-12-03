@@ -82,8 +82,11 @@ export const VIEWS = {
   UNIT_02_MINISTRY_ASSESSMENTS: 'UNIT_02_MINISTRY_ASSESSMENTS',
   // Chapter 3: Web Applications - The Three Tiers (A4 Portrait Booklet)
   CHAPTER_03_THREE_TIERS_BOOKLET: 'CHAPTER_03_THREE_TIERS_BOOKLET',
-  // Lesson 3-2: Web Application Communication Methods (Complete Interactive Lesson)
+  // Lesson 3-2: Web Application Communication Methods (Separated Study, Booklet, & Assessments)
   LESSON_3_2: 'LESSON_3_2',
+  LESSON_3_2_BOOKLET: 'LESSON_3_2_BOOKLET',
+  LESSON_3_2_QUICK_REVISION: 'LESSON_3_2_QUICK_REVISION',
+  LESSON_3_2_MINISTRY_ASSESSMENTS: 'LESSON_3_2_MINISTRY_ASSESSMENTS',
 };
 
 export const NAVIGATION_SECTIONS = [
@@ -238,11 +241,36 @@ export const NAVIGATION_SECTIONS = [
       },
       {
         id: VIEWS.LESSON_3_2,
-        label: 'الدرس 3-2: طرق الاتصال في تطبيقات الويب',
-        labelEn: 'Lesson 3-2: Web Application Communication Methods',
+        label: 'الدرس 3-2: شرح طرق الاتصال في تطبيقات الويب',
+        labelEn: 'Lesson 3-2: Study Lesson',
         badge: '3-2',
         badgeEn: '3-2',
         icon: 'sync_alt',
+      },
+      {
+        id: VIEWS.LESSON_3_2_BOOKLET,
+        label: 'ملزمة الدرس 3-2 للطباعة (A4 رأسي)',
+        labelEn: 'Lesson 3-2: Print Booklet (A4)',
+        badge: 'A4',
+        badgeEn: 'A4',
+        icon: 'print',
+        isPrint: true,
+      },
+      {
+        id: VIEWS.LESSON_3_2_QUICK_REVISION,
+        label: 'المراجعة السريعة للدرس 3-2 (10 أسئلة)',
+        labelEn: 'Lesson 3-2: Quick Revision',
+        badge: '10 Qs',
+        badgeEn: '10 Qs',
+        icon: 'bolt',
+      },
+      {
+        id: VIEWS.LESSON_3_2_MINISTRY_ASSESSMENTS,
+        label: 'تقييمات الوزارة للدرس 3-2 (16 سؤالاً)',
+        labelEn: 'Lesson 3-2: Ministry Assessments',
+        badge: '16 Qs',
+        badgeEn: '16 Qs',
+        icon: 'verified',
       },
     ],
   },

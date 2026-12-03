@@ -10,9 +10,9 @@ import {
   ApiJsonFlowDiagram,
   MasterCommunicationSummaryDiagram,
 } from './Lesson32Diagrams.jsx';
-import Lesson32QuickRevision from './Lesson32QuickRevision.jsx';
-import Lesson32MinistryAssessments from './Lesson32MinistryAssessments.jsx';
+import Lesson32BookletSheets from './booklet/Lesson32BookletSheets.jsx';
 import './styles/lesson32.css';
+import './booklet/styles/lesson32Booklet.css';
 
 const SECTION_STEPS = [
   { id: 'objectives', label: 'Objectives' },
@@ -22,17 +22,20 @@ const SECTION_STEPS = [
   { id: 'section-4', label: '4. Status Codes' },
   { id: 'section-5', label: '5. API & JSON' },
   { id: 'summary', label: 'Summary' },
-  { id: 'quick-revision', label: 'Quick Revision (10)' },
-  { id: 'ministry-assessments', label: 'Ministry Bank (16)' },
 ];
 
 /**
  * Lesson32CommunicationPage
- * Complete integrated website page for Unit 03 — Lesson 3-2:
- * Web Application Communication Methods.
- * Follows the classic Cream & Navy digital textbook aesthetic and complete student flow.
+ * Complete Study Lesson Page for Unit 03 — Lesson 3-2: Web Application Communication Methods.
+ * Contains ONLY Lesson Content + Printable A4 Booklet trigger + Independent links to Assessments.
+ * (No inline quizzes or exam answers at the bottom of the explanation.)
  */
-export default function Lesson32CommunicationPage({ onBackToToc }) {
+export default function Lesson32CommunicationPage({
+  onBackToToc,
+  onOpenBooklet,
+  onOpenQuickRevision,
+  onOpenMinistryAssessments,
+}) {
   const [activeStepId, setActiveStepId] = useState('objectives');
   const [showArabic, setShowArabic] = useState(true);
   const [showPause1, setShowPause1] = useState(false);
@@ -50,51 +53,64 @@ export default function Lesson32CommunicationPage({ onBackToToc }) {
 
   return (
     <div className="l32-page-wrapper" data-testid="lesson32-page-root">
-      {/* Sticky Section Stepper & Controls */}
-      <div className="l32-sticky-stepper screen-only">
-        <div className="l32-stepper-inner">
-          <div className="l32-stepper-left">
-            {onBackToToc && (
+      {/* Screen-Only Lesson View (Hidden cleanly when printing the 3-page A4 Booklet) */}
+      <div className="l32-study-screen-only">
+        {/* Lesson Stepper Ribbon & Print / Return Actions */}
+        <div className="l32-sticky-stepper screen-only">
+          <div className="l32-stepper-inner">
+            <div className="l32-stepper-left">
+              {onBackToToc && (
+                <button
+                  type="button"
+                  className="l32-back-toc-btn"
+                  onClick={onBackToToc}
+                  data-testid="l32-back-toc-btn"
+                >
+                  <Icon name="menu_book" size={15} />
+                  <span>Table of Contents</span>
+                </button>
+              )}
+              <span className="l32-lesson-pill">Lesson 3-2</span>
+            </div>
+
+            <nav className="l32-stepper-nav" aria-label="Lesson 3-2 Sections">
+              {SECTION_STEPS.map((st) => (
+                <button
+                  key={st.id}
+                  type="button"
+                  className={`l32-step-chip ${activeStepId === st.id ? 'active' : ''}`}
+                  onClick={() => jumpToSection(st.id)}
+                  data-testid={`l32-nav-${st.id}`}
+                >
+                  {st.label}
+                </button>
+              ))}
+            </nav>
+
+            <div className="l32-stepper-tools">
               <button
                 type="button"
                 className="l32-back-toc-btn"
-                onClick={onBackToToc}
-                data-testid="l32-back-toc-btn"
+                onClick={() => window.print()}
+                style={{ background: '#059669', borderColor: '#10b981', color: '#ffffff' }}
+                data-testid="l32-print-booklet-btn"
+                title="طباعة الملزمة (3 صفحات A4 Portrait)"
               >
-                <Icon name="menu_book" size={15} />
-                <span>Table of Contents</span>
+                <Icon name="print" size={15} />
+                <span>Print Lesson Booklet</span>
               </button>
-            )}
-            <span className="l32-lesson-pill">Lesson 3-2</span>
-          </div>
-
-          <nav className="l32-stepper-nav" aria-label="Lesson 3-2 Sections">
-            {SECTION_STEPS.map((st) => (
               <button
-                key={st.id}
                 type="button"
-                className={`l32-step-chip ${activeStepId === st.id ? 'active' : ''}`}
-                onClick={() => jumpToSection(st.id)}
-                data-testid={`l32-nav-${st.id}`}
+                className={`l32-ar-toggle-btn ${showArabic ? 'active' : ''}`}
+                onClick={() => setShowArabic((v) => !v)}
+                data-testid="l32-arabic-toggle"
               >
-                {st.label}
+                <Icon name="translate" size={15} />
+                <span>{showArabic ? 'Arabic Aid: ON' : 'Arabic Aid: OFF'}</span>
               </button>
-            ))}
-          </nav>
-
-          <div className="l32-stepper-tools">
-            <button
-              type="button"
-              className={`l32-ar-toggle-btn ${showArabic ? 'active' : ''}`}
-              onClick={() => setShowArabic((v) => !v)}
-              data-testid="l32-arabic-toggle"
-            >
-              <Icon name="translate" size={15} />
-              <span>{showArabic ? 'Arabic Aid: ON' : 'Arabic Aid: OFF'}</span>
-            </button>
+            </div>
           </div>
         </div>
-      </div>
 
       {/* Main Digital Textbook Cream Paper Sheet */}
       <article className="l32-paper">
@@ -869,26 +885,98 @@ export default function Lesson32CommunicationPage({ onBackToToc }) {
 
           <MasterCommunicationSummaryDiagram />
 
-          <div className="l32-section-nav-row">
-            <button type="button" className="l32-jump-btn" onClick={() => jumpToSection('section-5')}>
-              ← 5. API &amp; JSON
-            </button>
-            <button type="button" className="l32-jump-btn primary" onClick={() => jumpToSection('quick-revision')}>
-              Next: Quick Revision (10 Questions) →
-            </button>
+          {/* Clean Lesson Footer: Print Booklet + Independent Links to Assessments (NO inline questions!) */}
+          <div
+            className="l32-quiz-shell screen-only"
+            style={{
+              marginTop: '24px',
+              background: '#f8f6f0',
+              borderColor: '#dcd5c5',
+              padding: '20px',
+            }}
+            data-testid="l32-lesson-actions-panel"
+          >
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '14px' }}>
+              <div>
+                <strong style={{ fontSize: '1.05rem', color: '#0f172a', display: 'block' }}>
+                  Completed Lesson 3-2 — Next Steps &amp; Independent Assessments
+                </strong>
+                {showArabic && (
+                  <span dir="rtl" style={{ fontFamily: 'Cairo, sans-serif', fontSize: '0.86rem', color: '#475569' }}>
+                    تم إتمام شرح الدرس — يمكنك الآن طباعة الملزمة أو الانتقال لصفحات الأسئلة والتقييمات المستقلة.
+                  </span>
+                )}
+              </div>
+              {onBackToToc && (
+                <button
+                  type="button"
+                  className="l32-jump-btn"
+                  onClick={onBackToToc}
+                  data-testid="l32-footer-back-toc"
+                >
+                  ← Back to Table of Contents
+                </button>
+              )}
+            </div>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+              <button
+                type="button"
+                className="l32-action-btn emerald"
+                onClick={() => window.print()}
+                data-testid="l32-footer-print-btn"
+              >
+                <Icon name="print" size={16} />
+                <span>Print Lesson Booklet (3 Pages A4)</span>
+              </button>
+
+              {onOpenBooklet && (
+                <button
+                  type="button"
+                  className="l32-action-btn secondary"
+                  onClick={onOpenBooklet}
+                  data-testid="l32-footer-open-booklet-btn"
+                >
+                  <Icon name="menu_book" size={16} />
+                  <span>Preview A4 Booklet</span>
+                </button>
+              )}
+
+              {onOpenQuickRevision && (
+                <button
+                  type="button"
+                  className="l32-action-btn primary"
+                  onClick={onOpenQuickRevision}
+                  style={{ background: '#b45309' }}
+                  data-testid="l32-footer-open-qr-btn"
+                >
+                  <Icon name="bolt" size={16} />
+                  <span>Quick Revision (10 Questions) →</span>
+                </button>
+              )}
+
+              {onOpenMinistryAssessments && (
+                <button
+                  type="button"
+                  className="l32-action-btn primary"
+                  onClick={onOpenMinistryAssessments}
+                  style={{ background: '#1e3a8a' }}
+                  data-testid="l32-footer-open-ministry-btn"
+                >
+                  <Icon name="verified" size={16} />
+                  <span>Official Ministry Assessments (16 Questions) →</span>
+                </button>
+              )}
+            </div>
           </div>
         </section>
-
-        {/* ===================================================================
-            QUICK REVISION (10 QUESTIONS: 5 MCQ + 5 ESSAY)
-            =================================================================== */}
-        <Lesson32QuickRevision showArabic={showArabic} />
-
-        {/* ===================================================================
-            OFFICIAL MINISTRY ASSESSMENTS (16 QUESTIONS ACROSS 4 GROUPS)
-            =================================================================== */}
-        <Lesson32MinistryAssessments showArabic={showArabic} />
       </article>
+      </div>
+
+      {/* Embedded Print-Only 3-Page A4 Portrait Booklet (Invisible on Screen, Active on Print) */}
+      <div className="l32-print-booklet-embedded" aria-hidden="true">
+        <Lesson32BookletSheets />
+      </div>
     </div>
   );
 }

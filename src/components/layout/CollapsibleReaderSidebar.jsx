@@ -239,10 +239,37 @@ export default function CollapsibleReaderSidebar({
             >
               <div className="sidebar-lesson-item-left">
                 <Icon name="sync_alt" size={16} color="#4f46e5" />
-                <span>الدرس 3-2: طرق الاتصال في تطبيقات الويب</span>
+                <span>الدرس 3-2: شرح طرق الاتصال</span>
               </div>
               <span className="sidebar-lesson-badge" style={{ background: '#4f46e5', color: '#fff' }}>ص ٦٢</span>
             </button>
+
+            <div className="sidebar-quick-links" style={{ marginTop: '4px' }}>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_3_2_BOOKLET)}
+                title="ملزمة الدرس 3-2 للطباعة A4"
+              >
+                <span>🖨️ ملزمة A4</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_3_2_QUICK_REVISION)}
+                title="المراجعة السريعة للدرس 3-2 (10 أسئلة)"
+              >
+                <span>⚡ سريعة (10 س)</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_3_2_MINISTRY_ASSESSMENTS)}
+                title="تقييمات الوزارة للدرس 3-2 (16 سؤالاً)"
+              >
+                <span>🏛️ تقييمات (16 س)</span>
+              </button>
+            </div>
           </div>
 
           {/* Front Matter Guides */}

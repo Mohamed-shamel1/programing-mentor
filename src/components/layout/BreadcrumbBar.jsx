@@ -79,7 +79,28 @@ export default function BreadcrumbBar({
 
     if (activeView === VIEWS.LESSON_3_2) {
       crumbs.push({ label: 'الوحدة الثالثة', view: VIEWS.TABLE_OF_CONTENTS });
-      crumbs.push({ label: 'الدرس 3-2: طرق الاتصال في تطبيقات الويب', active: true });
+      crumbs.push({ label: 'الدرس 3-2: شرح طرق الاتصال في تطبيقات الويب', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_3_2_BOOKLET) {
+      crumbs.push({ label: 'الوحدة الثالثة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 3-2', view: VIEWS.LESSON_3_2 });
+      crumbs.push({ label: 'ملزمة الطباعة (3 صفحات A4)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_3_2_QUICK_REVISION) {
+      crumbs.push({ label: 'الوحدة الثالثة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 3-2', view: VIEWS.LESSON_3_2 });
+      crumbs.push({ label: 'المراجعة السريعة (10 أسئلة)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_3_2_MINISTRY_ASSESSMENTS) {
+      crumbs.push({ label: 'الوحدة الثالثة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 3-2', view: VIEWS.LESSON_3_2 });
+      crumbs.push({ label: 'تقييمات الوزارة (16 سؤالاً)', active: true });
       return crumbs;
     }
 
