@@ -11,6 +11,7 @@ import UnitMasterSummaryLandscape from '../components/educational/UnitMasterSumm
 import Unit02MasterSummaryLandscape from '../components/educational/Unit02MasterSummaryLandscape.jsx';
 import MinistryAssessmentPortal from '../components/educational/ministryAssessments/MinistryAssessmentPortal.jsx';
 import Chapter03BookletPage from '../components/educational/chapter03Booklet/Chapter03BookletPage.jsx';
+import Lesson32CommunicationPage from '../components/educational/lesson32/Lesson32CommunicationPage.jsx';
 import LessonExamPage from '../components/educational/exam/LessonExamPage.jsx';
 import TextbookTableOfContents from '../components/educational/textbook/TextbookTableOfContents.jsx';
 import CollapsibleReaderSidebar from '../components/layout/CollapsibleReaderSidebar.jsx';
@@ -66,6 +67,7 @@ function AppContent() {
       if (hash === '#unit-02-summary' || hash === '#unit-2-summary' || hash === '#summary-2' || hash === '#cybersecurity-summary') return VIEWS.UNIT_02_MASTER_SUMMARY;
       if (hash === '#unit-02-assessments' || hash === '#ministry-unit-2' || hash === '#assessments-2') return VIEWS.UNIT_02_MINISTRY_ASSESSMENTS;
       if (hash === '#chapter-3-booklet' || hash === '#three-tiers' || hash === '#ch03-booklet' || hash === '#chapter-03' || hash === '#web-apps') return VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET;
+      if (hash === '#lesson-3-2' || hash === '#lesson32' || hash === '#communication-methods') return VIEWS.LESSON_3_2;
       if (hash === '#booklet-2-3' || hash === '#print-2-3') return VIEWS.LESSON_2_3_BOOKLET;
       if (hash === '#lesson-2-3' || hash === '#lesson23') return VIEWS.LESSON_2_3_PAGE1;
       if (hash === '#booklet-2-2' || hash === '#print-2-2') return VIEWS.LESSON_2_2_BOOKLET;
@@ -155,6 +157,13 @@ function AppContent() {
         window.location.hash === '#web-apps'
       ) {
         setCurrentView(VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET);
+      }
+      if (
+        window.location.hash === '#lesson-3-2' ||
+        window.location.hash === '#lesson32' ||
+        window.location.hash === '#communication-methods'
+      ) {
+        setCurrentView(VIEWS.LESSON_3_2);
       }
       const isExam =
         window.location.hash.startsWith('#exam') ||
@@ -285,6 +294,8 @@ function AppContent() {
       ? 'MINISTRY_ASSESSMENTS'
       : currentView === VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET
       ? 'CHAPTER_03_THREE_TIERS_BOOKLET'
+      : currentView === VIEWS.LESSON_3_2
+      ? 'LESSON_3_2'
       : 'LESSON';
 
   const [currentLessonPageId, setCurrentLessonPageId] = useState('page-00');
@@ -427,7 +438,9 @@ function AppContent() {
   const handleSelectLesson = (lessonId) => {
     const targetLessonId = lessonId || 'lesson-1-1';
     setSelectedLessonId(targetLessonId);
-    if (targetLessonId === 'lesson-2-3') {
+    if (targetLessonId === 'lesson-3-2') {
+      setCurrentView(VIEWS.LESSON_3_2);
+    } else if (targetLessonId === 'lesson-2-3') {
       setCurrentView(VIEWS.LESSON_2_3_PAGE1);
       setCurrentLessonPageId('page-01');
     } else if (targetLessonId === 'lesson-2-2') {
@@ -507,7 +520,14 @@ function AppContent() {
         return <HomePage onNavigate={setCurrentView} />;
 
       case VIEWS.TABLE_OF_CONTENTS:
-        return <TextbookTableOfContents onNavigate={(v) => setCurrentView(v)} />;
+        return (
+          <TextbookTableOfContents
+            onNavigate={(v) => {
+              setCurrentView(v);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
 
       case VIEWS.UNIT_01_MINISTRY_ASSESSMENTS:
         return (
@@ -592,6 +612,13 @@ function AppContent() {
         return (
           <Chapter03BookletPage
             onBack={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
+          />
+        );
+
+      case VIEWS.LESSON_3_2:
+        return (
+          <Lesson32CommunicationPage
+            onBackToToc={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
           />
         );
 
@@ -1272,7 +1299,7 @@ function AppContent() {
       {/* Modern Instructor Nav Header */}
       <InstructorHeader
         activeNavTab={activeNavTab}
-        activeLessonId={selectedLessonId}
+        activeLessonId={currentView === VIEWS.LESSON_3_2 ? 'lesson-3-2' : selectedLessonId}
         onSelectHome={handleSelectHome}
         onSelectTableOfContents={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
         onSelectFrontMatter={handleSelectFrontMatter}

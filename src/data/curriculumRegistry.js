@@ -165,6 +165,19 @@ export const CURRICULUM_LESSONS = [
     examEn: lesson23ExamDataEn,
     examHash: '#exam-2-3',
   },
+  {
+    id: 'lesson-3-2',
+    code: '3-2',
+    unitNumber: 3,
+    unitTitleAr: 'الوحدة الثالثة: تطبيقات الويب',
+    unitTitleEn: 'Unit 3: Web Applications',
+    titleAr: 'الدرس 3-2: طرق الاتصال في تطبيقات الويب',
+    titleEn: 'Lesson 3-2: Web Application Communication Methods',
+    shortTitleAr: 'الدرس 3-2: طرق الاتصال في تطبيقات الويب',
+    shortTitleEn: 'Lesson 3-2: Web Communication',
+    icon: 'sync_alt',
+    status: 'ready',
+  },
 ];
 
 export function getLesson(lessonId) {

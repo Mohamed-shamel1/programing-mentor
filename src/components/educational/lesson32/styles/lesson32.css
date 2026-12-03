@@ -1,0 +1,993 @@
+/**
+ * Lesson 3-2: Web Application Communication Methods
+ * Classic Academic Digital Textbook Design (Warm Cream + Deep Navy)
+ * Integrated seamlessly with The Mentor's educational design tokens.
+ */
+
+.l32-page-wrapper {
+  min-height: 100vh;
+  background-color: #f4f1eb;
+  color: #0f172a;
+  font-family: 'Outfit', 'Cairo', system-ui, -apple-system, sans-serif;
+  direction: ltr;
+  padding-bottom: 64px;
+  overflow-x: clip;
+}
+
+/* Lesson Stepper Ribbon (Cleanly positioned below main header without overlap) */
+.l32-sticky-stepper {
+  position: relative;
+  z-index: 40;
+  background: #0b152f;
+  border-bottom: 1px solid #1e293b;
+  padding: 8px 16px;
+  color: #f8fafc;
+}
+
+.l32-stepper-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.l32-stepper-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.l32-back-toc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #1e293b;
+  color: #e2e8f0;
+  border: 1px solid #334155;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.l32-back-toc-btn:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+.l32-lesson-pill {
+  background: rgba(79, 70, 229, 0.28);
+  border: 1px solid rgba(165, 180, 252, 0.45);
+  color: #c7d2fe;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.l32-stepper-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  max-width: 100%;
+  padding-bottom: 2px;
+}
+
+.l32-step-chip {
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.06);
+  color: #cbd5e1;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.l32-step-chip:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.l32-step-chip.active {
+  background: #4f46e5;
+  color: #ffffff;
+  border-color: #818cf8;
+  font-weight: 700;
+}
+
+.l32-stepper-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.l32-ar-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #fbbf24;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.l32-ar-toggle-btn.active {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: #f59e0b;
+}
+
+/* Main Textbook Paper Container */
+.l32-paper {
+  max-width: 1060px;
+  margin: 24px auto 0;
+  background: #fcfbf7;
+  border: 1px solid #e7e2d6;
+  border-radius: 14px;
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.05),
+    0 14px 32px -8px rgba(15, 23, 42, 0.09);
+  padding: 36px 44px;
+  position: relative;
+}
+
+.l32-paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 6px;
+  border-radius: 14px 0 0 14px;
+  background: linear-gradient(to bottom, #1e3a8a, #4f46e5, #059669);
+}
+
+/* Hero Banner */
+.l32-hero {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 24px;
+  align-items: center;
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+}
+
+.l32-breadcrumb-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.l32-unit-badge {
+  background: #eef2ff;
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.l32-page-badge {
+  background: #f1ede4;
+  color: #334155;
+  border: 1px solid #dcd5c5;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.l32-hero-title {
+  margin: 0 0 8px;
+  font-size: 1.95rem;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.2;
+}
+
+.l32-hero-title-ar {
+  margin: 0 0 10px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #1e3a8a;
+  direction: rtl;
+  text-align: right;
+}
+
+.l32-hero-subtitle {
+  margin: 0 0 14px;
+  font-size: 0.96rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.l32-key-fact-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-left: 4px solid #0284c7;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 0.9rem;
+  color: #0c4a6e;
+  line-height: 1.55;
+}
+
+.l32-hero-figure {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.07);
+}
+
+.l32-hero-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 270px;
+  object-fit: cover;
+}
+
+.l32-figure-caption {
+  padding: 8px 12px;
+  font-size: 0.78rem;
+  color: #475569;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  line-height: 1.4;
+}
+
+/* Arabic Helper Box */
+.l32-ar-note {
+  margin-top: 6px;
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.88rem;
+  color: #334155;
+  background: #f8f6f0;
+  border-right: 3px solid #d97706;
+  padding: 6px 10px;
+  border-radius: 4px;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.55;
+}
+
+/* Learning Objectives & Guiding Question */
+.l32-objectives-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.95fr;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.l32-card {
+  background: #ffffff;
+  border: 1px solid #e2ddd0;
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+}
+
+.l32-card-title {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.l32-objectives-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.l32-objectives-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.l32-obj-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #1e3a8a;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.l32-guiding-card {
+  background: linear-gradient(135deg, #0b152f 0%, #1e3a8a 100%);
+  color: #f8fafc;
+  border-radius: 10px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.l32-concepts-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.l32-concept-pill {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #e0e7ff;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+/* Section Blocks */
+.l32-section {
+  margin-bottom: 36px;
+  padding-top: 12px;
+  border-top: 1px solid #e7e2d6;
+  scroll-margin-top: 112px;
+}
+
+.l32-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  background: #f4f1ea;
+  border-left: 4px solid #1e3a8a;
+  border-radius: 0 8px 8px 0;
+}
+
+.l32-section-num {
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
+.l32-section-heading-en {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.l32-section-heading-ar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  direction: rtl;
+}
+
+.l32-lead-text {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: #1e293b;
+  margin: 0 0 16px;
+}
+
+/* 2-Col Role & Method Cards */
+.l32-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.l32-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.l32-role-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #059669;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.l32-role-card.cobalt {
+  border-top-color: #1d4ed8;
+}
+
+.l32-role-card.indigo {
+  border-top-color: #4f46e5;
+}
+
+.l32-role-card.amber {
+  border-top-color: #d97706;
+}
+
+.l32-role-card.danger {
+  border-top-color: #dc2626;
+}
+
+.l32-role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.l32-role-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.l32-role-card.cobalt .l32-role-badge {
+  background: #eff6ff;
+  color: #1e40af;
+  border-color: #bfdbfe;
+}
+
+.l32-role-card.indigo .l32-role-badge {
+  background: #eef2ff;
+  color: #3730a3;
+  border-color: #c7d2fe;
+}
+
+.l32-role-card.amber .l32-role-badge {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.l32-role-card.danger .l32-role-badge {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.l32-bullet-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.55;
+}
+
+.l32-bullet-list li {
+  margin-bottom: 4px;
+}
+
+/* Visual Figure Card */
+.l32-visual-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 16px;
+  margin-bottom: 18px;
+  align-items: stretch;
+}
+
+.l32-figure-box {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.l32-figure-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+/* Clean Academic Tables */
+.l32-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #ffffff;
+  margin-bottom: 18px;
+}
+
+.l32-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  text-align: left;
+}
+
+.l32-table th {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 10px 12px;
+  font-weight: 700;
+  font-size: 0.84rem;
+}
+
+.l32-table td {
+  padding: 10px 12px;
+  border-top: 1px solid #e2e8f0;
+  vertical-align: top;
+  line-height: 1.45;
+  color: #1e293b;
+}
+
+.l32-table tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+/* Callout Banner (Pause & Think / Golden Rule) */
+.l32-callout {
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #d97706;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 14px 0;
+}
+
+.l32-callout.info {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  border-left-color: #1d4ed8;
+}
+
+.l32-callout-btn {
+  margin-top: 8px;
+  background: #ffffff;
+  border: 1px solid #d97706;
+  color: #92400e;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Code / JSON Block */
+.l32-code-block {
+  background: #0b152f;
+  color: #e2e8f0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-family: 'Fira Code', 'Consolas', monospace;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  overflow-x: auto;
+  border: 1px solid #1e293b;
+}
+
+/* SVG Diagram Container */
+.l32-svg-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 18px;
+}
+
+.l32-svg-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Section Footer Navigation (Prev / Next) */
+.l32-section-nav-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+  padding-top: 10px;
+}
+
+.l32-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.l32-jump-btn:hover {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.l32-jump-btn.primary {
+  background: #1e3a8a;
+  color: #ffffff;
+  border-color: #1e3a8a;
+}
+
+/* ==========================================================================
+   Interactive Questions (Quick Revision & Official Ministry Assessments)
+   ========================================================================== */
+.l32-quiz-shell {
+  background: #ffffff;
+  border: 1px solid #d6d0c2;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.l32-quiz-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.l32-score-pill {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.l32-q-stepper {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.l32-q-dot {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.l32-q-dot.current {
+  background: #1e3a8a;
+  color: #ffffff;
+  border-color: #1e3a8a;
+}
+
+.l32-q-dot.correct {
+  background: #d1fae5;
+  color: #065f46;
+  border-color: #059669;
+}
+
+.l32-q-dot.incorrect {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #dc2626;
+}
+
+.l32-options-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.l32-option-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background: #fcfbf7;
+  color: #0f172a;
+  text-align: left;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.l32-option-btn:hover:not(:disabled) {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.l32-option-btn.selected {
+  border-color: #1d4ed8;
+  background: #eff6ff;
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.15);
+}
+
+.l32-option-btn.correct {
+  border-color: #059669;
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.l32-option-btn.wrong {
+  border-color: #dc2626;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.l32-opt-letter {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  color: #0f172a;
+  font-weight: 800;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.l32-option-btn.selected .l32-opt-letter {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.l32-option-btn.correct .l32-opt-letter {
+  background: #059669;
+  color: #ffffff;
+}
+
+.l32-option-btn.wrong .l32-opt-letter {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.l32-btn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.l32-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.l32-action-btn.primary {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.l32-action-btn.primary:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.l32-action-btn.secondary {
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.l32-action-btn.emerald {
+  background: #059669;
+  color: #ffffff;
+}
+
+.l32-feedback-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.l32-feedback-box.ok {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.l32-feedback-box.err {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.l32-textarea {
+  width: 100%;
+  min-height: 78px;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: #0f172a;
+  background: #fcfbf7;
+  resize: vertical;
+  box-sizing: border-box;
+  margin-top: 8px;
+}
+
+.l32-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+}
+
+.l32-model-box {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  font-size: 0.88rem;
+  color: #14532d;
+  line-height: 1.55;
+}
+
+.l32-kw-chip {
+  display: inline-block;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  color: #166534;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin: 4px 4px 0 0;
+}
+
+/* Ministry Group Tabs */
+.l32-group-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.l32-group-tab {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.l32-group-tab:hover {
+  border-color: #1e3a8a;
+}
+
+.l32-group-tab.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.l32-group-tab-period {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  opacity: 0.8;
+  display: block;
+}
+
+.l32-group-tab-type {
+  font-size: 0.86rem;
+  font-weight: 800;
+  display: block;
+  margin-top: 2px;
+}
+
+.l32-group-tab-meta {
+  font-size: 0.72rem;
+  opacity: 0.85;
+  display: block;
+  margin-top: 4px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .l32-paper {
+    margin: 12px;
+    padding: 24px 18px;
+  }
+
+  .l32-hero,
+  .l32-objectives-grid,
+  .l32-visual-grid,
+  .l32-grid-2,
+  .l32-grid-3,
+  .l32-options-list {
+    grid-template-columns: 1fr;
+  }
+
+  .l32-group-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .l32-group-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .l32-hero-title {
+    font-size: 1.5rem;
+  }
+}

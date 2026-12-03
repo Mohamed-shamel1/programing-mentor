@@ -82,6 +82,8 @@ export const VIEWS = {
   UNIT_02_MINISTRY_ASSESSMENTS: 'UNIT_02_MINISTRY_ASSESSMENTS',
   // Chapter 3: Web Applications - The Three Tiers (A4 Portrait Booklet)
   CHAPTER_03_THREE_TIERS_BOOKLET: 'CHAPTER_03_THREE_TIERS_BOOKLET',
+  // Lesson 3-2: Web Application Communication Methods (Complete Interactive Lesson)
+  LESSON_3_2: 'LESSON_3_2',
 };
 
 export const NAVIGATION_SECTIONS = [
@@ -220,7 +222,7 @@ export const NAVIGATION_SECTIONS = [
   },
   {
     id: 'CHAPTER_03_SECTION',
-    title: 'الوحدة 3: تطبيقات الويب (The Three Tiers)',
+    title: 'الوحدة 3: تطبيقات الويب',
     titleEn: 'Unit 3: Web Applications',
     icon: 'web',
     defaultView: VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET,
@@ -233,6 +235,14 @@ export const NAVIGATION_SECTIONS = [
         badgeEn: 'A4 Port',
         icon: 'description',
         isPrint: true,
+      },
+      {
+        id: VIEWS.LESSON_3_2,
+        label: 'الدرس 3-2: طرق الاتصال في تطبيقات الويب',
+        labelEn: 'Lesson 3-2: Web Application Communication Methods',
+        badge: '3-2',
+        badgeEn: '3-2',
+        icon: 'sync_alt',
       },
     ],
   },

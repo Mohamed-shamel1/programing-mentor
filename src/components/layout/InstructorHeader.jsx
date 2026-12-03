@@ -176,6 +176,9 @@ export default function InstructorHeader({
           borderRadius: '10px',
           padding: '3px',
           gap: '3px',
+          maxWidth: '100%',
+          overflowX: 'auto',
+          flexShrink: 1,
         }}
         aria-label="Instructor Main Navigation"
       >
@@ -246,15 +249,16 @@ export default function InstructorHeader({
               padding: '6px 12px',
               fontSize: '12px',
               fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'LESSON' ? 'bold' : '600',
+              fontWeight: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' ? 'bold' : '600',
               border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
-                activeNavTab === 'LESSON'
+                activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2'
                   ? '#2563eb'
                   : 'transparent',
-              color: activeNavTab === 'LESSON' ? '#ffffff' : '#cbd5e1',
+              color: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' ? '#ffffff' : '#cbd5e1',
+              whiteSpace: 'nowrap',
               transition: 'all 0.15s ease',
             }}
           >

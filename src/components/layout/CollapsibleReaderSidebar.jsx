@@ -227,9 +227,21 @@ export default function CollapsibleReaderSidebar({
             >
               <div className="sidebar-lesson-item-left">
                 <Icon name="layers" size={16} color="#0d9488" />
-                <span>ملزمة The Three Tiers (معمارية الويب)</span>
+                <span>الدرس 3-1: ملزمة The Three Tiers</span>
               </div>
-              <span className="sidebar-lesson-badge" style={{ background: '#0d9488', color: '#fff' }}>A4</span>
+              <span className="sidebar-lesson-badge" style={{ background: '#0d9488', color: '#fff' }}>ص ٥٥</span>
+            </button>
+
+            <button
+              type="button"
+              className={`sidebar-lesson-item ${activeView === VIEWS.LESSON_3_2 ? 'active' : ''}`}
+              onClick={() => handleItemClick(VIEWS.LESSON_3_2)}
+            >
+              <div className="sidebar-lesson-item-left">
+                <Icon name="sync_alt" size={16} color="#4f46e5" />
+                <span>الدرس 3-2: طرق الاتصال في تطبيقات الويب</span>
+              </div>
+              <span className="sidebar-lesson-badge" style={{ background: '#4f46e5', color: '#fff' }}>ص ٦٢</span>
             </button>
           </div>
 

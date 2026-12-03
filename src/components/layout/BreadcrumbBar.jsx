@@ -73,7 +73,13 @@ export default function BreadcrumbBar({
 
     if (activeView === VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET) {
       crumbs.push({ label: 'الوحدة الثالثة', view: VIEWS.TABLE_OF_CONTENTS });
-      crumbs.push({ label: 'ملزمة The Three Tiers (A4)', active: true });
+      crumbs.push({ label: 'الدرس 3-1: ملزمة The Three Tiers (A4)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_3_2) {
+      crumbs.push({ label: 'الوحدة الثالثة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 3-2: طرق الاتصال في تطبيقات الويب', active: true });
       return crumbs;
     }
 
