@@ -100,3 +100,4 @@ export default function Lesson32BookletPage({ onBackToLesson, onBackToToc }) {
     </div>
   );
 }
+
