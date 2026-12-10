@@ -110,7 +110,7 @@ export default function TextbookTableOfContents({ onNavigate }) {
       unitNumEn: 'Unit 3',
       titleAr: 'تطبيقات الويب',
       titleEn: 'Web Applications',
-      badge: 'الدرسان 3-1 و 3-2 متاحان',
+      badge: 'الدروس 3-1 و 3-2 و 3-3 متاحة',
       badgeType: 'available',
       bookletView: VIEWS.CHAPTER_03_THREE_TIERS_BOOKLET,
       lessons: [
@@ -161,12 +161,69 @@ export default function TextbookTableOfContents({ onNavigate }) {
         },
         {
           num: '3-3',
-          titleAr: 'أساسيات تقنية الواجهة الأمامية (Frontend Fundamentals)',
-          titleEn: 'Frontend Fundamentals',
+          titleAr: 'أساسيات تقنية الواجهة الأمامية',
+          titleEn: 'Fundamentals of Frontend Technology',
           pageAr: 'ص ٦٨',
           pageEn: 'p. 68',
-          view: null,
-          status: 'coming-soon',
+          view: VIEWS.LESSON_3_3,
+          status: 'available',
+          subActions: [
+            {
+              id: 'study',
+              label: '📖 Study Lesson — شرح الدرس',
+              view: VIEWS.LESSON_3_3,
+              tone: 'study',
+            },
+            {
+              id: 'booklet',
+              label: '🖨️ Printable A4 Booklet — ملزمة 3 صفحات',
+              view: VIEWS.LESSON_3_3_BOOKLET,
+              tone: 'booklet',
+            },
+            {
+              id: 'demo',
+              label: '💻 Interactive Demo — تجربة عملية',
+              view: VIEWS.LESSON_3_3,
+              anchorId: 'interactive-demo',
+              tone: 'demo',
+            },
+            {
+              id: 'quick',
+              label: '⚡ Quick Revision — مراجعة سريعة (10)',
+              view: VIEWS.LESSON_3_3_QUICK_REVISION,
+              tone: 'quick',
+            },
+            {
+              id: 'ministry',
+              label: '🏛️ Ministry Assessments — تقييمات الوزارة (40)',
+              view: VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS,
+              tone: 'ministry',
+            },
+          ],
+          ministryTree: [
+            {
+              periodTitle: 'First Period (الحصة ١)',
+              links: [
+                { id: 'first_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'first_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Second Period (الحصة ٢)',
+              links: [
+                { id: 'second_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'second_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Third Period (أسبوعي ٣)',
+              links: [
+                { id: 'third_period_model_a', label: 'Model A (8)' },
+                { id: 'third_period_model_b', label: 'Model B (8)' },
+                { id: 'third_period_model_c', label: 'Model C (8)' },
+              ],
+            },
+          ],
         },
       ],
     },
@@ -354,16 +411,42 @@ export default function TextbookTableOfContents({ onNavigate }) {
 
                     {lesson.subActions && lesson.subActions.length > 0 && (
                       <div className="toc-lesson-subactions" data-testid={`toc-subactions-${lesson.num}`}>
-                        {lesson.subActions.map((act) => (
-                          <button
-                            key={act.id}
-                            type="button"
-                            className={`toc-subaction-pill ${act.tone}`}
-                            onClick={() => onNavigate(act.view)}
-                            data-testid={`toc-l32-${act.id}-btn`}
-                          >
-                            {act.label}
-                          </button>
+                        {lesson.subActions.map((act) => {
+                          const prefix = lesson.num === '3-2' ? 'l32' : lesson.num === '3-3' ? 'l33' : lesson.num;
+                          return (
+                            <button
+                              key={act.id}
+                              type="button"
+                              className={`toc-subaction-pill ${act.tone}`}
+                              onClick={() => onNavigate(act.view, act.anchorId ? { anchorId: act.anchorId } : undefined)}
+                              data-testid={`toc-${prefix}-${act.id}-btn`}
+                            >
+                              {act.label}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+
+                    {lesson.ministryTree && (
+                      <div className="toc-ministry-tree" data-testid={`toc-ministry-tree-${lesson.num}`}>
+                        {lesson.ministryTree.map((pRow) => (
+                          <div key={pRow.periodTitle} className="toc-ministry-period-row">
+                            <span className="toc-ministry-period-label">↳ {pRow.periodTitle}:</span>
+                            {pRow.links.map((lnk) => (
+                              <button
+                                key={lnk.id}
+                                type="button"
+                                className="toc-ministry-chip"
+                                onClick={() =>
+                                  onNavigate(VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS, { groupId: lnk.id })
+                                }
+                                data-testid={`toc-l33-tree-${lnk.id}`}
+                              >
+                                {lnk.label}
+                              </button>
+                            ))}
+                          </div>
                         ))}
                       </div>
                     )}

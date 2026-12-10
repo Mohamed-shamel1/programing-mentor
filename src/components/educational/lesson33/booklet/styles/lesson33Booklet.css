@@ -1,0 +1,499 @@
+/**
+ * Lesson 3-3: Fundamentals of Frontend Technology — A4 Portrait Printable Booklet CSS
+ * Strictly formatted as 3 A4 Portrait Pages (210mm × 297mm)
+ * Cream / Warm White Paper + Deep Navy Academic Typography + Isolated @media print
+ */
+
+.l33-booklet-viewport {
+  background-color: #0f172a;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Outfit', 'Cairo', system-ui, -apple-system, sans-serif;
+  color: #0f172a;
+  direction: ltr;
+}
+
+.l33-booklet-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #334155;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.l33-tb-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.l33-tb-btn {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: inherit;
+}
+
+.l33-tb-btn:hover {
+  background: #334155;
+}
+
+.l33-tb-btn.primary {
+  background: #059669;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+.l33-tb-btn.primary:hover {
+  background: #047857;
+}
+
+.l33-tb-jump {
+  background: #1e293b;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+  border-radius: 5px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.l33-tb-jump:hover {
+  background: #334155;
+  color: #ffffff;
+}
+
+.l33-tb-zoom {
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 700;
+  min-width: 42px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.l33-booklet-pages-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0 48px;
+  transform-origin: top center;
+  transition: transform 0.15s ease;
+}
+
+/* When embedded inside Study Lesson page: hidden on screen, shown ONLY in print */
+.l33-print-booklet-embedded {
+  display: none;
+}
+
+/* ==========================================================================
+   Individual A4 Portrait Page Container (210mm × 297mm)
+   Cream / Warm White Paper + Dark Navy Academic Typography
+   No overflow: hidden clipping content!
+   ========================================================================== */
+.l33-a4-page {
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: 6.5mm 8.5mm 5.5mm 8.5mm;
+  background: #fcfbf7;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 2.3mm;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.45);
+  position: relative;
+  border-radius: 2px;
+  direction: ltr;
+  font-family: 'Outfit', 'Cairo', system-ui, -apple-system, sans-serif;
+  scroll-margin-top: 56px;
+}
+
+.l33-a4-header {
+  border-bottom: 1.6px solid #0f172a;
+  padding-bottom: 1.8mm;
+  margin-bottom: 0.4mm;
+  flex-shrink: 0;
+}
+
+.l33-a4-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8pt;
+  font-weight: 700;
+  margin-bottom: 1mm;
+  color: #334155;
+}
+
+.l33-a4-badge {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 1.5px 8px;
+  border-radius: 4px;
+  font-size: 7.8pt;
+  font-weight: 800;
+}
+
+.l33-a4-badge.blue {
+  background: #1e3a8a;
+}
+
+.l33-a4-badge.teal {
+  background: #0f766e;
+}
+
+.l33-a4-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.l33-a4-title-en {
+  margin: 0;
+  font-size: 13pt;
+  font-weight: 900;
+  color: #0f172a;
+  line-height: 1.15;
+}
+
+.l33-a4-title-ar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 10.8pt;
+  font-weight: 800;
+  color: #1e3a8a;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.2;
+}
+
+.l33-a4-subtitle {
+  margin: 0.8mm 0 0;
+  font-size: 8.6pt;
+  color: #475569;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Section Strip Headings inside A4 */
+.l33-a4-sec-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f1ede4;
+  border-left: 3.5px solid #0f172a;
+  border-bottom: 1px solid #d6cfc0;
+  padding: 2.5px 7px;
+  border-radius: 0 3px 3px 0;
+  margin-bottom: 1.4mm;
+}
+
+.l33-a4-sec-en {
+  font-size: 9.6pt;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.l33-a4-sec-ar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 8.8pt;
+  font-weight: 800;
+  color: #1e3a8a;
+  direction: rtl;
+}
+
+/* Cards & Grids */
+.l33-a4-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 2mm 2.6mm;
+  margin-bottom: 1.6mm;
+}
+
+.l33-a4-card.cream {
+  background: #fbf8f1;
+  border-color: #dcd4c4;
+}
+
+.l33-a4-card.highlight {
+  background: #eff6ff;
+  border-color: #93c5fd;
+}
+
+.l33-a4-card.green {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.l33-a4-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.2mm;
+}
+
+.l33-a4-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2mm;
+}
+
+.l33-a4-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.8mm;
+}
+
+/* Typography Helpers */
+.l33-a4-text-en {
+  font-size: 9pt;
+  line-height: 1.36;
+  color: #1e293b;
+  margin: 0;
+}
+
+.l33-a4-text-ar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.36;
+  color: #1e3a8a;
+  direction: rtl;
+  text-align: right;
+  margin: 0.8mm 0 0;
+  font-weight: 600;
+}
+
+.l33-a4-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 1mm;
+}
+
+.l33-a4-card-title {
+  font-size: 9.2pt;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.l33-a4-pill {
+  font-size: 7.5pt;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+.l33-a4-pill.indigo {
+  background: #eef2ff;
+  border-color: #a5b4fc;
+  color: #3730a3;
+}
+
+.l33-a4-pill.sky {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  color: #0369a1;
+}
+
+.l33-a4-pill.amber {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #92400e;
+}
+
+.l33-a4-pill.teal {
+  background: #ccfbf1;
+  border-color: #5eead4;
+  color: #0f766e;
+}
+
+/* Tables inside A4 */
+.l33-a4-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.4pt;
+  margin-bottom: 1.2mm;
+  background: #ffffff;
+}
+
+.l33-a4-table th {
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 800;
+  padding: 3.5px 6px;
+  text-align: left;
+  border: 1px solid #0f172a;
+  font-size: 8.2pt;
+}
+
+.l33-a4-table td {
+  border: 1px solid #cbd5e1;
+  padding: 3.5px 6px;
+  vertical-align: top;
+  line-height: 1.32;
+  color: #0f172a;
+}
+
+.l33-a4-table tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.l33-a4-diagram-box {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 1.6mm 2.2mm;
+}
+
+.l33-a4-diagram-caption {
+  font-size: 7.8pt;
+  font-weight: 700;
+  color: #475569;
+  text-align: center;
+  margin-top: 0.6mm;
+}
+
+/* Key Summary Grid */
+.l33-a4-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8mm;
+}
+
+.l33-a4-summary-chip {
+  background: #fbf8f1;
+  border: 1px solid #d6cfc0;
+  border-radius: 4px;
+  padding: 1.6mm 2mm;
+}
+
+.l33-a4-footer {
+  border-top: 1px solid #cbd5e1;
+  padding-top: 1.3mm;
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 7.6pt;
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.l33-a4-page-num {
+  background: #f1ede4;
+  border: 1px solid #dcd5c5;
+  color: #0f172a;
+  font-weight: 800;
+  padding: 1px 8px;
+  border-radius: 999px;
+}
+
+/* ==========================================================================
+   STRICT PRINT MEDIA ISOLATION — Prints ONLY the 3 A4 Portrait Pages!
+   ========================================================================== */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  .screen-only,
+  .screen-only-controls,
+  .l33-booklet-toolbar,
+  .l33-study-screen-only,
+  .instructor-top-header,
+  .breadcrumb-bar-container,
+  .reader-sidebar-drawer,
+  .sidebar-overlay,
+  header.app-header,
+  nav.app-nav,
+  aside,
+  button {
+    display: none !important;
+  }
+
+  html,
+  body,
+  .app-root,
+  .app-main,
+  .l33-page-wrapper,
+  .l33-booklet-viewport {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 210mm !important;
+    min-height: auto !important;
+    height: auto !important;
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  .l33-print-booklet-embedded {
+    display: block !important;
+    width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .l33-booklet-pages-wrap {
+    transform: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 0 !important;
+    display: block !important;
+  }
+
+  .l33-a4-page {
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    max-height: 297mm !important;
+    margin: 0 !important;
+    padding: 6.5mm 8.5mm 5.5mm 8.5mm !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: #fcfbf7 !important;
+    overflow: visible !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .l33-a4-page:last-child {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+}

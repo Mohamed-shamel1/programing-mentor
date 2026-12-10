@@ -87,6 +87,11 @@ export const VIEWS = {
   LESSON_3_2_BOOKLET: 'LESSON_3_2_BOOKLET',
   LESSON_3_2_QUICK_REVISION: 'LESSON_3_2_QUICK_REVISION',
   LESSON_3_2_MINISTRY_ASSESSMENTS: 'LESSON_3_2_MINISTRY_ASSESSMENTS',
+  // Lesson 3-3: Fundamentals of Frontend Technology (Separated Study, Booklet, Demo, & Assessments)
+  LESSON_3_3: 'LESSON_3_3',
+  LESSON_3_3_BOOKLET: 'LESSON_3_3_BOOKLET',
+  LESSON_3_3_QUICK_REVISION: 'LESSON_3_3_QUICK_REVISION',
+  LESSON_3_3_MINISTRY_ASSESSMENTS: 'LESSON_3_3_MINISTRY_ASSESSMENTS',
 };
 
 export const NAVIGATION_SECTIONS = [
@@ -270,6 +275,39 @@ export const NAVIGATION_SECTIONS = [
         labelEn: 'Lesson 3-2: Ministry Assessments',
         badge: '16 Qs',
         badgeEn: '16 Qs',
+        icon: 'verified',
+      },
+      {
+        id: VIEWS.LESSON_3_3,
+        label: 'الدرس 3-3: أساسيات تقنية الواجهة الأمامية (Frontend)',
+        labelEn: 'Lesson 3-3: Fundamentals of Frontend Technology',
+        badge: '3-3',
+        badgeEn: '3-3',
+        icon: 'web',
+      },
+      {
+        id: VIEWS.LESSON_3_3_BOOKLET,
+        label: 'ملزمة الدرس 3-3 للطباعة (3 صفحات A4 رأسي)',
+        labelEn: 'Lesson 3-3: Printable A4 Booklet',
+        badge: 'A4',
+        badgeEn: 'A4',
+        icon: 'print',
+        isPrint: true,
+      },
+      {
+        id: VIEWS.LESSON_3_3_QUICK_REVISION,
+        label: 'المراجعة السريعة للدرس 3-3 (10 أسئلة)',
+        labelEn: 'Lesson 3-3: Quick Revision',
+        badge: '10 Qs',
+        badgeEn: '10 Qs',
+        icon: 'bolt',
+      },
+      {
+        id: VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS,
+        label: 'تقييمات الوزارة للدرس 3-3 (40 سؤالاً)',
+        labelEn: 'Lesson 3-3: Ministry Assessments (40 Qs)',
+        badge: '40 Qs',
+        badgeEn: '40 Qs',
         icon: 'verified',
       },
     ],

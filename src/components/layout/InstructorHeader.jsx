@@ -249,15 +249,15 @@ export default function InstructorHeader({
               padding: '6px 12px',
               fontSize: '12px',
               fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' ? 'bold' : '600',
+              fontWeight: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' ? 'bold' : '600',
               border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
-                activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2'
+                activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3'
                   ? '#2563eb'
                   : 'transparent',
-              color: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' ? '#ffffff' : '#cbd5e1',
+              color: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' ? '#ffffff' : '#cbd5e1',
               whiteSpace: 'nowrap',
               transition: 'all 0.15s ease',
             }}

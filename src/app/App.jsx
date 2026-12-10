@@ -15,6 +15,10 @@ import Lesson32CommunicationPage from '../components/educational/lesson32/Lesson
 import Lesson32BookletPage from '../components/educational/lesson32/booklet/Lesson32BookletPage.jsx';
 import Lesson32QuickRevisionPage from '../components/educational/lesson32/Lesson32QuickRevisionPage.jsx';
 import Lesson32MinistryPage from '../components/educational/lesson32/Lesson32MinistryPage.jsx';
+import Lesson33StudyPage from '../components/educational/lesson33/Lesson33StudyPage.jsx';
+import Lesson33BookletPage from '../components/educational/lesson33/booklet/Lesson33BookletPage.jsx';
+import Lesson33QuickRevisionPage from '../components/educational/lesson33/Lesson33QuickRevisionPage.jsx';
+import Lesson33MinistryPage from '../components/educational/lesson33/Lesson33MinistryPage.jsx';
 import LessonExamPage from '../components/educational/exam/LessonExamPage.jsx';
 import TextbookTableOfContents from '../components/educational/textbook/TextbookTableOfContents.jsx';
 import CollapsibleReaderSidebar from '../components/layout/CollapsibleReaderSidebar.jsx';
@@ -74,6 +78,10 @@ function AppContent() {
       if (hash === '#lesson-3-2-quick-revision' || hash === '#quick-revision-3-2') return VIEWS.LESSON_3_2_QUICK_REVISION;
       if (hash === '#lesson-3-2-ministry' || hash === '#ministry-3-2') return VIEWS.LESSON_3_2_MINISTRY_ASSESSMENTS;
       if (hash === '#lesson-3-2' || hash === '#lesson32' || hash === '#communication-methods') return VIEWS.LESSON_3_2;
+      if (hash === '#lesson-3-3-booklet' || hash === '#booklet-3-3') return VIEWS.LESSON_3_3_BOOKLET;
+      if (hash === '#lesson-3-3-quick-revision' || hash === '#quick-revision-3-3') return VIEWS.LESSON_3_3_QUICK_REVISION;
+      if (hash === '#lesson-3-3-ministry' || hash === '#ministry-3-3') return VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS;
+      if (hash === '#lesson-3-3' || hash === '#lesson33' || hash === '#lesson-3-3-demo' || hash === '#frontend-fundamentals') return VIEWS.LESSON_3_3;
       if (hash === '#booklet-2-3' || hash === '#print-2-3') return VIEWS.LESSON_2_3_BOOKLET;
       if (hash === '#lesson-2-3' || hash === '#lesson23') return VIEWS.LESSON_2_3_PAGE1;
       if (hash === '#booklet-2-2' || hash === '#print-2-2') return VIEWS.LESSON_2_2_BOOKLET;
@@ -84,6 +92,7 @@ function AppContent() {
     return VIEWS.TABLE_OF_CONTENTS;
   });
   const { language, t } = useLanguage();
+  const [l33MinistryGroupId, setL33MinistryGroupId] = useState('first_period_pt');
   const [ministryAssessmentsSavedState, setMinistryAssessmentsSavedState] = useState(null);
   const [unit01AssessmentsSavedState, setUnit01AssessmentsSavedState] = useState(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -188,6 +197,32 @@ function AppContent() {
         window.location.hash === '#communication-methods'
       ) {
         setCurrentView(VIEWS.LESSON_3_2);
+      }
+      if (
+        window.location.hash === '#lesson-3-3-booklet' ||
+        window.location.hash === '#booklet-3-3'
+      ) {
+        setCurrentView(VIEWS.LESSON_3_3_BOOKLET);
+      }
+      if (
+        window.location.hash === '#lesson-3-3-quick-revision' ||
+        window.location.hash === '#quick-revision-3-3'
+      ) {
+        setCurrentView(VIEWS.LESSON_3_3_QUICK_REVISION);
+      }
+      if (
+        window.location.hash === '#lesson-3-3-ministry' ||
+        window.location.hash === '#ministry-3-3'
+      ) {
+        setCurrentView(VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS);
+      }
+      if (
+        window.location.hash === '#lesson-3-3' ||
+        window.location.hash === '#lesson33' ||
+        window.location.hash === '#lesson-3-3-demo' ||
+        window.location.hash === '#frontend-fundamentals'
+      ) {
+        setCurrentView(VIEWS.LESSON_3_3);
       }
       const isExam =
         window.location.hash.startsWith('#exam') ||
@@ -323,6 +358,11 @@ function AppContent() {
         currentView === VIEWS.LESSON_3_2_QUICK_REVISION ||
         currentView === VIEWS.LESSON_3_2_MINISTRY_ASSESSMENTS
       ? 'LESSON_3_2'
+      : currentView === VIEWS.LESSON_3_3 ||
+        currentView === VIEWS.LESSON_3_3_BOOKLET ||
+        currentView === VIEWS.LESSON_3_3_QUICK_REVISION ||
+        currentView === VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS
+      ? 'LESSON_3_3'
       : 'LESSON';
 
   const [currentLessonPageId, setCurrentLessonPageId] = useState('page-00');
@@ -465,7 +505,9 @@ function AppContent() {
   const handleSelectLesson = (lessonId) => {
     const targetLessonId = lessonId || 'lesson-1-1';
     setSelectedLessonId(targetLessonId);
-    if (targetLessonId === 'lesson-3-2') {
+    if (targetLessonId === 'lesson-3-3') {
+      setCurrentView(VIEWS.LESSON_3_3);
+    } else if (targetLessonId === 'lesson-3-2') {
       setCurrentView(VIEWS.LESSON_3_2);
     } else if (targetLessonId === 'lesson-2-3') {
       setCurrentView(VIEWS.LESSON_2_3_PAGE1);
@@ -549,9 +591,18 @@ function AppContent() {
       case VIEWS.TABLE_OF_CONTENTS:
         return (
           <TextbookTableOfContents
-            onNavigate={(v) => {
+            onNavigate={(v, opts) => {
+              if (opts?.groupId) {
+                setL33MinistryGroupId(opts.groupId);
+              }
               setCurrentView(v);
-              window.scrollTo({ top: 0, behavior: 'instant' });
+              if (opts?.anchorId) {
+                setTimeout(() => {
+                  document.getElementById(opts.anchorId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 80);
+              } else {
+                window.scrollTo({ top: 0, behavior: 'instant' });
+              }
             }}
           />
         );
@@ -717,6 +768,89 @@ function AppContent() {
             }}
             onOpenBooklet={() => {
               setCurrentView(VIEWS.LESSON_3_2_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_3_3:
+        return (
+          <Lesson33StudyPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_3_3_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenQuickRevision={() => {
+              setCurrentView(VIEWS.LESSON_3_3_QUICK_REVISION);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenMinistryAssessments={() => {
+              setL33MinistryGroupId('first_period_pt');
+              setCurrentView(VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_3_3_BOOKLET:
+        return (
+          <Lesson33BookletPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_3_3);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_3_3_QUICK_REVISION:
+        return (
+          <Lesson33QuickRevisionPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_3_3);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_3_3_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenMinistry={() => {
+              setL33MinistryGroupId('first_period_pt');
+              setCurrentView(VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS:
+        return (
+          <Lesson33MinistryPage
+            initialGroupId={l33MinistryGroupId}
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_3_3);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenQuickRevision={() => {
+              setCurrentView(VIEWS.LESSON_3_3_QUICK_REVISION);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_3_3_BOOKLET);
               window.scrollTo({ top: 0, behavior: 'instant' });
             }}
           />
@@ -1399,7 +1533,13 @@ function AppContent() {
       {/* Modern Instructor Nav Header */}
       <InstructorHeader
         activeNavTab={activeNavTab}
-        activeLessonId={activeNavTab === 'LESSON_3_2' ? 'lesson-3-2' : selectedLessonId}
+        activeLessonId={
+          activeNavTab === 'LESSON_3_3'
+            ? 'lesson-3-3'
+            : activeNavTab === 'LESSON_3_2'
+              ? 'lesson-3-2'
+              : selectedLessonId
+        }
         onSelectHome={handleSelectHome}
         onSelectTableOfContents={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
         onSelectFrontMatter={handleSelectFrontMatter}

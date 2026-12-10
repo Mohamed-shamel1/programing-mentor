@@ -178,6 +178,19 @@ export const CURRICULUM_LESSONS = [
     icon: 'sync_alt',
     status: 'ready',
   },
+  {
+    id: 'lesson-3-3',
+    code: '3-3',
+    unitNumber: 3,
+    unitTitleAr: 'الوحدة الثالثة: تطبيقات الويب',
+    unitTitleEn: 'Unit 3: Web Applications',
+    titleAr: 'الدرس 3-3: أساسيات تقنية الواجهة الأمامية',
+    titleEn: 'Lesson 3-3: Fundamentals of Frontend Technology',
+    shortTitleAr: 'الدرس 3-3: أساسيات تقنية الواجهة الأمامية',
+    shortTitleEn: 'Lesson 3-3: Frontend Technology',
+    icon: 'web',
+    status: 'ready',
+  },
 ];
 
 export function getLesson(lessonId) {
