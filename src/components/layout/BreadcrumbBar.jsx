@@ -131,6 +131,60 @@ export default function BreadcrumbBar({
       return crumbs;
     }
 
+    if (activeView === VIEWS.LESSON_4_1) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-1: أنواع وخصائص الوسائط', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_1_BOOKLET) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-1', view: VIEWS.LESSON_4_1 });
+      crumbs.push({ label: 'ملزمة الطباعة (3 صفحات A4)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_1_QUICK_REVISION) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-1', view: VIEWS.LESSON_4_1 });
+      crumbs.push({ label: 'المراجعة السريعة (10 أسئلة)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-1', view: VIEWS.LESSON_4_1 });
+      crumbs.push({ label: 'تقييمات الوزارة (40 سؤالاً)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_2) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-2: تصميم المعلومات وUX', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_2_BOOKLET) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-2', view: VIEWS.LESSON_4_2 });
+      crumbs.push({ label: 'ملزمة الطباعة (3 صفحات A4)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_2_QUICK_REVISION) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-2', view: VIEWS.LESSON_4_2 });
+      crumbs.push({ label: 'المراجعة السريعة (10 أسئلة)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-2', view: VIEWS.LESSON_4_2 });
+      crumbs.push({ label: 'تقييمات الوزارة (40 سؤالاً)', active: true });
+      return crumbs;
+    }
+
     if (activeView === VIEWS.UNIT_01_MASTER_SUMMARY) {
       crumbs.push({ label: 'الوحدة الأولى', view: VIEWS.TABLE_OF_CONTENTS });
       crumbs.push({ label: 'ملخص الوحدة الأولى (A4 أفقي)', active: true });
@@ -158,6 +212,12 @@ export default function BreadcrumbBar({
     if (activeView === VIEWS.UNIT_02_MINISTRY_ASSESSMENTS) {
       crumbs.push({ label: 'الوحدة الثانية', view: VIEWS.TABLE_OF_CONTENTS });
       crumbs.push({ label: 'تقييمات الوزارة الرسمية (120 س)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2) {
+      crumbs.push({ label: 'الوحدة الأولى والثانية', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الامتحان الشامل (25 سؤالاً / 30 درجة)', active: true });
       return crumbs;
     }
 

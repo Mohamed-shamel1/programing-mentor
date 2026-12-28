@@ -19,6 +19,15 @@ import Lesson33StudyPage from '../components/educational/lesson33/Lesson33StudyP
 import Lesson33BookletPage from '../components/educational/lesson33/booklet/Lesson33BookletPage.jsx';
 import Lesson33QuickRevisionPage from '../components/educational/lesson33/Lesson33QuickRevisionPage.jsx';
 import Lesson33MinistryPage from '../components/educational/lesson33/Lesson33MinistryPage.jsx';
+import Lesson41StudyPage from '../components/educational/lesson41/Lesson41StudyPage.jsx';
+import Lesson41BookletPage from '../components/educational/lesson41/booklet/Lesson41BookletPage.jsx';
+import Lesson41QuickRevisionPage from '../components/educational/lesson41/Lesson41QuickRevisionPage.jsx';
+import Lesson41MinistryPage from '../components/educational/lesson41/Lesson41MinistryPage.jsx';
+import Lesson42StudyPage from '../components/educational/lesson42/Lesson42StudyPage.jsx';
+import Lesson42BookletPage from '../components/educational/lesson42/booklet/Lesson42BookletPage.jsx';
+import Lesson42QuickRevisionPage from '../components/educational/lesson42/Lesson42QuickRevisionPage.jsx';
+import Lesson42MinistryPage from '../components/educational/lesson42/Lesson42MinistryPage.jsx';
+import ComprehensiveExamUnits12Page from '../components/educational/comprehensiveExam/ComprehensiveExamUnits12Page.jsx';
 import LessonExamPage from '../components/educational/exam/LessonExamPage.jsx';
 import TextbookTableOfContents from '../components/educational/textbook/TextbookTableOfContents.jsx';
 import CollapsibleReaderSidebar from '../components/layout/CollapsibleReaderSidebar.jsx';
@@ -82,6 +91,15 @@ function AppContent() {
       if (hash === '#lesson-3-3-quick-revision' || hash === '#quick-revision-3-3') return VIEWS.LESSON_3_3_QUICK_REVISION;
       if (hash === '#lesson-3-3-ministry' || hash === '#ministry-3-3') return VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS;
       if (hash === '#lesson-3-3' || hash === '#lesson33' || hash === '#lesson-3-3-demo' || hash === '#frontend-fundamentals') return VIEWS.LESSON_3_3;
+      if (hash === '#lesson-4-1-booklet' || hash === '#booklet-4-1') return VIEWS.LESSON_4_1_BOOKLET;
+      if (hash === '#lesson-4-1-quick-revision' || hash === '#quick-revision-4-1') return VIEWS.LESSON_4_1_QUICK_REVISION;
+      if (hash === '#lesson-4-1-ministry' || hash === '#ministry-4-1') return VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS;
+      if (hash === '#lesson-4-1' || hash === '#lesson41' || hash === '#lesson-4-1-demo' || hash === '#media-types') return VIEWS.LESSON_4_1;
+      if (hash === '#lesson-4-2-booklet' || hash === '#booklet-4-2') return VIEWS.LESSON_4_2_BOOKLET;
+      if (hash === '#lesson-4-2-quick-revision' || hash === '#quick-revision-4-2') return VIEWS.LESSON_4_2_QUICK_REVISION;
+      if (hash === '#lesson-4-2-ministry' || hash === '#ministry-4-2') return VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS;
+      if (hash === '#lesson-4-2' || hash === '#lesson42' || hash === '#lesson-4-2-demo' || hash === '#ux-design') return VIEWS.LESSON_4_2;
+      if (hash === '#exam-units-1-2' || hash === '#comprehensive-exam' || hash === '#exam-units-1-2-key') return VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2;
       if (hash === '#booklet-2-3' || hash === '#print-2-3') return VIEWS.LESSON_2_3_BOOKLET;
       if (hash === '#lesson-2-3' || hash === '#lesson23') return VIEWS.LESSON_2_3_PAGE1;
       if (hash === '#booklet-2-2' || hash === '#print-2-2') return VIEWS.LESSON_2_2_BOOKLET;
@@ -93,6 +111,9 @@ function AppContent() {
   });
   const { language, t } = useLanguage();
   const [l33MinistryGroupId, setL33MinistryGroupId] = useState('first_period_pt');
+  const [l41MinistryGroupId, setL41MinistryGroupId] = useState('first_period_pt');
+  const [l42MinistryGroupId, setL42MinistryGroupId] = useState('first_period_pt');
+  const [comprehensiveExamInitialMode, setComprehensiveExamInitialMode] = useState('solve');
   const [ministryAssessmentsSavedState, setMinistryAssessmentsSavedState] = useState(null);
   const [unit01AssessmentsSavedState, setUnit01AssessmentsSavedState] = useState(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -223,6 +244,69 @@ function AppContent() {
         window.location.hash === '#frontend-fundamentals'
       ) {
         setCurrentView(VIEWS.LESSON_3_3);
+      }
+      if (
+        window.location.hash === '#lesson-4-1-booklet' ||
+        window.location.hash === '#booklet-4-1'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_1_BOOKLET);
+      }
+      if (
+        window.location.hash === '#lesson-4-1-quick-revision' ||
+        window.location.hash === '#quick-revision-4-1'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_1_QUICK_REVISION);
+      }
+      if (
+        window.location.hash === '#lesson-4-1-ministry' ||
+        window.location.hash === '#ministry-4-1'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS);
+      }
+      if (
+        window.location.hash === '#lesson-4-1' ||
+        window.location.hash === '#lesson41' ||
+        window.location.hash === '#lesson-4-1-demo' ||
+        window.location.hash === '#media-types'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_1);
+      }
+      if (
+        window.location.hash === '#lesson-4-2-booklet' ||
+        window.location.hash === '#booklet-4-2'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_2_BOOKLET);
+      }
+      if (
+        window.location.hash === '#lesson-4-2-quick-revision' ||
+        window.location.hash === '#quick-revision-4-2'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_2_QUICK_REVISION);
+      }
+      if (
+        window.location.hash === '#lesson-4-2-ministry' ||
+        window.location.hash === '#ministry-4-2'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS);
+      }
+      if (
+        window.location.hash === '#lesson-4-2' ||
+        window.location.hash === '#lesson42' ||
+        window.location.hash === '#lesson-4-2-demo' ||
+        window.location.hash === '#ux-design'
+      ) {
+        setCurrentView(VIEWS.LESSON_4_2);
+      }
+      if (
+        window.location.hash === '#exam-units-1-2' ||
+        window.location.hash === '#comprehensive-exam'
+      ) {
+        setComprehensiveExamInitialMode('solve');
+        setCurrentView(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2);
+      }
+      if (window.location.hash === '#exam-units-1-2-key') {
+        setComprehensiveExamInitialMode('key');
+        setCurrentView(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2);
       }
       const isExam =
         window.location.hash.startsWith('#exam') ||
@@ -363,6 +447,18 @@ function AppContent() {
         currentView === VIEWS.LESSON_3_3_QUICK_REVISION ||
         currentView === VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS
       ? 'LESSON_3_3'
+      : currentView === VIEWS.LESSON_4_1 ||
+        currentView === VIEWS.LESSON_4_1_BOOKLET ||
+        currentView === VIEWS.LESSON_4_1_QUICK_REVISION ||
+        currentView === VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS
+      ? 'LESSON_4_1'
+      : currentView === VIEWS.LESSON_4_2 ||
+        currentView === VIEWS.LESSON_4_2_BOOKLET ||
+        currentView === VIEWS.LESSON_4_2_QUICK_REVISION ||
+        currentView === VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS
+      ? 'LESSON_4_2'
+      : currentView === VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2
+      ? 'COMPREHENSIVE_EXAM_UNITS_1_2'
       : 'LESSON';
 
   const [currentLessonPageId, setCurrentLessonPageId] = useState('page-00');
@@ -505,7 +601,11 @@ function AppContent() {
   const handleSelectLesson = (lessonId) => {
     const targetLessonId = lessonId || 'lesson-1-1';
     setSelectedLessonId(targetLessonId);
-    if (targetLessonId === 'lesson-3-3') {
+    if (targetLessonId === 'lesson-4-2') {
+      setCurrentView(VIEWS.LESSON_4_2);
+    } else if (targetLessonId === 'lesson-4-1') {
+      setCurrentView(VIEWS.LESSON_4_1);
+    } else if (targetLessonId === 'lesson-3-3') {
       setCurrentView(VIEWS.LESSON_3_3);
     } else if (targetLessonId === 'lesson-3-2') {
       setCurrentView(VIEWS.LESSON_3_2);
@@ -593,7 +693,16 @@ function AppContent() {
           <TextbookTableOfContents
             onNavigate={(v, opts) => {
               if (opts?.groupId) {
-                setL33MinistryGroupId(opts.groupId);
+                if (v === VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS) {
+                  setL42MinistryGroupId(opts.groupId);
+                } else if (v === VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS) {
+                  setL41MinistryGroupId(opts.groupId);
+                } else {
+                  setL33MinistryGroupId(opts.groupId);
+                }
+              }
+              if (opts?.examMode) {
+                setComprehensiveExamInitialMode(opts.examMode);
               }
               setCurrentView(v);
               if (opts?.anchorId) {
@@ -851,6 +960,183 @@ function AppContent() {
             }}
             onOpenBooklet={() => {
               setCurrentView(VIEWS.LESSON_3_3_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_1:
+        return (
+          <Lesson41StudyPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_4_1_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenQuickRevision={() => {
+              setCurrentView(VIEWS.LESSON_4_1_QUICK_REVISION);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenMinistryAssessments={() => {
+              setL41MinistryGroupId('first_period_pt');
+              setCurrentView(VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_1_BOOKLET:
+        return (
+          <Lesson41BookletPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_4_1);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_1_QUICK_REVISION:
+        return (
+          <Lesson41QuickRevisionPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_4_1);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_4_1_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenMinistry={() => {
+              setL41MinistryGroupId('first_period_pt');
+              setCurrentView(VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS:
+        return (
+          <Lesson41MinistryPage
+            initialGroupId={l41MinistryGroupId}
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_4_1);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenQuickRevision={() => {
+              setCurrentView(VIEWS.LESSON_4_1_QUICK_REVISION);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_4_1_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_2:
+        return (
+          <Lesson42StudyPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_4_2_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenQuickRevision={() => {
+              setCurrentView(VIEWS.LESSON_4_2_QUICK_REVISION);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenMinistryAssessments={() => {
+              setL42MinistryGroupId('first_period_pt');
+              setCurrentView(VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_2_BOOKLET:
+        return (
+          <Lesson42BookletPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_4_2);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_2_QUICK_REVISION:
+        return (
+          <Lesson42QuickRevisionPage
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_4_2);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_4_2_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenMinistry={() => {
+              setL42MinistryGroupId('first_period_pt');
+              setCurrentView(VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS:
+        return (
+          <Lesson42MinistryPage
+            initialGroupId={l42MinistryGroupId}
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onBackToLesson={() => {
+              setCurrentView(VIEWS.LESSON_4_2);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenQuickRevision={() => {
+              setCurrentView(VIEWS.LESSON_4_2_QUICK_REVISION);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+            onOpenBooklet={() => {
+              setCurrentView(VIEWS.LESSON_4_2_BOOKLET);
+              window.scrollTo({ top: 0, behavior: 'instant' });
+            }}
+          />
+        );
+
+      case VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2:
+        return (
+          <ComprehensiveExamUnits12Page
+            initialMode={comprehensiveExamInitialMode}
+            onBackToToc={() => {
+              setCurrentView(VIEWS.TABLE_OF_CONTENTS);
               window.scrollTo({ top: 0, behavior: 'instant' });
             }}
           />
@@ -1534,11 +1820,15 @@ function AppContent() {
       <InstructorHeader
         activeNavTab={activeNavTab}
         activeLessonId={
-          activeNavTab === 'LESSON_3_3'
-            ? 'lesson-3-3'
-            : activeNavTab === 'LESSON_3_2'
-              ? 'lesson-3-2'
-              : selectedLessonId
+          activeNavTab === 'LESSON_4_2'
+            ? 'lesson-4-2'
+            : activeNavTab === 'LESSON_4_1'
+              ? 'lesson-4-1'
+              : activeNavTab === 'LESSON_3_3'
+                ? 'lesson-3-3'
+                : activeNavTab === 'LESSON_3_2'
+                  ? 'lesson-3-2'
+                  : selectedLessonId
         }
         onSelectHome={handleSelectHome}
         onSelectTableOfContents={() => setCurrentView(VIEWS.TABLE_OF_CONTENTS)}
@@ -1548,6 +1838,10 @@ function AppContent() {
         onSelectUnit02Summary={handleSelectUnit02Summary}
         onSelectUnit01Assessments={() => setCurrentView(VIEWS.UNIT_01_MINISTRY_ASSESSMENTS)}
         onSelectUnit01QuickRevision={() => setCurrentView(VIEWS.UNIT_01_QUICK_REVISION)}
+        onSelectComprehensiveExam={(mode = 'solve') => {
+          setComprehensiveExamInitialMode(mode);
+          setCurrentView(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2);
+        }}
         onSelectMinistryAssessments={handleSelectMinistryAssessments}
         onSelectChapter03Booklet={handleSelectChapter03Booklet}
         onSelectBookletTrilogy={() => setCurrentView(VIEWS.BOOKLET_TRILOGY)}

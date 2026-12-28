@@ -1,0 +1,2456 @@
+=== TEXTBOOK PDF IDX 0 ===
+ 
+ 
+ 
+ 
+  
+Programming and Ar tiﬁcial Intelligence
+ 
+Part One
+An Introduction to
+Information and Communication Technology   
+Egyptian Baccalaureate
+2nd Year
+11
+
+=== TEXTBOOK PDF IDX 1 ===
+The International Baccalaureate™
+has reviewed the pedagogical and assessment approaches underpinning this textbook.
+© 2026 Ministry of Education and Technical Education
+All rights reserved.
+Copyrights and accountability for the content of this textbook remain with the Ministry of Education and 
+Technical Education.
+No part of this publication may be reproduced, stored in a retrieval system,
+or transmitted in any form or by any means - electronic, mechanical, photocopying, recording,
+or otherwise - without the prior written permission of the copyright holders.
+Ministry of Education and Technical Education
+New Administrative Capital
+Cairo, Egypt
+INTERNATIONAL
+ BACCALAUREATE ®
+/gid00034/gid00067/gid00085/gid00072/gid00082/gid00068/gid00067/gid00001/gid00065/gid00088
+Egyptian Baccalaureate
+ 2nd  Year
+Programming and Artiﬁcial Intelligence
+
+=== TEXTBOOK PDF IDX 2 ===
+Introduction
+In light of Egypt’s Vision 2030 and the state’s ongoing efforts to develop
+education, the Ministry of Education and Technical Education places great
+emphasis on updating school curriculums — particularly in information and
+communication technology — due to its vital role in fostering critical thinking skills,
+problem-solving abilities, and a focus on building a deep understanding of
+fundamental concepts, moving away from rote memorization, especially in the early
+stages. The content is organized in a gradual and systematic manner that enables
+students to progress smoothly from simple to complex concepts, linking technical
+concepts to real-life situations, and relying on interactive methods that include
+teamwork and discussion, making learning more enjoyable.
+In this context, the Ministry has been keen to benefit from successful international
+experiences. This has led to collaboration between the Egyptian and Japanese sides
+in developing information and communication technology curriculums, given
+Japan’s global excellence in this field, as evidenced by its notable achievements in
+international competitions, which reflect the strength of its curriculums and teaching
+methods.
+From this concern, this book is the result of the contribution between the Ministry
+of Education and Technical Education and the Japanese side.
+This book represents a first step within a comprehensive plan to develop
+information and communication technology curriculums across all grade levels, with
+the aim of building an integrated educational system that combines the best
+international practices with Egypt’s authentic identity.
+The Ministry of Education and Technical Education firmly believes that developing
+education is a true investment in the nation’s future, and that updating curriculums
+is not an end in itself, but rather a means to build an aware, creative generation,
+capable of keeping pace with scientific and technological changes in today’s world.
+
+=== TEXTBOOK PDF IDX 3 ===
+Contents
+1 Information Technology and Society 4
+1-1 Development of Information Technology and Social Transformation 4
+1-2 How AI Works 12
+1-3 AI in Daily Life and Industry 19
+1-4 Ethical Issues with AI 26
+2 Cybersecurity 33
+2-1 Cryptographic Technologies and Authentication 33
+2-2 Network Security Design 41
+2-3 Incident Response and Risk Management 48
+3 Web Applications 55
+3-1 The Overall Structure of Web Applications 55
+3-2 Web Application Communication Methods 62
+3-3 Fundamentals of Frontend Technology 68
+4 Web and Media Design 75
+4-1 Types and Characteristics of Media 75
+4-2 Information Design and User Experience for Websites 81
+4-3 Methods for Evaluating Websites 88
+4-4 The Iterative Improvement Process for Websites 95
+
+=== TEXTBOOK PDF IDX 4 ===
+1-1 — Development of Information Technology and Social Transformation
+41-1 — Development of Information Technology and Social Transformation
+Learning Objectives
+Explain the major stages in the development of information technology and their impact
+on society.
+•
+Give examples of social changes and emerging technologies brought about by
+information technology, and explain their characteristics.
+•
+Lesson 1-1
+Development of
+Information
+Technology and
+Social
+Transformation
+
+=== TEXTBOOK PDF IDX 5 ===
+1-1 — Development of Information Technology and Social Transformation
+51-1 — Development of Information Technology and Social Transformation
+Key Fact:
+At each stage,
+information technology
+introduced a new
+technology or service and
+also changed how society
+communicates, works,
+and does business.
+Key Concepts:
+Moore's Law
+SNS
+e-commerce
+remote work
+online learning
+cashless payment
+edge computing
+autonomous driving
+AR / VR
+quantum computing
+IT advanced in stages, each
+smaller and more connected.
+The first computers filled a
+whole room.
+? Guiding question: How has information technology developed
+through its major stages, and how has each stage changed society?
+✎  Explore (in pairs)
+With a partner, look at the five time periods in the table below before
+you read on. For each period, name one device or service from that era
+that you still use or hear about today. Then predict which stage
+changed daily life the most, and give one reason.
+📌Point!
+1. The History of Information Technology (IT)
+(1)  The major stages in the development of information technology are
+summarized in the table below.
+Time
+period
+Major technologies and
+events Impact on society
+1940s-60s Birth of the computer (ENIAC,
+vacuum tubes)
+Mainly used for military and scientific
+computation
+1970s-80s Spread of personal computers
+(PCs)
+Beginning of personal computer use
+1990s Commercialization of the
+Internet; the Web
+Globalization of information; spread
+of email
+2000s Rise of smartphones (iPhone,
+etc.)
+Explosive spread of mobile Internet
+2010s
+onward
+Spread of cloud computingLarge-scale data analysis and AI; "IT as
+a service" becomes widespread
+(2)  (Moore's Law)...the empirical observation that "the number of
+transistors on an integrated circuit doubles approximately every two years."
+On an ordinary day, a student in Egypt checks messages on an SNS app,
+pays for breakfast with a cashless app, joins a lesson through online
+learning, and orders a book from an e-commerce (EC) shop. Twenty years
+ago, most of this was not possible. Information technology has developed
+through a series of stages — from the first computers to cloud computing
+— and at each stage it has changed the way people communicate, work,
+learn, and pay.
+
+=== TEXTBOOK PDF IDX 6 ===
+1-1 — Development of Information Technology and Social Transformation
+61-1 — Development of Information Technology and Social Transformation
+Moore's Law — the
+observation that the
+number of transistors on a
+chip roughly doubles about
+every two years.
+This is “the cloud” — real
+machines in a real place.
+💡 PAUSE & THINK
+Of these five changes, which
+would be hardest to give up
+— and why?
+This remained largely accurate for many years, and computing power
+increased dramatically.
+Moore's Law: transistor count over time
+2. Social Changes Resulting from Information Technology
+(1)  (SNS (Social Networking Service))...services that allow users to
+connect with each other and post and share information. They are highly
+effective at spreading information rapidly.
+(2)  (E-commerce (EC))...buying and selling goods and services through the
+Internet.
+e.g., online shops such as Amazon and eBay
+(3)  (Remote work)...a working style in which work is performed from home
+or other remote locations using the Internet.
+(4)  (Online learning)...a learning style in which classes and study materials
+are delivered using the Internet.
+(5)  (Cashless payment)...a system for making payments using electronic
+money, QR codes, etc., without using cash.
+e.g., credit cards, debit cards, mobile payment apps
+Five social changes driven by information technology.
+However, in recent years, miniaturization of transistors has been
+approaching a physical limit. If circuits are made any smaller, problems
+arise such as the quantum tunneling effect, in which electrons slip
+through barriers, and leakage current, in which current escapes
+unintentionally, making it difficult to achieve both higher performance
+and lower power consumption at the same time. In response, new
+directions for performance improvement are being pursued, such as
+parallel processing using multiple processor cores, and quantum
+computers based on the principles of quantum mechanics.
+KEY TERMS
+
+=== TEXTBOOK PDF IDX 7 ===
+1-1 — Development of Information Technology and Social Transformation
+71-1 — Development of Information Technology and Social Transformation
+edge computing —
+processing data on the
+device itself, instantly,
+instead of sending it to the
+cloud.
+💡 PAUSE & THINK
+In autonomous driving, why
+is it necessary to process data
+instantly on the vehicle side
+using edge computing, rather
+than sending the data to the
+cloud for judgment? Explain
+your answer.
+3. Notable Emerging Technologies
+(1)  (Autonomous driving)...a technology that uses AI to drive a vehicle
+without human operation. It uses cameras and sensors to recognize the
+surroundings, makes driving decisions, and controls a vehicle. Because a
+delay of even 0.1 seconds can lead to an accident, edge computing, in
+which processing is performed instantly on the vehicle itself rather than
+sending data to the cloud for judgment, is used.
+A self-driving car decides on board (edge computing), without waiting for the cloud.
+(2)  AR / VR
+①  (AR (Augmented Reality))...a technology that overlays digital
+information on real-world images.
+②  (VR (Virtual Reality))...a technology that allows users to immerse
+themselves in a virtual space generated by a computer.
+AR adds digital layers to the real world; VR replaces it with a virtual one.
+(3)  (Quantum computing)...a technology expected to dramatically speed
+up computations that are difficult or impossible for traditional computers,
+by using the principles of quantum mechanics.
+A classical bit holds one state; a qubit uses superposition.
+KEY TERMS
+
+=== TEXTBOOK PDF IDX 8 ===
+1-1 — Development of Information Technology and Social Transformation
+81-1 — Development of Information Technology and Social Transformation
+KEY TERMS
+Moore's Law —
+transistors per chip roughly
+double every two years.
+edge computing — data
+processed on the device
+itself, instantly.
+✎  Worked Example
+(1)  From the following options (A–D), choose the one that lists the
+stages of information technology (IT) development in the correct
+chronological order.
+A Birth of the computer → Rise of smartphones →
+Commercialization of the Internet → Spread of cloud computing
+B Birth of the computer → Commercialization of the Internet →
+Rise of smartphones → Spread of cloud computing
+C Commercialization of the Internet → Birth of the computer →
+Spread of cloud computing → Rise of smartphones
+D Rise of smartphones → Commercialization of the Internet → Birth
+of the computer → Spread of cloud computing
+(2)  Mark each statement (A–D) with ○ if true or × if false.
+A Moore's Law is the empirical observation that "the number of
+transistors on an integrated circuit doubles approximately every
+two years."
+B Moore's Law has been said to be approaching a physical limit in
+recent years.
+C SNS is highly effective at spreading information rapidly.
+D E-commerce (EC) refers to purchasing goods at physical stores
+using cash.
+(3)  Match each description (a–c) with the most appropriate
+technology from the choices below (A–C).
+a A technology that overlays digital information on real-world
+images
+b A technology that uses AI to drive a vehicle without human
+operation
+c A technology that allows users to immerse themselves in a virtual
+space generated by a computer
+[Choices]   A Autonomous driving    B AR    C VR
+✓  Solution
+(1)  The correct order is "Birth of the computer (1940s-60s) →
+Commercialization of the Internet (1990s) → Rise of smartphones
+(2000s) → Spread of cloud computing (2010s onward)." Therefore, B.
+(2)
+A Correct definition of Moore's Law. Therefore, ○.
+B It has been said to be approaching a physical limit in recent
+years. Therefore, ○.
+C SNS is a service highly effective at spreading information rapidly.
+Therefore, ○.
+D E-commerce refers to buying and selling through the Internet,
+not purchases at physical stores using cash. Therefore, ×.
+
+=== TEXTBOOK PDF IDX 9 ===
+1-1 — Development of Information Technology and Social Transformation
+91-1 — Development of Information Technology and Social Transformation
+📝 EXAM-STYLE
+QUESTION
+KEY TERMS
+remote work — working
+from home or another
+remote location using the
+Internet.
+online learning — classes
+and materials delivered
+over the Internet.
+(3)
+a: Overlaying digital information on real-world images is AR
+(Augmented Reality). B
+b: Driving a vehicle without human operation is autonomous
+driving. A
+c: Immersing oneself in a virtual space is VR (Virtual Reality). C
+Try
+1   Answer the following questions.
+1. What is the name of the empirical observation that "the number of
+transistors on an integrated circuit doubles approximately every two
+years"?
+2. What is the term for the buying and selling of goods and services using
+the Internet?
+3. What is the term for the working style in which one works from home
+or other remote locations using the Internet?
+4. What is the term for the system for making payments using electronic
+money, QR codes, etc., without using cash?
+5. What is the term for the technology that uses AI to drive a vehicle
+without human operation?
+2   Answer the following questions.
+(1)  For each of a–d, indicate which of the following is most closely related:
+A Changes in daily life, B Changes in industry and the economy, C Changes
+in healthcare and education.
+a
+b Paying for purchases using a mobile payment app on a smartphone.
+c Sharing photos with friends on SNS.
+d A company introducing a work-from-home system.
+(2)  From the following options (A–D), choose the one that is NOT an
+appropriate description of an emerging technology.
+A Autonomous driving uses AI to drive a vehicle without human
+operation.
+B AR is a technology that overlays digital information on real-world
+images.
+C VR is a technology that dramatically improves the processing speed of
+a computer.
+D Quantum computing is expected to speed up computations that are
+difficult for traditional computers.
+Analyze how the spread of
+cloud computing (from the
+2010s onward) has changed
+the way information
+technology is used. [6] In
+your answer, refer to:
+large-scale data analysis, AI,
+and "IT as a service".
+Taking classes through online learning.
+
+=== TEXTBOOK PDF IDX 10 ===
+1-1 — Development of Information Technology and Social Transformation
+101-1 — Development of Information Technology and Social Transformation
+💡  PAUSE & THINK
+Cashless payment is
+spreading in many countries.
+If a fully cashless society were
+realized, choose one
+advantage and one possible
+concern, and briefly explain
+the reason for each.
+KEY TERMS
+cloud computing — IT
+delivered as a service over
+the Internet.
+e-commerce — buying
+and selling through the
+Internet.
+⚙  Think as an Engineer — Investigate & Decide
+Start from the advantage and concern you named in the Pause & Think
+note, then investigate further and decide.
+1 · Collect data. Survey ten classmates: do they usually pay with cash
+or with a cashless method (card, mobile app, or QR code)? Record the
+results in a table and identify the most common response.
+2 · Analyze the stakeholders. Using your survey and your own
+reasoning, note one benefit and one drawback of a fully cashless
+society for each group below.
+Group Benefit Drawback
+A customer paying
+A small shop owner
+A person with no bank card
+or smartphone
+3 · Decide. Using your survey and your table, decide: should your
+community move toward cashless payment? Recommend one step
+and give two reasons.
+Stuck? Start with the customer — one benefit is speed of payment;
+one drawback is needing a card or a phone.
+🌍   In a New Context
+A village that has never had Internet access is connected to high-speed
+Internet and cashless payment for the first time. Using the stages and
+social changes you studied, predict two ways daily life in the village will
+change, and identify one new problem the village may face.
+❓   Lesson Question — Answered
+The lesson question asked how information technology developed and
+how each stage changed society. Information technology advanced
+through a series of stages rather than in a single step, and each stage
+changed much more than the technology itself. As computing spread,
+information became global and then mobile, many everyday activities
+moved online, and information technology grew into a service that
+supports large-scale data analysis and AI. Each stage also brought
+social changes in how people communicate, work, learn, and make
+payments. Overall, the development of information technology is not
+only about faster machines; at every stage it has reshaped daily life,
+industry, and the way society handles information.
+
+=== TEXTBOOK PDF IDX 11 ===
+1-1 — Development of Information Technology and Social Transformation
+111-1 — Development of Information Technology and Social Transformation
+⭐ REFLECT & CHALLENGE
+KEY TERMS
+SNS — connects users to
+post and share information.
+cashless payment —
+payment without cash (e-
+money, QR).
+⭐ Key takeaway
+Remember:
+Information technology
+developed in stages —
+computers, the Internet,
+smartphones, and cloud
+computing. At each stage
+it introduced a new
+technology or service and
+also changed how society
+communicates, works,
+learns, and pays.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz
+yourself in your notebook in numerical order.
+2   Read the following passage and answer each question.
+Computers were invented in the 1940s and were initially used mainly for
+military and scientific computation. Later, in the 1970s and 1980s, ( a )
+became widespread, allowing individuals to use computers. In the 1990s, ( b
+) was commercialized, advancing the globalization of information. In the
+2000s, ( c ) emerged, leading to the explosive spread of mobile Internet.
+2. What technology, which spread from the 2010s onward, supports large-
+scale data analysis and the use of AI?
+3   Answer the following questions.
+A Email    B Autonomous driving    C Personal computers    D AR    E
+VR    F Quantum computing
+A A service that allows users to connect with each other and post and
+share information, and is highly effective at spreading information
+rapidly.
+B A service for buying and selling goods and services through the
+Internet.
+C A working style in which one works from home or other remote
+locations.
+D A system for making payments using electronic money or QR codes
+without using cash.
+Reflect: Which stage of
+information technology do
+you think will matter most in
+the next ten years? Give one
+reason. Was your prediction
+at the start of the lesson
+correct? What changed your
+mind? Challenge: Choose
+one emerging technology
+from this lesson
+(autonomous driving, AR, VR,
+or quantum computing).
+Suggest one way it could
+help solve a real problem,
+and state one risk.
+(2)  From the following options (A–D), choose the one that most
+appropriately describes the characteristics of SNS.
+(1)  From the following options (A–F), choose all that are emerging
+technologies.
+1. Fill in the blanks (a)–(c).
+3. According to Moore's Law, about how often does the number of
+transistors on an integrated circuit double?
+
+=== TEXTBOOK PDF IDX 12 ===
+1-2 — How AI Works
+121-2 — How AI Works
+Learning Objectives
+Explain what AI is.•
+Explain how generative AI is positioned within AI technologies.•
+Lesson 1-2
+How AI Works
+
+=== TEXTBOOK PDF IDX 13 ===
+1-2 — How AI Works
+131-2 — How AI Works
+Three everyday AI examples:
+speech, image, translation.
+Today's AI is narrow — expert at
+one task only.
+💡 THINK IT THROUGH
+Spam filters and product
+recommendations are both
+examples of machine learning,
+but the tasks they perform are
+completely different. From the
+perspective of how AI works,
+explain what these two
+applications have in common.
+When you use a phone, AI is often at work. A spam filter sorts your email, a store
+recommends products you might buy, a translation app changes one language
+into another, and ChatGPT generates text from a prompt. These are all examples
+of AI, but they are not all the same kind. AI includes machine learning, within
+machine learning is deep learning, and today's generative AI systems are built on
+deep learning — a series of nested technologies, each more specialized than the
+last.
+? Guiding question: What is AI, and how are machine learning, deep
+learning, and generative AI related?
+✎  Explore · In Pairs
+With a partner, list three tasks a phone or computer does for you that seem
+to need "intelligence" (for example, sorting spam, recommending a video,
+or translating text). Then predict: does the computer follow fixed rules, or
+does it learn from examples? Give one reason.
+📌Point!
+(1)  (AI (Artificial Intelligence))…a general term for technologies that reproduce
+or perform intelligent human behavior (learning, reasoning, judgment, etc.) on a
+computer.
+e.g., speech recognition, image recognition, translation
+2. The Relationship between AI and Machine Learning
+(1)  Within AI technologies, there is machine learning; within machine learning,
+there is deep learning; and within deep learning, there is generative AI. The
+broad field of AI includes increasingly specialized technologies as a series of
+nested categories.
+1. What is Artificial Intelligence (AI)?
+
+=== TEXTBOOK PDF IDX 14 ===
+1-2 — How AI Works
+141-2 — How AI Works
+Fixed hand-written rules versus
+rules learned from data.
+💡  PAUSE & THINK
+Deep learning needs large-
+scale data to learn. Why might
+an AI struggle with something
+it has rarely seen in its data?
+KEY TERMS
+neural network — a system
+modeled after the nerve cells
+(neurons) of the human
+brain, used to learn from data
+and make complex
+judgments.
+KEY TERMS
+generative AI — AI that uses
+deep learning to generate
+new data such as text,
+images, and audio.
+Hierarchy of AI Technologies
+(2)  (Machine Learning)…one of the learning technologies that makes AI work. It
+learns patterns from data to make predictions and judgments.
+e.g., spam filters, product recommendations
+(3)  (Deep Learning)…an advanced technology within machine learning that
+uses neural networks. It learns complex patterns using large-scale data.
+e.g., image analysis for autonomous driving, speech synthesis
+(4)  (Neural network)…a system modeled after the workings of the nerve cells
+(neurons) of the human brain. By connecting many components, it learns from
+data and becomes capable of making complex judgments. It is the core
+technology supporting recent advances in AI.
+A neural network connects many simple components.
+(5)  (Generative AI)…AI technology that uses deep learning to generate new
+data (text, images, audio, programs, etc.).
+e.g., ChatGPT, image generation AIs
+Generative AI creates new text, images, and audio.
+
+=== TEXTBOOK PDF IDX 15 ===
+1-2 — How AI Works
+151-2 — How AI Works
+KEY TERMS
+machine learning — learns
+patterns from data.
+deep learning — uses neural
+networks on large-scale data.
+✎  Worked Example
+(1)  Mark each statement (A–D) with ○  if true or × if false.
+A Machine learning is one of the technologies that makes AI work.
+B Deep learning is a completely different technology from machine
+learning.
+C Generative AI is a technology that uses deep learning to generate new
+data.
+D AI and machine learning have the same meaning.
+(2)  Match each description (a–c) with the most appropriate term from the
+choices below (A–C).
+a A technology that learns patterns from data to make predictions and
+judgments
+b A technology that uses neural networks to learn complex patterns
+c AI technology that generates new data such as text and images
+[Choices]   A Machine learning    B Deep learning    C Generative AI
+✓  Solution
+(1)
+A Machine learning is one of the learning technologies that makes AI
+work. Therefore, ○ .
+B Deep learning is a type of machine learning (an advanced technology
+within machine learning). Therefore, ×.
+C Correct description of generative AI. Therefore, ○ .
+D AI is a broad concept, and machine learning is one of the
+technologies within it. They do not have the same meaning.
+Therefore, ×.
+(2)
+a: Learning patterns from data is machine learning. A
+b: Using neural networks is deep learning. B
+c: Generating new data is generative AI. C
+
+=== TEXTBOOK PDF IDX 16 ===
+1-2 — How AI Works
+161-2 — How AI Works
+📝 EXAM-STYLE QUESTION
+💡 THINK IT THROUGH
+Generative AI can produce text
+that sounds plausible but is
+factually incorrect (a
+"hallucination"). Explain why it
+is dangerous to use such
+output as the answer to a
+school report as-is, and state
+what learners should do
+instead.
+Try
+1   Answer the following questions.
+1. What is the general term, expressed by a two-letter abbreviation, for
+technologies that reproduce or perform intelligent human behavior on a
+computer?
+2. What is the term for the learning technology that makes AI work by learning
+patterns from data to make predictions and judgments?
+3. What is the term for the advanced technology within machine learning that
+uses neural networks?
+4. What is the term for the AI technology that uses deep learning to generate
+new data?
+2   Answer the following questions.
+(1)  From the following options (A–D), choose the one that correctly describes the
+relationship between AI, machine learning, deep learning, and generative AI.
+A AI > Deep Learning > Machine Learning > Generative AI
+B Machine Learning > AI > Generative AI > Deep Learning
+C AI > Machine Learning > Deep Learning > Generative AI
+D Generative AI > Deep Learning > Machine Learning > AI
+(2)  From the following options (A–D), choose the one that is NOT an appropriate
+example of generative AI.
+A ChatGPT
+B Image generation AI
+C Spam filter
+D Audio generation AI
+⚙ Think as an Engineer — Investigate & Decide
+Starting from the Think It Through note about hallucination, investigate
+further and decide.
+1 · Investigate. Find one documented example where a generative AI gave
+an answer that sounded correct but was actually wrong (a "hallucination").
+Record its source — a news article, an official report, or a prompt you tested
+yourself with a screenshot — and note where you found it. Do not rely on an
+example recalled from memory without a source.
+2 · Weigh it up. Note one benefit and one risk of using generative AI to
+write a school report — for the student, and for the teacher.
+3 · Decide. Should generative AI be allowed for homework in your school?
+Recommend one rule and give two reasons.
+Analyze the relationship
+between AI, machine learning,
+deep learning, and generative
+AI. [6] In your answer: use the
+idea of nested categories, and
+give one example of each.
+
+=== TEXTBOOK PDF IDX 17 ===
+1-2 — How AI Works
+171-2 — How AI Works
+KEY TERMS
+deep learning — uses neural
+networks to learn complex
+patterns.
+generative AI — uses deep
+learning to generate new
+data.
+⭐  REFLECT & CHALLENGE
+Reflect: Before this lesson, did
+you think AI was one single
+technology? How has your idea
+changed? Which of the four —
+AI, machine learning, deep
+learning, generative AI — was
+hardest to tell apart, and why?
+Challenge: Generative AI can
+create text, images, and audio.
+Suggest one helpful use and
+one possible misuse, and say
+how the misuse could be
+reduced.
+Stuck? One benefit is speed; one risk is that the answer may be
+factually incorrect, so it must be checked.
+🌍   In a New Context
+A farmer wants to use AI to distinguish healthy crops from diseased ones in
+photographs. Using what you learned about deep learning and image
+analysis, explain what the AI would need to learn from, and identify one
+reason its judgment might be wrong.
+❓   Lesson Question — Answered
+The lesson question asked what AI is and how machine learning, deep
+learning, and generative AI are related. AI is a general term for technologies
+that reproduce or perform intelligent human behavior on a computer, and
+machine learning, deep learning, and generative AI are increasingly
+specialized fields nested within it rather than parallel to it. The key idea
+from this lesson is that these are not four separate technologies to learn in
+isolation, but one broad field understood at different levels of
+specialization.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz yourself in
+your notebook in numerical order.
+2   Read the following passage and answer each question.
+The general term for technologies that reproduce or perform intelligent human
+behavior on a computer is ( a ). One of the learning technologies that makes ( a )
+work by learning patterns from data is ( b ). Within ( b ), an advanced technology
+that uses neural networks is ( c ). Furthermore, the technology that uses ( c ) to
+generate new data is ( d ).
+1. Fill in the blanks (a)–(d).
+
+=== TEXTBOOK PDF IDX 18 ===
+1-2 — How AI Works
+181-2 — How AI Works
+⭐  Key takeaway
+Remember:
+AI is the broad field;
+machine learning sits
+inside it, deep learning
+inside machine learning,
+and today's generative AI is
+built on deep learning —
+from the broadest idea to
+the most specialized.
+3   Answer the following questions.
+(1)  For each example (a–d), indicate which of the following is most closely
+related: A Machine learning, B Deep learning, C Generative AI.
+a Automatically sorting spam emails
+b Recognizing pedestrians on the road in autonomous driving
+c Automatically generating new images from text
+d Recommending products based on a user's purchase history
+(2)  From the following options (A–D), choose the one that most appropriately
+describes the relationship between AI, machine learning, deep learning, and
+generative AI.
+A Machine learning is a type of AI, and deep learning is a type of machine
+learning.
+B AI is a type of machine learning, and generative AI is a type of AI.
+C Deep learning and machine learning are completely different technologies.
+D Generative AI is a technology that generates data without using machine
+learning.
+
+=== TEXTBOOK PDF IDX 19 ===
+1-3 — AI in Daily Life and Industry
+191-3 — AI in Daily Life and Industry
+Learning Objectives
+Give examples of how AI is used in daily life and various industries.•
+Explain what AI is good at and what requires caution when using AI.•
+Lesson 1-3
+AI in Daily Life
+and Industry
+
+=== TEXTBOOK PDF IDX 20 ===
+1-3 — AI in Daily Life and Industry
+201-3 — AI in Daily Life and Industry
+Key Fact:
+AI is good at finding
+patterns in data, but
+human judgment is still
+needed where ethics,
+privacy, and responsibility
+are involved.
+Key Concepts:
+recommendation system
+voice assistant
+machine translation
+face recognition
+image-diagnosis AI
+predictive maintenance
+black-box problem
+hallucination
+Recommenders match new items
+to your past choices.
+KEY TERMS
+recommendation system —
+a system that predicts
+preferences from past
+behavior data and displays
+recommendations.
+AI is already part of many everyday services. A video site recommends the next
+clip, a voice assistant answers a spoken question, a translation tool converts text
+on a foreign menu, and a phone unlocks by recognizing your face. In industry, AI
+analyzes medical images, predicts when a machine will fail, and plans delivery
+routes. AI is effective at identifying patterns in data, but it is not suited to every
+task, and some uses require caution.
+? Guiding question: Where is AI used in daily life and industry, what is AI
+good at, and what needs caution?
+✎
+With a partner, list three services you used this week that you think used AI
+(for example, a video recommendation, a voice assistant, or a translation).
+For each, predict what data the AI needed to do its job. Then decide
+together: which one would matter most if it made a mistake?
+📌Point!
+1. Use of AI in Daily Life
+(1)  Various AI technologies are already in use around us.
+Service Role of AI Examples
+Recommendation
+systems
+Predict preferences from past behavior
+data and display recommendations.
+YouTube, Amazon,
+Spotify, etc.
+Voice assistants Recognize a voice, understand
+commands, and execute them.
+Siri, Google
+Assistant, etc.
+Machine translation Automatically translate text into different
+languages.
+Google Translate,
+DeepL, etc.
+Face recognition Automatically detect and identify human
+faces in photographs.
+Smartphone
+unlocking, etc.
+Four everyday-life AI services
+ Explore · In Pairs
+
+=== TEXTBOOK PDF IDX 21 ===
+1-3 — AI in Daily Life and Industry
+211-3 — AI in Daily Life and Industry
+In industry, AI flags what humans
+might miss.
+💡 THINK IT THROUGH
+A hospital is considering using
+image-diagnosis AI to detect
+diseases from X-ray images.
+Explain why the final diagnosis
+should be confirmed by a
+human doctor rather than left
+to AI alone.
+💡 PAUSE & THINK
+AI services often use your
+personal data — what you
+watch, buy, or say. Why does
+this raise privacy concerns, and
+who should decide how your
+data is used?
+KEY TERMS
+black-box problem — when
+it is unclear how an AI
+reached its judgment.
+2. Use of AI in Industry
+(1)  AI technologies are also being introduced in various industries.
+Industry Examples of AI use
+Healthcare Image-diagnosis AI (detecting diseases from X-ray and CT images),
+drug-discovery support
+Agriculture Predicting harvest timing, detecting pests and diseases
+Manufacturing Automation of product quality inspection, predictive maintenance
+Logistics Optimization of delivery routes
+Four industries where AI is used
+3. Characteristics of AI and Cautions for Use
+(1)  What AI is good at
+Finding and classifying patterns in complex data such as images and text
+Recognition and generation of images, audio, and text
+Probabilistic reasoning and prediction based on data
+(2)  What requires caution when using AI
+Ethical judgments (may lead to discrimination or prejudice)
+Judgments involving personal information or privacy
+Final decision-making (who is responsible for the result)
+Accuracy of judgments when training data is biased
+Generating content that differs from the facts (hallucination)
+Issues of rights when using copyrighted works as training data
+Loss of clarity about how a judgment was made (the black-box problem)
+✎ Worked Example
+a YouTube recommends videos that match the user's preferences
+b Speaking to a smartphone to check the weather
+c Translating a foreign-language website into one's native language
+d A smartphone camera automatically detects a person's face
+[Choices]   A Recommendation system    B Voice assistant    C
+Machine translation    D Face recognition
+(1)  For each of a-d, match the AI technology used in the service with the
+most appropriate term from the choices below (A–D).
+
+=== TEXTBOOK PDF IDX 22 ===
+1-3 — AI in Daily Life and Industry
+221-3 — AI in Daily Life and Industry
+AI can be confidently wrong —
+verify its output.
+📝 EXAM-STYLE QUESTION
+A AI is good at probabilistic reasoning and prediction based on data.
+B AI is good at recognizing images and audio.
+C It is fine to leave ethical judgments entirely to AI.
+D AI judgments can become inaccurate when training data is biased.
+✓ Solution
+(1)
+a: Recommendations matched to preferences come from a
+recommendation system. A
+b: Operating by speaking is a voice assistant. B
+c: Translating a foreign language into one's native language is machine
+translation. C
+d: Detecting a person's face is face recognition. D
+(2)
+A AI is good at probabilistic reasoning and prediction based on data.
+Therefore, ○.
+B AI is good at recognizing images, audio, and text. Therefore, ○.
+C AI judgments can lead to discrimination or prejudice, so ethical
+judgments should not be left entirely to AI. Therefore, ×.
+D Bias in training data affects the accuracy of AI judgments. Therefore,
+○.
+Try
+1   Answer the following questions.
+1. What is the term for the system that predicts preferences from past behavior
+data and displays recommendations?
+2. What is the term for the AI technology that recognizes a voice, understands
+commands, and executes them?
+3. In which industry are image-diagnosis AIs used?
+4. In manufacturing, what is the term for the system that predicts product
+failures in advance?
+Analyze why AI is well suited to
+some tasks but requires
+caution in others. [6] In your
+answer: refer to what AI is
+good at (finding patterns,
+recognition, prediction) and to
+what needs caution (ethical
+judgments, privacy, final
+decision-making).
+(2)  Mark each statement (A–D) with ○ if true or × if false.
+
+=== TEXTBOOK PDF IDX 23 ===
+1-3 — AI in Daily Life and Industry
+231-3 — AI in Daily Life and Industry
+💡 THINK IT THROUGH
+In agriculture, give one realistic
+advantage of introducing AI
+and one concern that should
+be considered before
+introduction, and briefly
+explain the reason for each.
+2   Answer the following questions.
+A Ethical judgments
+B Finding and classifying patterns
+C Judgments involving personal information or privacy
+D Final decision-making
+a Optimizing delivery routes
+b Detecting diseases from X-ray images
+c Detecting pests and diseases
+d Automating product quality inspection
+⚙ Think as an Engineer — Investigate & Decide
+You have just discussed agriculture in the Think It Through note. Now
+investigate a different industry and decide.
+1 · Investigate. Choose one industry from the lesson other than agriculture
+— healthcare, manufacturing, or logistics. Find one real, documented
+example of AI being used in it, and record the source you used.
+2 · Weigh it up. Note one benefit and one caution of using AI in that
+industry, using the ideas of what AI is good at and what needs caution.
+3 · Decide. Should this industry use AI for this task on its own, or with a
+human checking the result? Recommend one approach and give two
+reasons.
+Stuck? AI is good at finding patterns quickly; but a human is needed
+where a wrong result could harm someone or involve responsibility.
+🌍  In a New Context
+A school library wants to use AI to recommend books to students based on
+what they have borrowed before. Using what you learned about
+recommendation systems and what AI is good at, explain how the AI would
+work, and identify one caution the school should consider.
+(1)  From the following options (A–D), choose the one that does NOT belong to
+"what requires caution when using AI."
+(2)  For each AI usage example (a–d), indicate which industry is most closely
+related: A Healthcare, B Agriculture, C Manufacturing, D Logistics.
+
+=== TEXTBOOK PDF IDX 24 ===
+1-3 — AI in Daily Life and Industry
+241-3 — AI in Daily Life and Industry
+⭐ REFLECT & CHALLENGE
+❓  Lesson Question — Answered
+AI is used widely in daily life — in recommendation systems, voice
+assistants, machine translation, and face recognition — and in industry,
+across fields such as healthcare, agriculture, manufacturing, and logistics.
+AI is good at finding and classifying patterns in data, recognizing and
+generating images, audio, and text, and making probabilistic predictions
+from data. However, it needs caution where ethical judgments, personal
+information and privacy, and final decision-making are involved, and
+where training data is biased. So AI is a powerful tool for pattern-based
+tasks, but human judgment is still needed for responsibility, ethics, and
+fairness.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz yourself in
+your notebook in numerical order.
+2   Answer the following questions.
+(1)  Select all options that AI excels at.
+A Ethical judgments
+B Finding features in images and text and classifying them
+C Judgments involving personal information
+D Probabilistic reasoning and prediction based on data
+E Decision-making that bears responsibility for results
+F Recognition and generation of images, audio, and text
+A A recommendation system predicts preferences from past behavior data
+and displays recommendations.
+B A voice assistant recognizes a voice, understands commands, and executes
+them.
+C Machine translation is a system in which humans manually translate
+foreign languages.
+D Face recognition automatically detects and identifies human faces in
+photographs.
+3   Read the following passage and answer each question.
+AI is widely used in our daily lives. For example, recommendations of videos that
+match one's preferences on a video site come from a ( a ) system. Also, AI
+Reflect: Which use of AI in this
+lesson surprised you most?
+Where in your own life do you
+think AI is making decisions
+about you? Challenge: Choose
+one task where AI needs
+caution (ethics, privacy, or final
+decisions). Suggest one rule
+that would make using AI for
+that task safer.
+(2)  From the following options (A–D), choose the one that is NOT an appropriate
+description of services that use AI.
+
+=== TEXTBOOK PDF IDX 25 ===
+1-3 — AI in Daily Life and Industry
+251-3 — AI in Daily Life and Industry
+⭐ Key takeaway
+Remember:
+AI is good at finding and
+classifying patterns in data
+— recommendations,
+voice, translation, face
+recognition, and many
+industry tasks — but
+human judgment is still
+needed where ethics,
+privacy, and responsibility
+are involved.
+technology is used in ( b ), with which one can speak to a smartphone to operate
+it, and in ( c ), which converts foreign-language text into one's native language.
+a High-speed processing of large amounts of data
+b Ethical judgments
+c Judgments involving personal information or privacy
+d Recognition of images and audio
+(2)  From the following (a–d), choose all that require caution when using AI.
+1. Fill in the blanks (a)–(c).
+
+=== TEXTBOOK PDF IDX 26 ===
+1-4 — Ethical Issues with AI
+261-4 — Ethical Issues with AI
+Learning Objectives
+Explain what algorithmic bias is and describe its main causes.•
+Connect the basic principles of AI ethics (fairness, transparency, privacy protection, and
+accountability) to specific situations.
+•
+Lesson 1-4
+Ethical Issues
+with AI
+
+=== TEXTBOOK PDF IDX 27 ===
+1-4 — Ethical Issues with AI
+271-4 — Ethical Issues with AI
+Key Fact:
+If the training data is
+biased, an AI can reproduce
+that bias in its judgments;
+using AI responsibly means
+checking for bias, being
+able to explain decisions,
+and knowing who is
+accountable.
+Key Concepts:
+algorithmic bias
+training data
+face recognition
+privacy
+explainable AI (XAI)
+black-box problem
+responsibility
+fairness
+transparency
+privacy protection
+accountability
+KEY TERMS
+algorithmic bias — bias in AI
+judgments caused by bias in
+the training data.
+AI now helps make real decisions about people: selecting candidates for job
+interviews, identifying individuals through face recognition, and determining
+how personal data is used. But an AI can be unfair if the data it learned from was
+biased, and it can be hard to know why it made a decision at all. As AI spreads,
+questions arise about how to keep it fair, transparent, and accountable, and
+about who is responsible when it produces an incorrect or unfair result.
+? Guiding question: What ethical issues arise as AI spreads, and what
+principles should guide how we use it?
+✎
+With a partner, look at this situation: a face-recognition AI is more likely to
+misidentify people from some ethnic groups than others. Before you read
+on, predict who could be harmed by this, and how. Give a reason.
+📌Point!
+1. Algorithmic Bias
+(1)  (Algorithmic bias)…bias in AI judgments caused by bias in the training data.
+e.g., a hiring AI unfairly evaluating a particular gender; a face-recognition AI being
+more likely to misidentify particular ethnic groups
+(2)  Main causes of bias
+Training data is biased (e.g., insufficient data on certain attributes; past
+discriminatory tendencies are reflected in the data). Bias can also enter
+through the way the system is built — for example, an inappropriate choice of
+variables, a proxy variable that indirectly stands in for a protected attribute,
+or the design of the model itself.
+ Explore · In Pairs
+
+=== TEXTBOOK PDF IDX 28 ===
+1-4 — Ethical Issues with AI
+281-4 — Ethical Issues with AI
+💡 THINK IT THROUGH
+When face-recognition
+technology is used in public
+spaces, safety and convenience
+may improve, but privacy
+concerns also arise. Explain
+how convenience, safety, and
+privacy protection should be
+balanced, and state which
+basic principle of AI ethics is
+most closely related to your
+view.
+Privacy: control which personal
+data is shared.
+KEY TERMS
+explainable AI (XAI) —
+technology that makes it
+possible for humans to
+understand why an AI made a
+particular judgment.
+Explainable AI reveals the
+reasons behind a decision.
+Biased training data leads to biased AI judgments
+2. Privacy Issues
+(1)  The development of AI technology has given rise to new issues concerning
+(privacy).
+①  Surveillance through face-recognition technology…cameras in public
+spaces can identify and track individuals.
+②  Mass collection of personal data…large amounts of online behavior data
+are collected and analyzed.
+3. Explainable AI (XAI) and Responsibility
+(1)  (Explainable AI (XAI))…technology that makes it possible for humans to
+understand why an AI made a particular judgment.
+When an AI's decision-making process is opaque (a black box), it is difficult to
+verify whether the result is correct.
+(2)  (Responsibility)…the question of who is responsible when an AI makes an
+incorrect judgment.
+Views on responsibility differ depending on whether one is the developer, the
+user, the operator, etc.
+4. Basic Principles of AI Ethics
+(1)  The following basic principles are considered important for using AI
+appropriately.
+Principle Description
+Fairness Not unjustly discriminating against any particular person or
+group
+Transparency Showing the AI's decision-making process and inner workings
+clearly
+Privacy protection Handling personal information appropriately and protecting
+privacy
+Accountability Being answerable for the AI's decisions
+
+=== TEXTBOOK PDF IDX 29 ===
+1-4 — Ethical Issues with AI
+291-4 — Ethical Issues with AI
+💡 PAUSE & THINK
+If no one can explain why an AI
+rejected someone's job
+application, is that fair? Which
+principle of AI ethics is missing?
+KEY TERMS
+The four principles of AI ethics
+✎ Worked Example
+(1)  Mark each statement (A–D) with ○ if true or × if false.
+A Algorithmic bias is bias in AI judgments caused by bias in the training
+data.
+B Even if an AI's decision-making process is opaque, there is no
+problem as long as the result is correct.
+C Explainable AI (XAI) is a technology that makes it possible for humans
+to understand the AI's reasoning.
+D When an AI makes an incorrect judgment, who is responsible has
+already been clearly determined.
+(2)  Match each description (a–d) with the most appropriate AI ethics basic
+principle from the choices below (A–D).
+a
+b
+c
+d
+[Choices]   A Fairness    B Transparency    C Privacy protection    D
+Accountability
+✓ Solution
+(1)
+A Correct definition of algorithmic bias. Therefore, ○.
+B When an AI's decision-making process is opaque, it is difficult to
+verify whether the result is correct. Therefore, ×.
+C Correct description of Explainable AI (XAI). Therefore, ○.
+D Views on responsibility when an AI makes an incorrect judgment
+differ depending on whether one is the developer, the user, the
+operator, etc., and have not yet been clearly determined. Therefore,
+×.
+(2)
+a: Not discriminating is fairness. A
+fairness — no unjust
+discrimination against a
+person or group.
+accountability — being
+answerable for the AI's
+decisions.
+Not unjustly discriminating against any particular person or group
+Showing the AI's decision-making process and inner workings clearly
+Handling personal information appropriately and protecting privacy
+Being answerable for the AI's decisions
+
+=== TEXTBOOK PDF IDX 30 ===
+1-4 — Ethical Issues with AI
+301-4 — Ethical Issues with AI
+KEY TERMS
+privacy — appropriate
+handling and protection of
+personal data.
+responsibility — who
+answers when an AI
+judgment is wrong.
+📝 EXAM-STYLE QUESTION
+b: Showing the decision-making process is transparency. B
+c: Protecting privacy is privacy protection. C
+d:
+Try
+1   Answer the following questions.
+1. What is the term for the phenomenon in which bias arises in AI judgments
+due to bias in the training data?
+2. What is the term for the technology that makes it possible for humans to
+understand why an AI made a particular judgment? Also, give its three-letter
+abbreviation.
+3. Among the basic principles of AI ethics, what is the term for the principle
+that requires not unjustly discriminating against any particular person or
+group?
+4. Among the basic principles of AI ethics, what is the term for the principle
+that requires handling personal information appropriately?
+2   Answer the following questions.
+(1)  From the following options (A–D), choose the one that is NOT an appropriate
+cause of algorithmic bias.
+A Training data is biased.
+B Past discriminatory tendencies are reflected in the data.
+C The processing speed of the computer is slow.
+D There is insufficient data on certain attributes.
+(2)  From the following options (A–D), choose all that are privacy issues
+associated with AI.
+A Individuals are identified and tracked through face-recognition technology.
+B Online behavior data is collected and analyzed in large quantities.
+C AI creates creative works.
+D AI computation speed improves.
+⚙ Think as an Engineer — Investigate & Decide
+Building on the hiring-AI case in the Think It Through note, investigate a
+real example and decide on a rule.
+1 · Investigate. Find one documented case where an AI system was
+accused of being unfair or biased, and record the source you used (a news
+report, study, or official statement). What group did it affect, and what data
+might have caused it?
+Analyze how algorithmic bias
+can arise in an AI system, and
+how it can be reduced. [6] In
+your answer: refer to the
+cause of bias (biased or
+insufficient training data) and
+to how the principles of
+fairness and transparency help
+address it.
+Being answerable for decisions is accountability. D
+
+=== TEXTBOOK PDF IDX 31 ===
+1-4 — Ethical Issues with AI
+311-4 — Ethical Issues with AI
+💡  THINK IT THROUGH
+A hiring AI was found to rate
+applicants of a particular
+gender lower. Using the ideas
+of algorithmic bias and the
+basic principles of AI ethics,
+explain the most likely cause
+and one possible measure to
+address it. There can be more
+than one reasonable view. Give
+the basis for your answer.
+KEY TERMS
+transparency — showing the
+AI's decision-making process
+clearly.
+privacy protection —
+handling personal
+information appropriately.
+2 · Consider responsibility. When an AI makes an unfair decision, who is
+responsible — the developer, the company using it, or the operator? Note
+the responsibility each one holds.
+3 · Decide. Before a company uses a hiring AI, what one rule should it
+follow to make the system fairer? Justify your rule using the principles of AI
+ethics.
+Stuck? If the training data reflects past bias, the AI can repeat it — one
+fix is to check the data and test the AI's results across different groups.
+🌍   In a New Context
+A school wants to use face-recognition cameras at its gate to record
+attendance automatically. Identify one practical benefit for the school and
+one privacy concern. Then, if the camera misidentifies a student, who
+should be responsible — the school, or the company that made the AI? Give
+a reason.
+❓   Lesson Question — Answered
+The lesson question asked what ethical issues arise as AI spreads and what
+principles should guide how we use it. Because AI now makes decisions
+that affect people, three concerns stand out: an AI can be unfair when it
+learns from biased data; it can put people's privacy at risk; and it can be
+difficult to understand, or to hold anyone answerable for, its decisions.
+Handling these well takes more than accuracy. The lesson sets out four
+principles to aim for — fairness, transparency, privacy protection, and
+accountability — and keeping AI fair, transparent, privacy-respecting, and
+accountable is what makes its use responsible.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz yourself in
+your notebook in numerical order.
+2   Read the following passage and answer each question.
+As AI technology spreads widely in society, attention has been drawn to various
+ethical issues. For example, there is the issue of ( a ), in which bias arises in AI
+judgments due to bias in the training data. Also, for the "black-box" problem—
+where it is unclear why an AI made a particular judgment—a technology called (
+
+=== TEXTBOOK PDF IDX 32 ===
+1-4 — Ethical Issues with AI
+321-4 — Ethical Issues with AI
+⭐ REFLECT & CHALLENGE
+Reflect: Has this lesson
+changed how much you would
+trust an AI decision about you?
+Which of the four principles do
+you think is hardest to
+guarantee, and why?
+Challenge: Choose one place
+AI is used (hiring, face
+recognition, or
+recommendations). Suggest
+one rule based on the AI ethics
+principles that would make it
+more trustworthy.
+⭐ Key takeaway
+Remember:
+If training data is biased, an
+AI can reproduce that bias;
+using AI responsibly means
+checking for bias, being
+able to explain decisions,
+and knowing who is
+accountable — guided by
+fairness, transparency,
+privacy protection, and
+accountability.
+b ) is being researched. Furthermore, when an AI makes an incorrect judgment, (
+c ) is questioned, but no clear standard has yet been established among
+developers, users, and operators.
+3   Answer the following questions.
+(1)  For each of a-d, indicate which AI ethics basic principle is most closely
+related: A Fairness, B Transparency, C Privacy protection, D Accountability.
+a Ensuring that a hiring AI evaluates fairly regardless of gender.
+b Disclosing the AI's decision-making process to users in an easy-to-
+understand way.
+c Not using collected personal data for purposes other than as originally
+intended.
+d
+(2)  From the following options (A–D), choose the one that most appropriately
+describes ethical issues with AI.
+A There are no ethical issues with AI.
+B Algorithmic bias is caused by the AI's processing speed.
+C Bias in training data can cause discriminatory bias in AI judgments.
+D Even if an AI's decision-making process is opaque, there is no problem for
+users.
+Being answerable when an AI's diagnostic result turns out to be wrong.
+1. Fill in the blanks (a)–(c).
+
+=== TEXTBOOK PDF IDX 33 ===
+2-1 — Cryptographic Technologies and Authentication
+332-1 — Cryptographic Technologies and Authentication
+Learning Objectives
+Explain how HTTPS secures communication: how the TLS handshake uses public-key
+cryptography to share a key safely, and how common-key cryptography then protects the data
+that follows.
+•
+Describe how authentication, including multi-factor authentication, is used in real services,
+and explain why security technologies are combined.
+•
+Lesson 2-1
+Cryptographic
+Technologies
+and
+Authentication
+
+=== TEXTBOOK PDF IDX 34 ===
+2-1 — Cryptographic Technologies and Authentication
+342-1 — Cryptographic Technologies and Authentication
+Key Fact:
+Secure online
+communication and
+services depend on
+combining cryptography
+and authentication — not
+on any single technology.
+Key Concepts:
+HTTPS
+common-key
+cryptography
+public-key cryptography
+TLS handshake
+multi-factor
+authentication
+digital signature
+digital certificate
+non-repudiation
+KEY TERMS
+Every time you log in to a bank app, buy something online, or open a website
+with a small padlock in the address bar, hidden technologies are working to
+keep your information safe. Messages are scrambled so no one else can read
+them, the website proves that it is genuine, and your identity is checked before
+you are granted access. Without these protections, passwords could be stolen
+and private data could be read by unauthorized people.
+? Guiding question: How do cryptographic technologies and
+authentication work together to keep online communication and services
+secure?
+📌Point!
+1. How HTTPS Communication Works
+Stage What happens Cryptographic
+method used
+①  Connection The web server sends a digital certificate and a
+public key to the browser. The browser verifies
+the server's authenticity through a certificate
+authority (CA).
+Public-key
+cryptography
+②  Key exchange The browser creates a common key for
+communication, encrypts it with the server's
+public key, and sends it. The server decrypts it
+with its private key to obtain the common key.
+Public-key
+cryptography
+③  Data
+communication
+Data is encrypted and exchanged using the
+shared common key.
+Common-key
+cryptography
+(1)  (HTTPS (HTTP Secure))…a communication protocol that adds TLS
+encryption to HTTP. By providing encryption, detection of tampering, and
+verification of the communication partner, it protects users from threats such
+as eavesdropping, tampering, and impersonation. The procedure for
+establishing a secure communication is called the TLS handshake.
+HTTPS — HTTP with TLS
+encryption added
+(encryption, tamper
+detection, and partner
+verification).(2)  HTTPS combines common-key (symmetric-key) cryptography and public-key
+cryptography as follows, taking advantage of the strengths of both methods.
+Note: the exchange above shows one way a common key can be shared. Current
+versions of TLS use Diffie-Hellman key agreement instead.
+A public key locks; a different
+private key unlocks. In a digital
+signature the direction reverses:
+the private key signs and the
+public key verifies.
+
+=== TEXTBOOK PDF IDX 35 ===
+2-1 — Cryptographic Technologies and Authentication
+352-1 — Cryptographic Technologies and Authentication
+Strong login combines two or
+more different factors.
+KEY TERMS
+multi-factor authentication
+— combining two or more of
+the three factors: knowledge,
+possession, biometric.
+HTTPS Communication Flow
+(3)  Public-key cryptography is used to "share keys safely," and common-key
+cryptography is used to "exchange large amounts of data quickly." This division
+of roles makes it possible to achieve both security and communication speed.
+2. Use of Authentication in Real Services
+(1)  Many services adopt (multi-factor authentication), in which two or more of
+the three factors of authentication (knowledge, possession, biometric) are
+combined.
+(2)  When only one factor is used, an unauthorized party can gain access if that
+factor is broken. By combining multiple factors, even if one is broken, another
+can still prevent access.
+e.g., If only a password (knowledge) is used, an unauthorized login is possible once
+the password is leaked. However, if a notification to a smartphone (possession) is
+also required, an attacker cannot log in without the device, even if the password is
+leaked.
+(3)  The following examples of multi-factor authentication are used in various
+services.
+Service Examples of authentication used
+Online banking Password (knowledge) + one-time password (possession)
+SNS login Password (knowledge) + SMS authentication (possession)
+Online shopping
+3. Combinations of Security Technologies
+(1)  Safe communication and services are achieved not by a single technology,
+but by combining multiple security technologies.
+Company laptop login Smart card (possession) + fingerprint authentication (biometric)
+Password (knowledge) + one-time code from 3-D Secure
+(possession)
+
+=== TEXTBOOK PDF IDX 36 ===
+2-1 — Cryptographic Technologies and Authentication
+362-1 — Cryptographic Technologies and Authentication
+KEY TERMS
+digital signature — detects
+tampering and
+impersonation, and provides
+non-repudiation.
+A certificate authority vouches
+that a site is genuine.
+💡 PAUSE & THINK
+If a password is leaked, why
+can a second factor sent to a
+phone still keep the account
+safe?
+KEY TERMS
+public-key cryptography —
+shares a key safely.
+common-key cryptography
+— exchanges data quickly.
+Technology Effect
+Encryption (common-
+key, public-key)
+Prevents communication content from being read by third
+parties
+Digital signature Detects data tampering or impersonation of the sender, and
+makes it impossible for the sender to deny having sent the data
+afterward (non-repudiation)
+Digital certificate Verifies that the communication partner is authentic
+Multi-factor
+authentication
+Prevents unauthorized logins
+           
+      
+          
+        
+           
+     
+         
+      
+            
+      
+  
+✎ Worked Example
+(1)  Mark each statement (A–D) with ○ if true or × if false.
+A HTTPS communication uses both public-key cryptography and
+common-key cryptography.
+B HTTPS communication exchanges all data using public-key
+cryptography.
+C Multi-factor authentication is a method that combines two or more of
+the three factors of authentication.
+D An example of multi-factor authentication is setting two passwords.
+(2)  Match each threat (a–c) with the most appropriate security technology
+from the choices below (A–C).
+a I want to prevent communication content from being read by third
+parties.
+b I want to verify that data has not been altered during
+communication.
+(2 )  For  example,  when  purchasing  a  product  through  online  shopping,  these 
+technologies  are  combined  and  used  as  follows.
+①  When  you  access  the  site,  HTTPS  communication  begins,  and 
+(encryption)  prevents  communication  content  from  being  read  by  third 
+parties.
+②  The  browser  checks  the  (digital  certificate)  to  confirm  that  the 
+destination  is  the  genuine  shopping  site.
+③  For  account  login,  (multi-factor  authentication)  combining  a  password 
+and  SMS  authentication,  etc.,  prevents  unauthorized  logins.
+④  When sending order details, a  (digital signature)  can also be used so that
+tampering during communication can be detected.
+(3)  By  combining  multiple  technologies  in  this  way,  various  threats  such  as
+"eavesdropping, " "tampering, " "impersonation, " and  "unauthorized  login"  can 
+be  addressed  simultaneously.
+
+=== TEXTBOOK PDF IDX 37 ===
+2-1 — Cryptographic Technologies and Authentication
+372-1 — Cryptographic Technologies and Authentication
+📝 EXAM-STYLE QUESTION
+c I want to verify that the communication partner is authentic.
+[Choices]   A Encryption    B Digital signature    C Digital certificate
+✓ Solution
+(1)
+A HTTPS communication uses public-key cryptography for key
+exchange and common-key cryptography for data communication.
+Therefore, ○.
+B Exchanging all data using public-key cryptography would be slow, so
+common-key cryptography is used for data communication.
+Therefore, ×.
+C Correct definition of multi-factor authentication. Therefore, ○.
+D Even if two passwords are set, both are "knowledge" factors, so this
+does not constitute multi-factor authentication (it is two-step
+authentication using the same factor). Therefore, ×.
+(2)
+a: Preventing reading of communication content is encryption. A
+b: Detecting data tampering is a digital signature. B
+c: Verifying the authenticity of the communication partner is a digital
+certificate. C
+Try
+1   Answer the following questions.
+1. In HTTPS communication, what cryptographic method is used so that the
+browser and server can safely share a common key?
+2. In HTTPS communication, what cryptographic method is used for data
+communication after the common key has been shared?
+3. Briefly explain the reason for combining the cryptographic methods in (1)
+and (2), based on the characteristics of each method.
+2   Answer the following questions.
+(1)  For each service (a–d), indicate which combination of authentication factors
+is used: A Knowledge + possession, B Knowledge + biometric, C Biometric +
+possession.
+a Password + one-time password
+b Password + fingerprint authentication
+Explain why HTTPS uses
+public-key cryptography to
+share the key but common-key
+cryptography to exchange the
+data. [6] Refer to: security and
+speed.
+
+=== TEXTBOOK PDF IDX 38 ===
+2-1 — Cryptographic Technologies and Authentication
+382-1 — Cryptographic Technologies and Authentication
+c Password + SMS authentication
+d
+(2)  From the following options (A–D), choose the one that is NOT an appropriate
+description of combinations of security technologies.
+A Encryption is a technology that prevents communication content from
+being read by third parties.
+B Digital signatures are a technology that improves communication speed.
+C Digital certificates are a system for verifying that the communication
+partner is authentic.
+D By combining multiple security technologies, various threats can be
+addressed.
+⚙ Think as an Engineer — Investigate & Decide
+A school in your city is building an online portal where students check their
+grades and pay fees. You must choose how students log in. Which is the
+better choice for this service?
+☐ A password
+only
+☐ A password plus a one-time password sent to the
+phone
+1 · Collect data. Ask ten classmates which login methods they use and
+trust (password, one-time password, SMS, fingerprint or face). Record the
+results in a table and find the most common answer.
+2 · Analyze the stakeholders. For each group — a student, the school, and
+a student with no smartphone — note one benefit and one drawback of
+requiring a second factor.
+3 · Decide. Recommend one login method for the portal and give two
+reasons based on your survey and your table. In pairs, compare your
+recommendations and agree together on the single strongest reason before
+you write it down.
+Give evidence for your answer.
+Stuck? Start with the user: a password alone fails once it leaks; adding
+a possession factor (a one-time password) still blocks the login.
+Face recognition + smart card
+
+=== TEXTBOOK PDF IDX 39 ===
+2-1 — Cryptographic Technologies and Authentication
+392-1 — Cryptographic Technologies and Authentication
+KEY TERMS
+digital certificate — proves a
+site is genuine.
+multi-factor authentication
+— blocks unauthorized
+logins.
+⭐  REFLECT & CHALLENGE
+Reflect: Which of these
+protections do you rely on
+most when you go online?
+Challenge: Suggest one extra
+security measure an online
+shop could add, and one threat
+it would still not remove.
+KEY TERMS
+encryption — keeps content
+private.
+digital signature — detects
+tampering; gives non-
+repudiation.
+🌍   In a New Context
+A small online shop wants to secure both customer login and payment.
+Using what you learned, name two security technologies it should use and
+say where each one helps, then identify one threat that could still remain.
+❓   Lesson Question — Answered
+The lesson asked how cryptographic technologies and authentication keep
+communication and services secure. HTTPS combines public-key
+cryptography — used to share a key safely — with common-key
+cryptography — used to exchange data quickly — so communication is both
+secure and fast. Beyond communication, services stay safe by combining
+several technologies: encryption hides content, digital certificates prove a
+site is genuine, digital signatures detect tampering, and multi-factor
+authentication blocks unauthorized logins. Security online therefore comes
+from layering these technologies so that many threats are addressed at the
+same time.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz yourself in
+your notebook in numerical order.
+2   Read the following passage and answer each question.
+HTTPS communication, used to access websites safely, combines multiple
+cryptographic technologies. First, the web server sends a ( a ) and a public key to
+the browser. The browser verifies whether the server is authentic through ( b ).
+Next, the browser creates a ( c ) for communication and encrypts it with the
+server's public key before sending. After this, all data communication is
+encrypted using this ( c ).
+1. Fill in the blanks (a)–(c).
+2. Briefly explain the reason for using common-key cryptography rather than
+public-key cryptography for data communication.
+
+=== TEXTBOOK PDF IDX 40 ===
+2-1 — Cryptographic Technologies and Authentication
+402-1 — Cryptographic Technologies and Authentication
+⭐ Key takeaway
+Remember:
+HTTPS uses public-key
+cryptography to share a key
+safely and common-key
+cryptography to move data
+quickly. Services stay safe
+by layering encryption,
+certificates, signatures, and
+multi-factor
+authentication.
+3   Answer the following questions.
+(1)  For each threat (a–d), indicate which technology is primarily used to address
+it: A Encryption, B Digital signature, C Digital certificate, D Multi-factor
+authentication.
+a A password is leaked and unauthorized login occurs.
+b Data is altered during communication.
+c A user is led to a fake website.
+d Communication content is intercepted by a third party.
+(2)  From the following options (A–D), choose the one that is NOT an appropriate
+example of multi-factor authentication.
+A Password + smartphone notification
+B Password + secret question
+C
+D Password + SMS authentication
+Fingerprint authentication + smart card
+
+=== TEXTBOOK PDF IDX 41 ===
+2-2 — Network Security Design
+412-2 — Network Security Design
+Learning Objectives
+Explain the roles of firewalls, VPNs, and DMZs in protecting a network.•
+Describe defense in depth and zero trust, and explain why layered, verified access is stronger
+than a single barrier.
+•
+Lesson 2-2
+Network
+Security Design
+
+=== TEXTBOOK PDF IDX 42 ===
+2-2 — Network Security Design
+422-2 — Network Security Design
+Key Fact:
+Strong network security
+comes from layering
+measures — firewall, VPN,
+DMZ, endpoint protection
+— and from verifying every
+access (zero trust), not
+from a single barrier.
+Key Concepts:
+firewall
+VPN
+DMZ
+defense in depth
+zero trust
+perimeter
+KEY TERMS
+firewall — allows or denies
+communication at a
+network's entry/exit point
+based on preset rules.
+A firewall allows or blocks traffic
+by rules.
+A VPN tunnels data safely
+through a hostile network.
+KEY TERMS
+DMZ — a zone for public-
+facing servers, separated
+from the internal network.
+An organization's network holds confidential data — customer records, financial
+files, and private messages. Attackers constantly look for a way in. A single lock
+on the front door is not enough: if it is picked, everything inside is exposed. For
+this reason, modern network security uses several layers, so that even when one
+defense is breached, the next one still protects the system.
+? Guiding question: How can an organization design its network so that,
+even if one defense is breached, the system stays protected?
+📌Point!
+1. The Role of Firewalls
+(1)  (Firewall)…a system installed at the entry/exit point of a network that
+allows or denies communication based on rules set in advance.
+e.g., Allow access to the web server, but deny direct external access to the
+database server.
+2. VPN (Virtual Private Network)
+(1)  (VPN)…a technology that creates an encrypted virtual private line (tunnel)
+over the Internet, allowing safe connection to a network from a remote location.
+(2)  Main uses of VPN
+①   Remote work…connecting safely to an organization's network from home
+or while away.
+②   Connecting branches…connecting offices in different locations safely.
+(3)  Because communication content is encrypted when using a VPN, the risk of
+eavesdropping is reduced even when using public Wi-Fi.
+3. DMZ (Demilitarized Zone)
+(1)  (DMZ)…an area where servers exposed to the external network (web servers,
+mail servers, etc.) are placed separately from the internal network.
+(2)  By providing a DMZ, even if a public-facing server is attacked, damage to the
+internal network can be prevented.
+
+=== TEXTBOOK PDF IDX 43 ===
+2-2 — Network Security Design
+432-2 — Network Security Design
+💡  PAUSE & THINK
+Why is it safer to place a public
+web server in a DMZ rather
+than inside the internal
+network?
+Defense in depth: if one layer
+falls, the next holds.
+DMZ Network Configuration
+4. Defense in Depth
+(1)  (Defense in depth)…the concept of layering multiple security measures so
+that, even if one measure is breached, the next can still protect the system.
+(2)  In network security, multiple measures are combined as follows.
+Layer Examples of measures
+Layer 1: Network entry Block unauthorized communication using a firewall
+Layer 2: Communication
+path
+Encrypt communication using a VPN
+Layer 3: Server placement Separate public-facing servers from the internal network
+using a DMZ
+Layer 4: Endpoints Install antivirus software and keep the OS updated
+5. The Concept of Zero Trust
+(1)  (Zero trust)…a security concept that means the system does not trust any
+communication, including from within the organization's network, and always
+verifies it.
+e.g., Even for access from inside the organization, identity verification and access
+permission checks are performed every time.
+(2)  Conventional network security was designed mainly around protecting a
+perimeter, based on the premise that "inside the organization's network is safe,
+and outside is dangerous." However, with the spread of cloud services and
+remote work, the boundary between "inside" and "outside" has become
+blurred, and designs that protect only the perimeter have become insufficient.
+
+=== TEXTBOOK PDF IDX 44 ===
+2-2 — Network Security Design
+442-2 — Network Security Design
+KEY TERMS
+defense in depth — layering
+measures.
+zero trust — verify every
+access.
+Traditional vs. Zero Trust
+✎  Worked Example
+(1)  Mark each statement (A–D) with ○  if true or × if false.
+A A firewall allows or denies communication based on rules set in
+advance.
+B Using a VPN can reduce the risk of eavesdropping even on public Wi-
+Fi.
+C A DMZ is a system that exposes all servers to the outside.
+D Defense in depth is the concept of layering multiple security
+measures.
+(2)  Match each description (a–c) with the most appropriate term from the
+choices below (A–C).
+a A technology that creates an encrypted virtual private line over the
+Internet for safe connection from a remote location
+b An area where servers exposed to the outside are placed separately
+from the internal network
+c A system that allows or denies communication based on rules set in
+advance
+[Choices]   A Firewall    B VPN    C DMZ
+✓  Solution
+(1)
+A A firewall controls communication based on rules. Therefore, ○ .
+B A VPN encrypts communication, reducing the risk of eavesdropping
+on public Wi-Fi. Therefore, ○ .
+C A DMZ is an area where public-facing servers are placed separately
+from the internal network, not a system that exposes all servers.
+Therefore, ×.
+
+=== TEXTBOOK PDF IDX 45 ===
+2-2 — Network Security Design
+452-2 — Network Security Design
+📝 EXAM-STYLE QUESTION
+D Correct definition of defense in depth. Therefore, ○.
+(2)
+a: An encrypted virtual private line is a VPN. B
+b: An area where public-facing servers are isolated is a DMZ. C
+c: A system that allows or denies communication is a firewall. A
+Try
+1   Answer the following questions.
+1. What is the term for the system installed at the entry/exit point of a network
+that allows or denies communication based on rules?
+2. What is the three-letter abbreviation for the technology that creates an
+encrypted virtual private line over the Internet for safe communication?
+3. What is the three-letter abbreviation for the area where servers exposed to
+the outside are placed separately from the internal network?
+4. What is the term for the concept of layering multiple security measures?
+2   Answer the following questions.
+(1)  From the following options (A–D), choose the one that is NOT an appropriate
+use of a VPN.
+A Connecting safely from home to an organization's network
+B Connecting offices in different locations safely
+C Automatically deleting files infected with viruses
+D Encrypting communication content on public Wi-Fi
+(2)  For each of the security measures (a–d), indicate which layer of defense in
+depth (A–D) it belongs to.
+a Blocking unauthorized communication with a firewall
+b Encrypting communication with a VPN
+c Installing antivirus software
+d Separating public-facing servers from the internal network using a DMZ
+[Layers]   A Network entry    B Communication path    C Server placement   
+D Endpoints
+⚙ Think as an Engineer — Investigate & Decide
+A company in your city is setting up its office network. It has a public
+website, staff who work from home, and confidential customer data. You
+advise on the security design.
+Explain why layering several
+security measures (defense in
+depth) protects an organization
+better than relying on a firewall
+alone. [6] Refer to: what
+happens if one measure is
+breached.
+
+=== TEXTBOOK PDF IDX 46 ===
+2-2 — Network Security Design
+462-2 — Network Security Design
+KEY TERMS
+perimeter — the old "inside
+is safe" boundary that cloud
+and remote work have
+blurred.
+☐  A
+firewall
+only
+☐  A layered design (firewall + VPN + DMZ + endpoints) that
+also verifies every access (zero trust)
+1 · Collect data. List the company's three assets (public website, remote
+staff, customer database) and the main threat to each.
+2 · Rank the layers. For this company, rank the four defense-in-depth
+layers (network entry, communication path, server placement, endpoints)
+from most to least critical, and justify your top choice.
+3 · Decide. Recommend a design and give two reasons why layering is safer
+than a single firewall. In pairs, compare your designs and agree together
+on the strongest reason before you write it down.
+Give evidence for your answer.
+Stuck? Start with the most exposed asset — the public website — and
+place it in a DMZ so that an attack there cannot reach the internal
+database.
+🌍   In a New Context
+A hospital moves its patient records to a cloud service and lets doctors
+access them from home. Using zero trust and defense in depth, suggest two
+measures it should apply and say where each one helps, then identify one
+risk that could still remain.
+❓   Lesson Question — Answered
+The lesson asked how to design a network so that one breach does not
+expose everything. The answer is layering. A firewall controls what enters
+and leaves the network; a VPN encrypts communication from remote
+locations; a DMZ separates public-facing servers so that an attack on them
+cannot reach internal data; and endpoint measures protect each device.
+Because cloud services and remote work have blurred the line between
+"inside" and "outside," zero trust adds a further principle: no access is
+trusted automatically, and every request is verified. Together, defense in
+depth and zero trust keep the network protected even when a single
+measure fails.
+
+=== TEXTBOOK PDF IDX 47 ===
+2-2 — Network Security Design
+472-2 — Network Security Design
+⭐  REFLECT & CHALLENGE
+Reflect: Which layer of defense
+do you think is easiest for an
+attacker to get past, and why?
+Challenge: Suggest one
+measure a small company
+could add beyond a firewall,
+and one threat it would still not
+remove.
+⭐  Key takeaway
+Remember:
+Layer your defenses —
+firewall, VPN, DMZ,
+endpoints — and verify
+every access (zero trust).
+One breach is then far less
+likely to expose the whole
+network.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz yourself in
+your notebook in numerical order.
+2   Read the following passage and answer each question.
+To protect an organization's network, it is important to combine multiple
+security measures. First, a ( a ) is installed at the entry/exit point of the network
+to block unauthorized communication based on rules. Web servers and other
+servers exposed to the outside are placed in a ( b ), separated from the internal
+network. To connect safely from outside, such as with remote work,
+communication is encrypted using a ( c ). The concept of layering multiple
+measures in this way is called ( d ).
+1. Fill in the blanks (a)–(d).
+3   Answer the following questions.
+(1)  From the following options (A–D), choose the most appropriate reason for
+providing a DMZ.
+A To improve communication speed.
+B To expose all servers to the outside.
+C To prevent damage to the internal network even if a public-facing server is
+attacked.
+D To automatically detect and remove viruses.
+(2)  From the following options (A–D), choose the one that most appropriately
+describes the concept of zero trust.
+A Access from within the organization's network is safe, so verification is
+unnecessary.
+B A firewall alone is sufficient to protect the network.
+C No communication is trusted and is always verified.
+D Only access from outside needs to be monitored.
+
+=== TEXTBOOK PDF IDX 48 ===
+2-3 — Incident Response and Risk Management
+482-3 — Incident Response and Risk Management
+Learning Objectives
+Explain what a security incident is and describe the stages of incident response in the correct
+order.
+•
+Apply the idea of risk assessment by prioritizing risks according to their impact and likelihood.•
+Lesson 2-3
+Incident
+Response and
+Risk
+Management
+
+=== TEXTBOOK PDF IDX 49 ===
+2-3 — Incident Response and Risk Management
+492-3 — Incident Response and Risk Management
+Key Fact:
+Incident response follows
+six ordered stages, and risk
+assessment prioritizes risks
+by impact × likelihood — so
+an organization acts in the
+right order and on the right
+risks first.
+Key Concepts:
+security incident
+the six stages
+containment /
+eradication
+risk = impact × likelihood
+KEY TERMS
+security incident — a
+situation in which actual
+damage occurs due to an
+information security
+problem.
+Contain first: isolate the infected
+machine.
+Even a well-protected system can be attacked. When a security incident happens
+— data leaked, files tampered with, or a service knocked offline — a rushed and
+unplanned reaction only makes the damage worse. Organizations follow a clear,
+ordered response so that damage is contained, the cause is removed, and the
+same problem does not return. They also decide in advance which risks to guard
+against first, because no team can fix everything at once.
+? Guiding question: When a security incident happens, how should an
+organization respond in order — and how does it decide which risks to
+address first?
+📌Point!
+1. What is a Security Incident
+(1)  (Security incident)…a situation in which actual damage occurs due to an
+information security problem.
+(2)  Typical examples of security incidents
+Type Description
+Information
+leak
+Personal information or confidential information is leaked to the
+outside
+Data tampering Data within a system is altered without authorization
+Service outage A service becomes unavailable due to attacks on the server, etc.
+2. The Flow of Incident Response
+(1)  When a security incident occurs, response proceeds through the following six
+stages.
+Stage Description
+①  Preparation Establish response procedures and structures in advance, in
+preparation for incidents
+②  Detection Discover and confirm that an incident has occurred
+③  Containment Limit the scope of impact so that damage does not spread
+further
+④  Eradication Remove the cause of the incident (e.g., remove malware)
+⑤  Recovery Return systems and services to their normal state
+⑥  Prevention of
+recurrence
+Analyze the cause and take measures so that the same incident
+does not occur again
+
+=== TEXTBOOK PDF IDX 50 ===
+2-3 — Incident Response and Risk Management
+502-3 — Incident Response and Risk Management
+Recover: restore a clean system
+from backup.
+💡  PAUSE & THINK
+Why must containment come
+before eradication in the six-
+stage response?
+Rank risks by impact and
+likelihood; fix the worst first.
+KEY TERMS
+impact — how much damage
+if a risk occurs.
+likelihood — how probable
+the risk is.
+Incident Response: 6 Phases
+(2)  It is important to proceed through the six stages of incident response in
+order. For example, if recovery is performed without identifying the cause, the
+same incident may occur again.
+3. The Concept of Risk Assessment
+(1)  (Risk)…the possibility of an information security problem occurring in the
+future, and its impact.
+(2)  The size of a risk is determined by the following two factors.
+Risk size = Impact × Likelihood
+①   (Impact)…how much damage occurs if the risk actually materializes.
+②   (Likelihood)…how high the probability is that the risk will actually
+materialize.
+Risk Evaluation Matrix
+(3)  Risks with both high impact and high likelihood should be addressed first.
+Since it is difficult to address all risks at the same time, it is important to set
+priorities and take measures systematically.
+✎  Worked Example
+(1)  Mark each statement (A–D) with ○  if true or × if false.
+A A security incident is a situation in which actual damage occurs due
+to an information security problem.
+
+=== TEXTBOOK PDF IDX 51 ===
+2-3 — Incident Response and Risk Management
+512-3 — Incident Response and Risk Management
+📝 EXAM-STYLE QUESTION
+B In incident response, it is important to first prevent the spread of
+damage before removing the cause.
+C The size of a risk can be determined by impact alone.
+D The final stage of incident response is prevention of recurrence.
+(2)  For each of a–d, indicate which stage of the six stages of incident
+response (A–D) it belongs to.
+a Establishing response procedures in advance, in preparation for
+incidents
+b Disconnecting a malware-infected computer from the network
+c Removing the malware infection
+d Analyzing the cause and taking measures so that the same incident
+does not occur again
+[Choices]   A Preparation    B Containment    C Eradication    D
+Prevention of recurrence
+✓ Solution
+(1)
+A Correct definition of a security incident. Therefore, ○.
+B Containment (preventing the spread of damage) is performed before
+eradication (removing the cause). Therefore, ○.
+C The size of a risk is determined by both impact and likelihood.
+Therefore, ×.
+D The final stage of the six stages is prevention of recurrence.
+Therefore, ○.
+(2)
+a: Preparing in advance is preparation. A
+b: Disconnecting from the network to prevent the spread of damage is
+containment. B
+c: Removing malware is eradication. C
+d: Cause analysis and countermeasures are prevention of recurrence. D
+Explain why the six stages of
+incident response must be
+carried out in order, using
+recovery and eradication as an
+example. [6] Refer to: what
+happens if the cause is not
+removed.
+
+=== TEXTBOOK PDF IDX 52 ===
+2-3 — Incident Response and Risk Management
+522-3 — Incident Response and Risk Management
+Try
+1   Answer the following questions.
+1. What is the term for a situation in which actual damage occurs due to an
+information security problem?
+2. Name the six stages of incident response in order.
+3. What are the two factors used to determine the size of a risk?
+2   Answer the following questions.
+(1)  From the following options (A–D), choose the one that is NOT an appropriate
+example of a security incident.
+A Data was encrypted by a ransomware infection.
+B Customer information was leaked to the outside through unauthorized
+access.
+C A software update was performed to add new features.
+D A web service became unavailable due to an attack on the server.
+(2)  From the following options (A–D), choose the one that most appropriately
+describes the concept of risk assessment.
+A It is enough to address only risks with large impact.
+B It is enough to address only risks with high likelihood.
+C Risks with both high impact and high likelihood should be addressed first.
+D All risks must be addressed simultaneously.
+⚙  Think as an Engineer — Investigate & Decide
+A school's student-records system is hit by ransomware: files are encrypted
+and staff cannot log in. You lead the response.
+☐  Restore from backup
+immediately
+☐  Follow the six-stage response in
+order
+1 · Respond from here. This incident has just been detected — files are
+encrypted and staff are locked out. Starting from where the school is now,
+list the stages still to carry out, and say what each one means for this
+specific incident.
+2 · Assess the risks. For two risks the school faces — (i) another
+ransomware attack, (ii) a brief power cut — estimate impact and likelihood,
+and say which to address first.
+3 · Decide. Recommend the first three actions the school should take, and
+give one reason why order matters. In pairs, compare your orders and
+agree together on the single most important first step.
+
+=== TEXTBOOK PDF IDX 53 ===
+2-3 — Incident Response and Risk Management
+532-3 — Incident Response and Risk Management
+KEY TERMS
+containment — limit the
+spread of damage.
+eradication — remove the
+cause.
+⭐ REFLECT & CHALLENGE
+Give evidence for your answer.
+Stuck? If you recover before you eradicate the cause, the malware is
+still there — and the same incident can happen again.
+🌍  In a New Context
+An online shop has just detected that customer data has been leaked.
+Using the six-stage response and risk assessment, name the next two
+stages it should carry out and why, and identify one risk it should prioritize
+afterward.
+❓  Lesson Question — Answered
+The lesson asked how to respond to an incident in order, and how to
+prioritize risks. A security incident is any situation where real damage
+occurs. The response follows six stages in a fixed order — preparation,
+detection, containment, eradication, recovery, and prevention of
+recurrence — because acting out of order (for example, recovering before
+removing the cause) lets the same incident return. To decide what to guard
+against first, an organization assesses each risk by its size = impact ×
+likelihood, and addresses high-impact, high-likelihood risks first, since no
+team can fix everything at once. Responding in order and prioritizing by
+risk together keep damage small and prevent repeats.
+Exercise
+1   Cover the Point! section with a red plastic sheet and quiz yourself in
+your notebook in numerical order.
+2   Read the following passage and answer each question.
+A situation in which actual damage occurs due to an information security
+problem is called ( a ). When ( a ) occurs, ( b ), which prevents the spread of
+damage, is performed first, followed by ( c ), which removes the cause of the
+incident. After that, ( d ), which returns the system to its normal state, is
+performed, and finally ( e ), in which the cause is analyzed to prevent recurrence,
+is performed.
+Reflect: Which stage of
+incident response do you think
+is hardest to do well under
+pressure, and why? Challenge:
+Suggest one thing an
+organization could prepare in
+advance (stage 1) that would
+make the other phases faster.
+
+=== TEXTBOOK PDF IDX 54 ===
+2-3 — Incident Response and Risk Management
+542-3 — Incident Response and Risk Management
+⭐ Key takeaway
+Remember:
+Follow the six stages in
+order (prepare → detect →
+contain → eradicate →
+recover → prevent), and
+prioritize risks by impact ×
+likelihood.
+1. Fill in the blanks (a)–(e).
+3   Answer the following questions.
+(1)  Reorder the risks (a–d) from highest priority to lowest priority based on the
+concept of risk assessment (impact × likelihood).
+a
+b
+c
+d
+(2)  From the following options (A–D), choose the one that most appropriately
+describes the order of incident response.
+A Detection → Eradication → Containment → Recovery
+B Preparation → Detection → Containment → Eradication → Recovery →
+Prevention of recurrence
+C Detection → Recovery → Containment → Prevention of recurrence
+D Containment → Detection → Eradication → Preparation
+Impact: large (3), Likelihood: high (3)
+Impact: small (1), Likelihood: high (3)
+Impact: large (3), Likelihood: medium (2)
+Impact: small (1), Likelihood: low (1)
+
+=== TEXTBOOK PDF IDX 55 ===
+3-1 — The Overall Structure of Web Applications
+553-1 — The Overall Structure of Web Applications
+Learning Objectives
+Explain what a web application is and describe the roles of its three tiers: frontend, backend,
+and database.
+•
+Trace how the three tiers cooperate to turn a user's action into a result, using familiar services
+as examples.
+•
+Lesson 3-1
+The Overall
+Structure of
+Web
+Applications
+
+=== TEXTBOOK PDF IDX 56 ===
+3-1 — The Overall Structure of Web Applications
+563-1 — The Overall Structure of Web Applications
+Key Fact:
+A web application is built
+from three tiers —
+frontend, backend, and
+database — that cooperate
+to turn a user's action into
+a result.
+Key Concepts:
+web application
+frontend
+backend
+database
+three-tier architecture
+KEY TERMS
+web application — an
+application used through a
+web browser, with no
+dedicated software to install.
+The data tier stores and serves
+the records.
+Three tiers: presentation, logic,
+and data.
+Every time you search on YouTube, buy on Amazon, or open Gmail, you are using
+a web application — a program you use through your browser, with nothing to
+install. Behind the simple screen, three tiers work together: the page you interact
+with, the hidden server that processes the request, and the database that holds
+all the data. Understanding these three tiers explains how almost every online
+service is built.
+? Guiding question: How is a web application structured, and how do its
+three tiers work together to respond to what a user does?
+📌Point!
+(1)  (Web application)…an application used through a web browser. It can be
+used as long as you have a browser, without needing to install dedicated
+software.
+e.g., YouTube, Amazon, Gmail, Google Maps
+2. The Three Tiers of a Web Application
+(1)  A web application is broadly composed of the following three tiers.
+Tier Role Examples
+Frontend The screen component that users see
+directly. It runs on the browser and
+accepts user input.
+Search screen, product listing
+pages, input forms, etc.
+Backend The server-side processing that users do
+not see. It processes data and makes
+decisions.
+Searching for products that
+match search criteria, login
+authentication, etc.
+Database A system that organizes, stores, and
+manages data. It retrieves data when
+needed and records new data.
+Product information, user
+information, order history, etc.
+Three-Tier Web Application Architecture
+3. The Flow of How the Three Tiers Cooperate
+(1)  When a user operates a web application, the three tiers cooperate to perform
+the processing to make it work.
+1. What is a Web Application?
+
+=== TEXTBOOK PDF IDX 57 ===
+3-1 — The Overall Structure of Web Applications
+573-1 — The Overall Structure of Web Applications
+💡  PAUSE & THINK
+When you type in a search box
+and see results, which tier
+collected your input, and which
+tier found the answer?
+A request flows down the tiers
+and a reply returns.
+KEY TERMS
+frontend — the screen users
+see and interact with.
+backend — the hidden
+server-side processing.
+database — where data is
+stored and managed.
+💡  PAUSE & THINK
+In the table, every service uses
+the same three tiers — what
+changes from one service to
+the next?
+e.g., Searching for a product on an online shopping site
+①   The frontend receives the search keywords entered by the user.
+②   The frontend sends the search keywords to the backend.
+③   The backend searches the database for products that match the criteria.
+④   The database returns the data of matching products to the backend.
+⑤   The backend organizes the search results and returns them to thefrontend.
+⑥   The frontend displays the search results on the user's screen.
+How the Three Layers Work Together
+4. Familiar Web Application Configurations
+(1)  All familiar web applications also operate on this three-tier architecture.
+Service
+Frontend
+(display and
+interaction)
+Backend
+(processing and
+control)
+Database
+(storage and
+management)
+Video
+sharing site
+Display of video
+playback and search
+screens; reception of
+user operations
+Selection of
+recommended videos;
+aggregation of view
+counts
+Storage of video data,
+user information, and
+viewing history
+SNS Display of timelines and
+post screens; sending of
+input content
+Determining the
+audience for posts;
+control of push
+notifications
+Storage of post data,
+follow relationships, and
+messages
+E-
+commerce
+site
+Display of product
+listings and cart
+screens; reception of
+order operations
+Stock checking;
+execution of payment
+systems
+Storage of product
+information, order
+history, and customer
+information
+✎  Worked Example
+(1)  Mark each statement (A–D) with ○  if true or × if false.
+A The frontend is the screen component that users see directly.
+B The backend is the part that runs on the browser.
+C A database is a system that organizes, stores, and manages data.
+D A web application operates with the frontend alone.
+

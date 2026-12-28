@@ -215,6 +215,20 @@ export default function CollapsibleReaderSidebar({
               </div>
               <span className="sidebar-lesson-badge">ص ٤٨</span>
             </button>
+
+            <button
+              type="button"
+              className={`sidebar-lesson-item ${activeView === VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2 ? 'active' : ''}`}
+              onClick={() => handleItemClick(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2)}
+              style={{ marginTop: '6px', border: '1px solid rgba(245, 158, 11, 0.5)', background: activeView === VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2 ? undefined : 'rgba(245, 158, 11, 0.08)' }}
+              data-testid="sidebar-comprehensive-exam-btn"
+            >
+              <div className="sidebar-lesson-item-left">
+                <Icon name="assignment" size={16} color="#fbbf24" />
+                <span>الامتحان الشامل: الوحدتان ١ و ٢</span>
+              </div>
+              <span className="sidebar-lesson-badge" style={{ background: '#b45309', color: '#fff' }}>30 د</span>
+            </button>
           </div>
 
           {/* Unit 3 */}
@@ -306,6 +320,89 @@ export default function CollapsibleReaderSidebar({
                 className="sidebar-mini-pill"
                 onClick={() => handleItemClick(VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS)}
                 title="تقييمات الوزارة للدرس 3-3 (40 سؤالاً)"
+              >
+                <span>🏛️ تقييمات (40 س)</span>
+              </button>
+            </div>
+          </div>
+
+          {/* Unit 4 */}
+          <div className="sidebar-unit-section">
+            <span className="sidebar-unit-label">الوحدة الرابعة: تصميم الويب والوسائط</span>
+            <button
+              type="button"
+              className={`sidebar-lesson-item ${activeView === VIEWS.LESSON_4_1 ? 'active' : ''}`}
+              onClick={() => handleItemClick(VIEWS.LESSON_4_1)}
+            >
+              <div className="sidebar-lesson-item-left">
+                <Icon name="perm_media" size={16} color="#0284c7" />
+                <span>الدرس 4-1: أنواع وخصائص الوسائط</span>
+              </div>
+              <span className="sidebar-lesson-badge" style={{ background: '#0284c7', color: '#fff' }}>ص ٧٥</span>
+            </button>
+
+            <div className="sidebar-quick-links" style={{ marginTop: '4px' }}>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_1_BOOKLET)}
+                title="ملزمة الدرس 4-1 للطباعة (3 صفحات A4)"
+              >
+                <span>🖨️ ملزمة A4</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_1_QUICK_REVISION)}
+                title="المراجعة السريعة للدرس 4-1 (10 أسئلة)"
+              >
+                <span>⚡ سريعة (10 س)</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS)}
+                title="تقييمات الوزارة للدرس 4-1 (40 سؤالاً)"
+              >
+                <span>🏛️ تقييمات (40 س)</span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              className={`sidebar-lesson-item ${activeView === VIEWS.LESSON_4_2 ? 'active' : ''}`}
+              onClick={() => handleItemClick(VIEWS.LESSON_4_2)}
+              style={{ marginTop: '6px' }}
+            >
+              <div className="sidebar-lesson-item-left">
+                <Icon name="design_services" size={16} color="#4f46e5" />
+                <span>الدرس 4-2: تصميم المعلومات وUX</span>
+              </div>
+              <span className="sidebar-lesson-badge" style={{ background: '#4f46e5', color: '#fff' }}>ص ٨١</span>
+            </button>
+
+            <div className="sidebar-quick-links" style={{ marginTop: '4px' }}>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_2_BOOKLET)}
+                title="ملزمة الدرس 4-2 للطباعة (3 صفحات A4)"
+              >
+                <span>🖨️ ملزمة A4</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_2_QUICK_REVISION)}
+                title="المراجعة السريعة للدرس 4-2 (10 أسئلة)"
+              >
+                <span>⚡ سريعة (10 س)</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS)}
+                title="تقييمات الوزارة للدرس 4-2 (40 سؤالاً)"
               >
                 <span>🏛️ تقييمات (40 س)</span>
               </button>

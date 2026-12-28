@@ -28,6 +28,7 @@ export default function InstructorHeader({
   onSelectUnit02Summary,
   onSelectUnit01Assessments,
   onSelectUnit01QuickRevision,
+  onSelectComprehensiveExam,
   onSelectMinistryAssessments,
   onSelectChapter03Booklet,
   onSelectBookletTrilogy,
@@ -249,15 +250,15 @@ export default function InstructorHeader({
               padding: '6px 12px',
               fontSize: '12px',
               fontFamily: 'var(--font-heading)',
-              fontWeight: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' ? 'bold' : '600',
+              fontWeight: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' || activeNavTab === 'LESSON_4_1' || activeNavTab === 'LESSON_4_2' ? 'bold' : '600',
               border: 'none',
               borderRadius: '8px',
               cursor: 'pointer',
               backgroundColor:
-                activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3'
+                activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' || activeNavTab === 'LESSON_4_1' || activeNavTab === 'LESSON_4_2'
                   ? '#2563eb'
                   : 'transparent',
-              color: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' ? '#ffffff' : '#cbd5e1',
+              color: activeNavTab === 'LESSON' || activeNavTab === 'LESSON_3_2' || activeNavTab === 'LESSON_3_3' || activeNavTab === 'LESSON_4_1' || activeNavTab === 'LESSON_4_2' ? '#ffffff' : '#cbd5e1',
               whiteSpace: 'nowrap',
               transition: 'all 0.15s ease',
             }}
@@ -478,7 +479,8 @@ export default function InstructorHeader({
               fontWeight:
                 activeNavTab === 'MINISTRY_ASSESSMENTS' ||
                 activeNavTab === 'UNIT_01_MINISTRY_ASSESSMENTS' ||
-                activeNavTab === 'UNIT_01_QUICK_REVISION'
+                activeNavTab === 'UNIT_01_QUICK_REVISION' ||
+                activeNavTab === 'COMPREHENSIVE_EXAM_UNITS_1_2'
                   ? 'bold'
                   : '600',
               border: 'none',
@@ -487,13 +489,15 @@ export default function InstructorHeader({
               backgroundColor:
                 activeNavTab === 'MINISTRY_ASSESSMENTS' ||
                 activeNavTab === 'UNIT_01_MINISTRY_ASSESSMENTS' ||
-                activeNavTab === 'UNIT_01_QUICK_REVISION'
+                activeNavTab === 'UNIT_01_QUICK_REVISION' ||
+                activeNavTab === 'COMPREHENSIVE_EXAM_UNITS_1_2'
                   ? '#ea580c'
                   : 'transparent',
               color:
                 activeNavTab === 'MINISTRY_ASSESSMENTS' ||
                 activeNavTab === 'UNIT_01_MINISTRY_ASSESSMENTS' ||
-                activeNavTab === 'UNIT_01_QUICK_REVISION'
+                activeNavTab === 'UNIT_01_QUICK_REVISION' ||
+                activeNavTab === 'COMPREHENSIVE_EXAM_UNITS_1_2'
                   ? '#ffffff'
                   : '#cbd5e1',
               transition: 'all 0.15s ease',
@@ -603,6 +607,37 @@ export default function InstructorHeader({
                 <Icon name="shield" size={16} color="#38bdf8" />
                 <span>تقييمات الوحدة الثانية (120 سؤالاً)</span>
               </button>
+
+              {onSelectComprehensiveExam && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    onSelectComprehensiveExam('solve');
+                    setActiveDropdown(null);
+                  }}
+                  style={{
+                    width: '100%',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    padding: '8px 10px',
+                    borderRadius: '6px',
+                    border: '1px solid rgba(16, 185, 129, 0.35)',
+                    backgroundColor: 'rgba(16, 185, 129, 0.14)',
+                    color: '#34d399',
+                    cursor: 'pointer',
+                    fontSize: '12px',
+                    fontFamily: 'var(--font-heading)',
+                    fontWeight: '700',
+                    textAlign: 'right',
+                    marginTop: '4px',
+                  }}
+                  data-testid="header-comprehensive-exam-btn"
+                >
+                  <Icon name="assignment" size={16} color="#34d399" />
+                  <span>الامتحان الشامل: الوحدتان ١ و ٢ (30 درجة)</span>
+                </button>
+              )}
             </div>
           )}
         </div>

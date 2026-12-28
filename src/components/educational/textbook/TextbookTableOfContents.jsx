@@ -231,33 +231,158 @@ export default function TextbookTableOfContents({ onNavigate }) {
       id: 'unit-04',
       unitNum: 'الوحدة الرابعة',
       unitNumEn: 'Unit 4',
-      titleAr: 'أنظمة الذكاء الاصطناعي والمشاريع التطبيقية',
-      titleEn: 'Applied AI Systems & Projects',
-      badge: 'الفصل الثاني',
-      badgeType: 'coming-soon',
+      titleAr: 'تصميم الويب والوسائط',
+      titleEn: 'Web and Media Design',
+      badge: 'الفصل الأول',
+      badgeType: 'available',
       lessons: [
         {
           num: '4-1',
-          titleAr: 'معالجة اللغات الطبيعية ونماذج المحادثة',
-          titleEn: 'Natural Language Processing & Chatbots',
+          titleAr: 'أنواع وخصائص الوسائط',
+          titleEn: 'Types and Characteristics of Media',
           pageAr: 'ص ٧٥',
           pageEn: 'p. 75',
-          view: null,
-          status: 'coming-soon',
+          view: VIEWS.LESSON_4_1,
+          ministryView: VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS,
+          status: 'available',
+          subActions: [
+            {
+              id: 'study',
+              label: '📖 Study Lesson — شرح الدرس',
+              view: VIEWS.LESSON_4_1,
+              tone: 'study',
+            },
+            {
+              id: 'booklet',
+              label: '🖨️ Printable A4 Booklet — ملزمة 3 صفحات',
+              view: VIEWS.LESSON_4_1_BOOKLET,
+              tone: 'booklet',
+            },
+            {
+              id: 'demo',
+              label: '🎛️ Media-Mix Lab — مختبر الوسائط',
+              view: VIEWS.LESSON_4_1,
+              anchorId: 'interactive-demo',
+              tone: 'demo',
+            },
+            {
+              id: 'quick',
+              label: '⚡ Quick Revision — مراجعة سريعة (10)',
+              view: VIEWS.LESSON_4_1_QUICK_REVISION,
+              tone: 'quick',
+            },
+            {
+              id: 'ministry',
+              label: '🏛️ Ministry Assessments — تقييمات الوزارة (40)',
+              view: VIEWS.LESSON_4_1_MINISTRY_ASSESSMENTS,
+              tone: 'ministry',
+            },
+          ],
+          ministryTree: [
+            {
+              periodTitle: 'First Period (الحصة ١)',
+              links: [
+                { id: 'first_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'first_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Second Period (الحصة ٢)',
+              links: [
+                { id: 'second_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'second_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Third Period (أسبوعي ٣)',
+              links: [
+                { id: 'third_period_model_a', label: 'Model A (8)' },
+                { id: 'third_period_model_b', label: 'Model B (8)' },
+                { id: 'third_period_model_c', label: 'Model C (8)' },
+              ],
+            },
+          ],
         },
         {
           num: '4-2',
-          titleAr: 'الرؤية الحاسوبية وتطبيقاتها الذكية',
-          titleEn: 'Computer Vision & Intelligent Applications',
-          pageAr: 'ص ٨٤',
-          pageEn: 'p. 84',
+          titleAr: 'تصميم المعلومات وتجربة المستخدم للمواقع',
+          titleEn: 'Information Design and User Experience for Websites',
+          pageAr: 'ص ٨١',
+          pageEn: 'p. 81',
+          view: VIEWS.LESSON_4_2,
+          ministryView: VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS,
+          status: 'available',
+          subActions: [
+            {
+              id: 'study',
+              label: '📖 Study Lesson — شرح الدرس',
+              view: VIEWS.LESSON_4_2,
+              tone: 'study',
+            },
+            {
+              id: 'booklet',
+              label: '🖨️ Printable A4 Booklet — ملزمة 3 صفحات',
+              view: VIEWS.LESSON_4_2_BOOKLET,
+              tone: 'booklet',
+            },
+            {
+              id: 'demo',
+              label: '🎨 CRAP & Wireframe Lab — مختبر التصميم',
+              view: VIEWS.LESSON_4_2,
+              anchorId: 'interactive-demo',
+              tone: 'demo',
+            },
+            {
+              id: 'quick',
+              label: '⚡ Quick Revision — مراجعة سريعة (10)',
+              view: VIEWS.LESSON_4_2_QUICK_REVISION,
+              tone: 'quick',
+            },
+            {
+              id: 'ministry',
+              label: '🏛️ Ministry Assessments — تقييمات الوزارة (40)',
+              view: VIEWS.LESSON_4_2_MINISTRY_ASSESSMENTS,
+              tone: 'ministry',
+            },
+          ],
+          ministryTree: [
+            {
+              periodTitle: 'First Period (الحصة ١)',
+              links: [
+                { id: 'first_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'first_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Second Period (الحصة ٢)',
+              links: [
+                { id: 'second_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'second_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Third Period (أسبوعي ٣)',
+              links: [
+                { id: 'third_period_model_a', label: 'Model A (8)' },
+                { id: 'third_period_model_b', label: 'Model B (8)' },
+                { id: 'third_period_model_c', label: 'Model C (8)' },
+              ],
+            },
+          ],
+        },
+        {
+          num: '4-3',
+          titleAr: 'طرق تقييم مواقع الويب',
+          titleEn: 'Methods for Evaluating Websites',
+          pageAr: 'ص ٨٨',
+          pageEn: 'p. 88',
           view: null,
           status: 'coming-soon',
         },
         {
-          num: '4-3',
-          titleAr: 'مشروع التخرج والتقييم النهائي',
-          titleEn: 'Capstone Project & Final Assessment',
+          num: '4-4',
+          titleAr: 'عملية التحسين التكراري لمواقع الويب',
+          titleEn: 'The Iterative Improvement Process for Websites',
           pageAr: 'ص ٩٥',
           pageEn: 'p. 95',
           view: null,
@@ -299,6 +424,14 @@ export default function TextbookTableOfContents({ onNavigate }) {
           <a href="#toc-unit-02" className="toc-anchor-pill">
             <span>2️⃣ الوحدة الثانية</span>
           </a>
+          <button
+            type="button"
+            className="toc-anchor-pill"
+            onClick={() => onNavigate(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2, { examMode: 'solve' })}
+            style={{ background: '#fffbeb', borderColor: '#f59e0b', color: '#92400e', cursor: 'pointer', fontFamily: 'inherit' }}
+          >
+            <span>📝 الامتحان الشامل (1 &amp; 2)</span>
+          </button>
           <a href="#toc-unit-03" className="toc-anchor-pill">
             <span>3️⃣ الوحدة الثالثة</span>
           </a>
@@ -412,7 +545,7 @@ export default function TextbookTableOfContents({ onNavigate }) {
                     {lesson.subActions && lesson.subActions.length > 0 && (
                       <div className="toc-lesson-subactions" data-testid={`toc-subactions-${lesson.num}`}>
                         {lesson.subActions.map((act) => {
-                          const prefix = lesson.num === '3-2' ? 'l32' : lesson.num === '3-3' ? 'l33' : lesson.num;
+                          const prefix = lesson.num === '3-2' ? 'l32' : lesson.num === '3-3' ? 'l33' : lesson.num === '4-1' ? 'l41' : lesson.num === '4-2' ? 'l42' : lesson.num;
                           return (
                             <button
                               key={act.id}
@@ -439,7 +572,7 @@ export default function TextbookTableOfContents({ onNavigate }) {
                                 type="button"
                                 className="toc-ministry-chip"
                                 onClick={() =>
-                                  onNavigate(VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS, { groupId: lnk.id })
+                                  onNavigate(lesson.ministryView || VIEWS.LESSON_3_3_MINISTRY_ASSESSMENTS, { groupId: lnk.id })
                                 }
                                 data-testid={`toc-l33-tree-${lnk.id}`}
                               >
@@ -456,6 +589,48 @@ export default function TextbookTableOfContents({ onNavigate }) {
             </div>
           </section>
         ))}
+
+        {/* Featured Comprehensive Exam Box for Units 1 & 2 */}
+        <section
+          id="toc-comprehensive-exam"
+          className="toc-special-section"
+          style={{ background: '#f0fdf4', border: '2px solid #059669', marginBottom: '26px' }}
+          data-testid="toc-comprehensive-exam-card"
+        >
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px' }}>
+            <div>
+              <h3 className="toc-special-title" style={{ color: '#065f46', marginBottom: '4px' }}>
+                <Icon name="assignment_turned_in" size={22} color="#059669" />
+                <span>الامتحان الشامل التفاعلي والورقي — الوحدتان الأولى والثانية (Units 1 &amp; 2)</span>
+              </h3>
+              <div style={{ fontSize: '0.88rem', color: '#1e293b', fontWeight: 600 }}>
+                25 سؤالًا (20 اختيار من متعدد + 5 مقالي = 30 درجة) • 45 دقيقة • حل الامتحان كاملًا دفعة واحدة مع نموذج الحل والطباعة A4
+              </div>
+            </div>
+
+            <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+              <button
+                type="button"
+                className="toc-subaction-pill booklet"
+                onClick={() => onNavigate(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2, { examMode: 'solve' })}
+                style={{ padding: '8px 16px', fontSize: '0.88rem', background: '#059669', color: '#ffffff', borderColor: '#047857' }}
+                data-testid="toc-ce-solve-btn"
+              >
+                ✍️ ابدأ حل الامتحان كاملًا (25 سؤالاً)
+              </button>
+
+              <button
+                type="button"
+                className="toc-subaction-pill study"
+                onClick={() => onNavigate(VIEWS.COMPREHENSIVE_EXAM_UNITS_1_2, { examMode: 'key' })}
+                style={{ padding: '8px 14px', fontSize: '0.86rem' }}
+                data-testid="toc-ce-key-btn"
+              >
+                🔑 نموذج الحل الكامل والدرجات
+              </button>
+            </div>
+          </div>
+        </section>
 
         {/* Front Matter & Booklets Box */}
         <section id="toc-front-matter" className="toc-special-section">

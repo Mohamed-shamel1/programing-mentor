@@ -1,0 +1,230 @@
+
+===== MINISTRY PDF p.68 =====
+68 Part One
+ 69SECOND YEAR pg. 68
+Unit 4: Web and Media Design
+Lesson 4-2 Information Design and User Experience for Websites  
+First Period                      Week: ……                                      Date: .../.../........
+First: Performance Tasks  
+Essay Questions:  
+1. Explain what is meant by a persona. Explain how personas help a design team 
+throughout the design process without relying on personal assumptions.
+……………………………………………………………………………………………………….
+2. Explain the main purpose of a wireframe before visual design begins. Why is agreeing on 
+the wireframe first useful for reaching agreement among stakeholders?
+…………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. Which option best defines a persona?
+A. A final visual design containing colors and decorative details. 
+B. A representation of a user type or persona, based as much as possible on research or 
+data regarding their goals, needs, behavior, and context.
+C. A tool for measuring server performance and response time. 
+D. A design approach that prioritizes only the convenience of the website creator and 
+developers. 
+2. What does a wireframe represent when planning a website?
+A. A final visual design containing all colors and decorative fonts. 
+B. A backend algorithm for organizing databases. 
+C. A rough blueprint of the layout of a web page to determine the placement and priority of 
+information without considering visual design. 
+D. A tool for measuring page-loading speed on smartphones. 
+===== MINISTRY PDF p.69 =====
+68 Part One
+ 69SECOND YEAR pg. 69
+Second: Homework   
+Essay Questions:  
+1. Distinguish between designing a website according to the creator’s perspective and using 
+a user-centered design (UCD) approach.
+………………………………………………………………………………………………………..
+2. What is meant by usability and accessibility in the context of website design?
+………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. Which term refers to how easily users can navigate the website and achieve their 
+goals?
+A. Accessibility
+B. Usability
+C. Visual contrast
+D. Proximity 
+2. Which statement best describes accessibility in web design?
+A. Designing content and interfaces so that people with disabilities can use and interact 
+with the website. 
+B. Determining the placement and priority of elements with minimal visual detail. 
+C. Grouping related information close together. 
+D. Using the same font and color for headings on every page. 
+First: Performance Tasks
+Essay Questions:  
+1. Explain the Contrast principle in CRAP. Describe how it can be applied to emphasize 
+important elements and make the priority of information clear.
+……………………………………………………………………………………………………..
+2. Explain how applying the Proximity principle by placing related information close together 
+helps users perceive it as a single group at a glance.
+………………………………………………………………………………………………………..
+.
+Second Period                      Week: ……                                      Date: .../.../........
+===== MINISTRY PDF p.70 =====
+70 Part One
+ 71SECOND YEAR pg. 70
+Objective Questions (Multiple Choice):  
+1. Which action is an appropriate application of the Repetition principle in web-page 
+design (CRAP)?
+A. Making headings large and changing their color randomly on every page. 
+B. Standardizing the font and color of headings across all pages to match the design of 
+bullet point icons. 
+C. Distracting user’s attention by scattering elements across the screen. 
+D. Hiding primary navigation buttons inside complex submenus. 
+2. Which statement best describes the primary rule of "Alignment" when designing 
+an Arabic-language interface?
+A. Align the left edges of text and elements precisely. 
+B. Elements should be positioned randomly without a common baseline. 
+C. Elements should follow the language direction and design grid, with main Arabic text 
+consistently right-to-left. 
+D. Complex geometric decoration should be used to fill empty space. 
+Second: Homework   
+Essay Questions:  
+1. Identify the four CRAP design principles and briefly explain how they help organize the 
+appearance of web pages.
+……………………………………………………………………………………………………
+2. Explain how developing a persona, creating a wireframe, and applying the CRAP 
+principles work together to achieve a successful user-centered design.
+………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. Which CRAP design principle involves grouping product photos, names, and 
+prices close together while leaving meaningful space between them?
+A. Contrast
+B. Repetition
+C. Alignment
+D. Proximity 
+2. Choose the one that is NOT an appropriate piece of information to include in 
+setting up a persona for the target user:
+A. The user's purpose for using the website.
+B. The performance of the website's server.
+C. The user's age and occupation.
+D. The challenges the user faces. 
+===== MINISTRY PDF p.71 =====
+70 Part One
+ 71SECOND YEAR pg. 71
+Third Period                Weekly assessments   Week: ......                   Date: .../.../........
+Model (A)  
+Essay Questions:  
+1. Discuss the importance of understanding the user and their usage context as a first step 
+in effective web design, and how this protects the design from the pitfall of relying on 
+designer's personal taste.
+…………………………………………………………………………………………………
+2. Explain the technical and design purpose of using a wireframe, clarifying why the 
+selection of colors, fonts, and decorative elements is deferred to later stages.
+…………………………………………………………………………………………………..
+3. List the four CRAP design principles, explaining the functional purpose of each in 
+facilitating page comprehension and the user browsing experience.
+………………………………………………………………………………………………………
+4. Explain in details the role of the User-Centered Design (UCD) approach in improving 
+usability metrics and digital accessibility for individuals with special needs.
+…………………………………………………………………………………………………….
+Objective Questions (Multiple Choice):  
+1. What does good web design start with?
+A. Understanding the users, their needs, and their usage context, rather than relying on the 
+designer's personal taste. 
+B. the selection of colors and luxurious visual elements, first.
+C. writing backend code and managing databases.
+D. increasing hosting server speed.
+2. What is the correct description of a wireframe?
+A. A preliminary layout featuring minimal visual detail to determine the placement and 
+prioritization of elements prior to the final design.
+B. Final design incorporating graphics and high-resolution images. 
+C. A software file for processing electronic payments.
+D. Mobile internet browsing speed test tool.
+3. What is the purpose of applying the principle of contrast in web page design?
+A. Make headings clear and highlight important elements immediately.
+B. Standardizing the font and color of headings across all pages. 
+C. Grouping related elements close together. 
+D. Aligning text along a common baseline
+===== MINISTRY PDF p.72 =====
+72 Part One
+ 73SECOND YEAR pg. 72
+4. Which statement best defines user-centered design (UCD)?
+A. A design approach based on users, their needs, and their context of use. 
+B. An approach that prioritizes the convenience of website creators and developers. 
+C. An approach that relies entirely on the individual designer’s preferences. 
+D. An approach that skips evaluating and reviewing the website with actual users.
+Model B  
+Essay Questions:  
+1. Explain how a persona based on research or real data helps a team discuss the needs of 
+a particular type of user accurately.
+………………………………………………………………………………………………………
+2. Explain how Contrast can emphasize headings and important buttons while maintaining 
+readability and avoiding reliance on color alone.
+……………………………………………………………………………………………………….
+3. Using examples, explain how Alignment can create a consistent visual system based on 
+the design grid and language direction.
+……………………………………………………………………………………………………….
+4. Explain the relationship between the UCD lifecycle and testing solutions with users to 
+improve interfaces iteratively. Justify your answer.
+………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. What is the main benefit of using a persona in a web project?
+A. It helps the team discuss the needs of a user type rather than relying on personal 
+assumptions. 
+B. It increases website traffic through search engines. 
+C. It reduces image and media file sizes. 
+D. It increases page-loading speed on smart devices. 
+2. Which of the four principles of design involves aligning elements along a common 
+baseline to give the screen a sense of order?
+A. Contrast
+B. Repetition
+C. Alignment
+D. Proximity 
+3. What does the Repetition principle do in web page design?
+A. Repeats selected properties such as color, size, and font to create consistency and 
+support navigation. 
+B. Groups related elements together. 
+C. Highlights important elements through clear visual differences. 
+===== MINISTRY PDF p.73 =====
+72 Part One
+ 73SECOND YEAR pg. 73
+D. Defines element placement before visual design
+4. Why are usability and accessibility studied?
+A. To measure technical server performance. 
+B. To improve ease and effectiveness of task completion and enable people with 
+disabilities to use the website effectively. 
+C. To reduce domain and hosting costs. 
+D. to design backend program code. 
+Model C
+Essay Questions:  
+1. Explain how a carefully designed wireframe can help stakeholders and the technical team 
+agree on the organization and placement of information independently of visual appearance
+………………………………………………………………………………………………………
+2. Compare Repetition and Proximity in terms of their visual effects on the organization of 
+web-page content.
+………………………………………………………………………………………………………
+3. Explain how ignoring Accessibility standards can prevent certain groups of users, such as 
+people with low vision or disabilities, from interacting effectively with the services provided 
+by a website.
+…………………………………………………………………………………………………….
+4. Describe the main stages of user-centered design (UCD) starting from understanding 
+user needs to evaluating and testing the website.
+………………………………………………………………………………………………………
+.
+===== MINISTRY PDF p.74 =====
+74 Part One
+ 75SECOND YEAR pg. 74
+Objective Questions (Multiple Choice):  
+1. Which principle is responsible for grouping related information, such as product 
+photos and prices, close together?
+A. Proximity
+B. Contrast
+C. Repetition
+D. Alignment 
+2. What does user-centered design (UCD) mean?
+A. A design approach in which users, their needs, and context guide design decisions. 
+B. An advanced database-programming method. 
+C. An approach based entirely on developer intuition. 
+D. A network-error evaluation tool. 
+3. Why is visual styling delayed until after wireframing?
+A. To keep discussion focused on information structure rather than personal visual 
+preferences and help stakeholders agree on it. 
+B. To increase browser graphics speed. 
+C. To reduce server storage. 
+D. To avoid modern programming languages. 
+4. Which is correct for Arabic-language alignment?
+A. Use a consistent right-to-left direction for main text. 
+B. Always use left-to-right direction. 
+C. Place words randomly. 
+D. Hide text in complex menus.

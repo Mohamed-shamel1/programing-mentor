@@ -1,0 +1,363 @@
+/**
+ * Comprehensive Classroom Exam (Units 1 & 2) — Platform & Print Styles
+ * On Screen: The Mentor Cream Paper + Deep Navy Academic Exam Sheet + Full Key Mode
+ * On Print: Isolated A4 Portrait Black & White sheets (prints either Student Copy or Teacher Key cleanly)
+ */
+
+.ce-wrapper {
+  min-height: 100vh;
+  background: #f4f1eb;
+  color: #0f172a;
+  font-family: 'Outfit', 'Cairo', system-ui, -apple-system, sans-serif;
+  direction: ltr;
+  padding-bottom: 64px;
+  overflow-x: clip;
+}
+
+.ce-topbar {
+  position: relative;
+  z-index: 40;
+  background: #0b152f;
+  border-bottom: 1px solid #1e293b;
+  padding: 9px 16px;
+  color: #f8fafc;
+}
+
+.ce-topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ce-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ce-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 7px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.ce-btn:hover {
+  background: #334155;
+}
+
+.ce-btn.active {
+  background: #f59e0b;
+  border-color: #fbbf24;
+  color: #0b152f;
+  font-weight: 900;
+}
+
+.ce-btn.emerald {
+  background: #059669;
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+.ce-btn.indigo {
+  background: #1e3a8a;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+.ce-paper {
+  max-width: 1020px;
+  margin: 22px auto 0;
+  background: #fcfbf7;
+  border: 1px solid #dcd5c5;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  padding: 28px 34px;
+}
+
+.ce-exam-header {
+  border: 2px solid #0b152f;
+  border-radius: 8px;
+  padding: 16px 20px;
+  background: #ffffff;
+  margin-bottom: 18px;
+}
+
+.ce-status-banner {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ce-section-strip {
+  background: #0b152f;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 22px 0 14px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ce-q-card {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+}
+
+.ce-q-card.correct-card {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.ce-q-card.wrong-card {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.ce-q-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.ce-pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: #eef2ff;
+  color: #1e3a8a;
+  border: 1px solid #c7d2fe;
+}
+
+.ce-pill.easy { background: #dcfce7; color: #166534; border-color: #86efac; }
+.ce-pill.medium { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+.ce-pill.hard { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+
+.ce-opts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  margin-top: 10px;
+}
+
+.ce-opt-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: #0f172a;
+  transition: all 0.12s ease;
+}
+
+.ce-opt-btn:hover:not(:disabled) {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.ce-opt-btn.selected {
+  border-color: #1d4ed8;
+  background: #dbeafe;
+  font-weight: 700;
+}
+
+.ce-opt-btn.correct {
+  border-color: #16a34a;
+  background: #dcfce7;
+  font-weight: 700;
+}
+
+.ce-opt-btn.wrong {
+  border-color: #dc2626;
+  background: #fee2e2;
+}
+
+.ce-opt-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid #475569;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+  background: #ffffff;
+}
+
+.ce-essay-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 82px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  margin-top: 8px;
+  resize: vertical;
+}
+
+.ce-submit-footer {
+  background: #ffffff;
+  border: 2px solid #0b152f;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.ce-big-submit-btn {
+  padding: 12px 24px;
+  border-radius: 9px;
+  border: none;
+  background: #059669;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 900;
+  cursor: pointer;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 6px 16px rgba(5, 150, 105, 0.28);
+}
+
+.ce-big-submit-btn:hover {
+  background: #047857;
+}
+
+/* Key Mode Table */
+.ce-key-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  font-size: 0.86rem;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 18px;
+}
+
+.ce-key-table th {
+  background: #0b152f;
+  color: #ffffff;
+  text-align: left;
+  padding: 9px 10px;
+}
+
+.ce-key-table td {
+  padding: 9px 10px;
+  border-top: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+/* Print-only B&W A4 container (hidden on screen, shown on @media print) */
+.ce-print-area {
+  display: none;
+}
+
+@media (max-width: 780px) {
+  .ce-paper {
+    padding: 18px 14px;
+    margin: 12px 8px 0;
+  }
+  .ce-opts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   PRINT ISOLATION — B&W A4 PORTRAIT PRINT FROM BROWSER
+   ========================================================================== */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  .ce-screen-only,
+  .instructor-top-header,
+  .breadcrumb-bar-container,
+  .reader-sidebar-drawer,
+  .sidebar-overlay,
+  header.app-header,
+  nav.app-nav,
+  aside,
+  button {
+    display: none !important;
+  }
+
+  html, body, .app-root, .app-main, .ce-wrapper {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 210mm !important;
+    display: block !important;
+    overflow: visible !important;
+  }
+
+  .ce-print-area {
+    display: block !important;
+    width: 210mm !important;
+    color: #000000 !important;
+  }
+
+  .ce-pw-sheet {
+    width: 210mm !important;
+    height: 297mm !important;
+    box-sizing: border-box !important;
+    padding: 11mm 13mm 10mm 13mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+
+  .ce-pw-sheet:last-child {
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+}

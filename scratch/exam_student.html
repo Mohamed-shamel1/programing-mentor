@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<title>THE MENTOR — Comprehensive Classroom Exam (Units 1 & 2)</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .a4-sheet {
+    width: 210mm;
+    height: 297mm;
+    padding: 11mm 13mm 10mm 13mm;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    page-break-after: always;
+    break-after: page;
+    position: relative;
+  }
+  .a4-sheet:last-child {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  /* Formal Black & White Exam Header */
+  .exam-header-box {
+    border: 2px solid #000000;
+    padding: 8px 12px;
+    margin-bottom: 9px;
+  }
+  .header-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid #000000;
+    padding-bottom: 6px;
+    margin-bottom: 7px;
+  }
+  .brand-title {
+    font-size: 13pt;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+  }
+  .subject-meta {
+    text-align: right;
+    font-size: 9pt;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .exam-main-title {
+    text-align: center;
+    font-size: 12.5pt;
+    font-weight: 900;
+    margin: 0 0 7px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .student-fields-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.1fr;
+    gap: 8px 14px;
+    font-size: 9pt;
+    font-weight: 700;
+    border-top: 1px solid #4b5563;
+    padding-top: 6px;
+  }
+  .student-meta-sub {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.8pt;
+    font-weight: 700;
+    margin-top: 5px;
+    padding-top: 4px;
+    border-top: 1px dotted #6b7280;
+  }
+  .field-line {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+  }
+  .blank-rule {
+    flex: 1;
+    border-bottom: 1px solid #000000;
+    min-width: 40px;
+    height: 12px;
+  }
+  .instructions-strip {
+    background: #f3f4f6;
+    border: 1px solid #374151;
+    padding: 5px 10px;
+    font-size: 8.5pt;
+    margin-bottom: 10px;
+    line-height: 1.35;
+  }
+  .section-bar {
+    border-top: 2px solid #000000;
+    border-bottom: 1.5px solid #000000;
+    background: #f3f4f6;
+    padding: 4.5px 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+  }
+  .section-bar-title {
+    font-size: 10.2pt;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+  .section-bar-marks {
+    font-size: 9.2pt;
+    font-weight: 800;
+  }
+  .cont-label {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #374151;
+    border-bottom: 1px solid #9ca3af;
+    padding-bottom: 3px;
+    margin-bottom: 9px;
+    display: flex;
+    justify-content: space-between;
+  }
+  /* MCQ Questions */
+  .q-item {
+    margin-bottom: 9.5px;
+    padding-bottom: 7.5px;
+    border-bottom: 1px dotted #d1d5db;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+  }
+  .q-stem {
+    font-size: 9.8pt;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 5px;
+    display: flex;
+    gap: 6px;
+  }
+  .q-num {
+    font-weight: 900;
+    min-width: 22px;
+  }
+  .q-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 16px;
+    padding-left: 24px;
+    font-size: 9.1pt;
+    line-height: 1.32;
+  }
+  .q-opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .opt-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    font-size: 7.8pt;
+    font-weight: 800;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  /* Essay Questions */
+  .essay-item {
+    margin-bottom: 13px;
+  }
+  .essay-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .mark-pill {
+    border: 1px solid #000000;
+    padding: 1px 6px;
+    font-size: 8.2pt;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .answer-lines {
+    margin-top: 5px;
+    padding-left: 24px;
+  }
+  .answer-line {
+    border-bottom: 1px dashed #6b7280;
+    height: 22px;
+    width: 100%;
+  }
+  /* End & Footer */
+  .end-box {
+    margin-top: 10px;
+    border: 1.5px solid #000000;
+    padding: 7px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9pt;
+    font-weight: 800;
+  }
+  .sheet-footer {
+    margin-top: auto;
+    border-top: 1px solid #000000;
+    padding-top: 4px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 8pt;
+    color: #374151;
+    font-weight: 600;
+  }
+  .sheet-footer span:last-child {
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: HEADER + INSTRUCTIONS + SECTION A (Q1–Q6) -->
+<section class="a4-sheet" data-page="1">
+  <header class="exam-header-box">
+    <div class="header-top-row">
+      <div class="brand-title">THE MENTOR</div>
+      <div class="subject-meta">
+        <div>Programming &amp; Artificial Intelligence</div>
+        <div>Second Secondary (Languages) — First Term</div>
+      </div>
+    </div>
+    <h1 class="exam-main-title">Comprehensive Classroom Exam — Units 1 &amp; 2</h1>
+    <div class="student-fields-grid">
+      <div class="field-line"><span>Student Name:</span><span class="blank-rule"></span></div>
+      <div class="field-line"><span>Class:</span><span class="blank-rule"></span></div>
+      <div class="field-line"><span>Date:</span><span class="blank-rule"></span></div>
+    </div>
+    <div class="student-meta-sub">
+      <span>Duration: 45 Minutes</span>
+      <span>Scope: Unit 1 (IT &amp; Society) &amp; Unit 2 (Cybersecurity)</span>
+      <span>Total Marks: 30 Marks</span>
+    </div>
+  </header>
+
+  <div class="instructions-strip">
+    <strong>Exam Instructions:</strong> Answer all <strong>25 questions</strong> cleanly in blue or black pen. Circle the single best option (<strong>A</strong>, <strong>B</strong>, <strong>C</strong>, or <strong>D</strong>) in Section A, and write clear, concise English answers on the lines provided in Section B.
+  </div>
+
+  <div class="section-bar">
+    <span class="section-bar-title">Section A — Multiple Choice Questions (20 Questions)</span>
+    <span class="section-bar-marks">20 × 1 = 20 Marks</span>
+  </div>
+
+  <div>
+    
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">1.</span>
+        <span class="q-text">Which of the following options represents the main technology or event associated with the 1970s and 1980s?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>The emergence of smartphones</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>The widespread use of personal computers (PCs)</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>The spread of cloud computing</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>The availability of the Internet for commercial use and the emergence of the World Wide Web</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">2.</span>
+        <span class="q-text">What is Machine Learning in the context of the hierarchy of AI technologies?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>A branch of Artificial Intelligence in which models learn patterns from data.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>A style that relies exclusively on unconnected neural networks.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>A system for generating images and videos exclusively without training data.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>A set of strictly programmed and fixed rules.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">3.</span>
+        <span class="q-text">Which of the following industrial sectors is associated with the task of Optimization of delivery routes?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Healthcare</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Agriculture</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Manufacturing</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Logistics</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">4.</span>
+        <span class="q-text">As semiconductor engineers try to shrink transistors even further, which pair of physical phenomena limits continued miniaturization under Moore’s Law?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Cloud synchronization delay and slow Internet bandwidth</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Virtual reality immersion and digital overlay distortion</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Algorithmic bias and unrepresentative training samples</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Quantum tunneling effect and unintentional leakage current</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">5.</span>
+        <span class="q-text">Which of the following technologies is primarily used to encrypt session data quickly and efficiently after the handshake and security agreement have been completed?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Public-key cryptography</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Symmetric cryptography</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Digital signature</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Digital certificate</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">6.</span>
+        <span class="q-text">Among the fundamental principles of AI ethics, which principle requires avoiding unfair discrimination against any specific individual or group?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Transparency</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Accountability</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Fairness</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Privacy Protection</span></div>
+      </div>
+    </div>
+  
+  </div>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Programming &amp; AI • Grade 11 (Languages)</span>
+    <span>Student Copy — Comprehensive Exam (Units 1 &amp; 2)</span>
+    <span>Page 1 of 4</span>
+  </footer>
+</section>
+
+<!-- PAGE 2: SECTION A CONTINUED (Q7–Q13) -->
+<section class="a4-sheet" data-page="2">
+  <div class="cont-label">
+    <span>Section A — Multiple Choice Questions (Continued)</span>
+    <span>Questions 7 – 13</span>
+  </div>
+
+  <div>
+    
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">7.</span>
+        <span class="q-text">Which of the following represents the main task of Artificial Intelligence in the agricultural sector?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Optimization of delivery routes</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Predicting harvest time and detecting pests and diseases</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Product quality inspection and predictive maintenance</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Analyzing medical images and discovering drugs</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">8.</span>
+        <span class="q-text">An email provider notices that spammers keep changing their wording, making manual fixed keyword rules ineffective. Why does switching to Machine Learning solve this problem more effectively?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Because traditional rules require deep neural networks with millions of sensors.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Because Machine Learning completely eliminates the need for any training examples.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Because Machine Learning models learn patterns directly from labeled examples to classify new unseen emails.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Because Machine Learning slows down the processor to inspect one word per hour.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">9.</span>
+        <span class="q-text">What is meant by the term “Impact” in the context of risk assessment?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>The likelihood of the event occurring.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>The amount of harm if the risk occurs.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>The speed of response to the security incident.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>The number of times the incident has occurred.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">10.</span>
+        <span class="q-text">Which technology helps the browser verify the identity of the server and the certificate’s association with the domain name it is connecting to?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Symmetric cryptography</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Digital signature</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Digital certificate</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Two-factor authentication</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">11.</span>
+        <span class="q-text">What is the term used for a system or program that monitors network traffic and allows or blocks it according to specific security rules?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Virtual Private Network (VPN)</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Demilitarized Zone (DMZ)</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Firewall</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Zero Trust Approach</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">12.</span>
+        <span class="q-text">Which of the following represents the most appropriate and common use of a Virtual Private Network (VPN) in modern work environments?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Securely connecting to the organization’s network from home or while traveling and working remotely.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Protecting endpoint devices from viruses and automatically removing them without additional software.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Monitoring local network traffic and blocking spam email.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Providing platforms that allow users to publish and share content at very high speeds.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">13.</span>
+        <span class="q-text">A self-driving vehicle detects a pedestrian stepping onto the road. Why must the vehicle process camera and sensor data using onboard Edge Computing instead of waiting for a remote Cloud server decision?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Because even a small network transmission delay can increase accident risk, whereas edge computing processes data instantly on the vehicle.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Because cloud servers cannot store images and only support text messaging.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Because edge computing uses quantum superposition to replace vehicle sensors completely.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Because cloud computing disables all cameras inside autonomous cars.</span></div>
+      </div>
+    </div>
+  
+  </div>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Programming &amp; AI • Grade 11 (Languages)</span>
+    <span>Student Copy — Comprehensive Exam (Units 1 &amp; 2)</span>
+    <span>Page 2 of 4</span>
+  </footer>
+</section>
+
+<!-- PAGE 3: SECTION A CONTINUED (Q14–Q20) -->
+<section class="a4-sheet" data-page="3">
+  <div class="cont-label">
+    <span>Section A — Multiple Choice Questions (Continued)</span>
+    <span>Questions 14 – 20</span>
+  </div>
+
+  <div>
+    
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">14.</span>
+        <span class="q-text">Why does an HTTPS connection combine BOTH public-key cryptography and symmetric cryptography rather than using public-key cryptography for the entire session?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Public-key cryptography only works without a browser, while symmetric encryption does not use keys.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Symmetric cryptography verifies domain names, while public-key cryptography stores bank passwords.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Public-key cryptography removes the need for a TLS handshake or digital certificate.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Public-key cryptography safely exchanges the shared key during the handshake, while symmetric cryptography encrypts the remaining data much faster.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">15.</span>
+        <span class="q-text">In an Artificial Neural Network (ANN), what actually changes during the training phase so that the network improves its predictions on new inputs?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>The monitor brightness and keyboard layout</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>The physical location of the computer inside the room</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>The connection weights linking artificial neurons across layers</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>The fixed explicit if-else rules written manually by the user</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">16.</span>
+        <span class="q-text">An employee connects their laptop to the company’s internal office Wi-Fi and requests access to a confidential financial database. According to the Zero Trust Approach, how should the system respond?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Grant full database access automatically because the laptop is physically inside the security perimeter.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Route the internal employee through the public DMZ web server without checking credentials.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Block every internal connection permanently even for authorized staff.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Verify the user’s identity, device condition, and access permissions before allowing access, rather than trusting internal location automatically.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">17.</span>
+        <span class="q-text">A hospital uses an AI image-diagnosis tool to highlight suspicious areas on chest X-rays. What is the safest and most appropriate way for the hospital to use this AI tool?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Use the AI analysis as a diagnostic aid while relying on qualified physicians’ human judgment for the final decision.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Allow the AI system to prescribe medication automatically without any doctor reviewing the scan.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Stop checking patient privacy rules because medical AI systems never make mistakes.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Replace all hospital doctors immediately because AI excels at ethical and value judgments.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">18.</span>
+        <span class="q-text">A bank’s AI loan model rejects an applicant, yet neither the developer nor the loan officer can explain which factors caused the rejection. Which problem does this illustrate, and which approach directly addresses it?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Hallucination — addressed by faster quantum microprocessors</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Copyright violation — addressed by replacing text with QR codes</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Cashless payment failure — addressed by disabling online learning</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>The Black Box problem — addressed by Explainable AI (XAI) and Transparency</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">19.</span>
+        <span class="q-text">The stage used to limit the spread of damage and isolate the affected part is called:</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Preparation.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Containment.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Recovery.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Eradication.</span></div>
+      </div>
+    </div>
+  
+    <div class="q-item">
+      <div class="q-stem">
+        <span class="q-num">20.</span>
+        <span class="q-text">In the simplified Risk Assessment Matrix, how is the level (size) of a risk calculated, and which category receives top priority?</span>
+      </div>
+      <div class="q-options">
+        <div class="q-opt"><span class="opt-circle">A</span> <span>Impact × Likelihood; risks with High Impact and High Likelihood are prioritized first.</span></div>
+        <div class="q-opt"><span class="opt-circle">B</span> <span>Impact + Likelihood; risks with Low Impact and High Likelihood are ignored permanently.</span></div>
+        <div class="q-opt"><span class="opt-circle">C</span> <span>Impact ÷ Likelihood; risks with Low Impact and Low Likelihood are addressed first.</span></div>
+        <div class="q-opt"><span class="opt-circle">D</span> <span>Impact − Likelihood; only risks that have already occurred three times are assessed.</span></div>
+      </div>
+    </div>
+  
+  </div>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Programming &amp; AI • Grade 11 (Languages)</span>
+    <span>Student Copy — Comprehensive Exam (Units 1 &amp; 2)</span>
+    <span>Page 3 of 4</span>
+  </footer>
+</section>
+
+<!-- PAGE 4: SECTION B — ESSAY QUESTIONS (Q21–Q25) -->
+<section class="a4-sheet" data-page="4">
+  <div class="section-bar">
+    <span class="section-bar-title">Section B — Short Essay Questions (5 Questions)</span>
+    <span class="section-bar-marks">5 × 2 = 10 Marks</span>
+  </div>
+
+  <div>
+    
+    <div class="essay-item">
+      <div class="essay-head">
+        <div class="q-stem">
+          <span class="q-num">21.</span>
+          <span class="q-text">Suppose a farmer wants to use an AI system to distinguish between images of healthy crops and those affected by diseases. Explain what type of data the system needs for training, and identify one factor that could cause its prediction to be incorrect.</span>
+        </div>
+        <span class="mark-pill">[2 Marks]</span>
+      </div>
+      <div class="answer-lines">
+        <div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div>
+      </div>
+    </div>
+  
+    <div class="essay-item">
+      <div class="essay-head">
+        <div class="q-stem">
+          <span class="q-num">22.</span>
+          <span class="q-text">Briefly compare Augmented Reality (AR) and Virtual Reality (VR) in terms of their definitions and how they work.</span>
+        </div>
+        <span class="mark-pill">[2 Marks]</span>
+      </div>
+      <div class="answer-lines">
+        <div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div>
+      </div>
+    </div>
+  
+    <div class="essay-item">
+      <div class="essay-head">
+        <div class="q-stem">
+          <span class="q-num">23.</span>
+          <span class="q-text">Compare briefly the concepts of responsibility and accountability in the context of artificial intelligence systems.</span>
+        </div>
+        <span class="mark-pill">[2 Marks]</span>
+      </div>
+      <div class="answer-lines">
+        <div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div>
+      </div>
+    </div>
+  
+    <div class="essay-item">
+      <div class="essay-head">
+        <div class="q-stem">
+          <span class="q-num">24.</span>
+          <span class="q-text">Distinguish between the roles of Symmetric cryptography and public-key cryptography during an HTTPS connection.</span>
+        </div>
+        <span class="mark-pill">[2 Marks]</span>
+      </div>
+      <div class="answer-lines">
+        <div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div>
+      </div>
+    </div>
+  
+    <div class="essay-item">
+      <div class="essay-head">
+        <div class="q-stem">
+          <span class="q-num">25.</span>
+          <span class="q-text">A school’s server is infected by malware that spreads across the internal network. Give two reasons why the IT team must complete Containment and Eradication BEFORE performing Recovery from clean backups.</span>
+        </div>
+        <span class="mark-pill">[2 Marks]</span>
+      </div>
+      <div class="answer-lines">
+        <div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div><div class="answer-line"></div>
+      </div>
+    </div>
+  
+  </div>
+
+  <div class="end-box">
+    <span>*** End of Questions — Best of Luck ***</span>
+    <span>Score: &nbsp; Sec A: ____ / 20 &nbsp;|&nbsp; Sec B: ____ / 10 &nbsp;|&nbsp; Total: ____ / 30</span>
+  </div>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Programming &amp; AI • Grade 11 (Languages)</span>
+    <span>Student Copy — Comprehensive Exam (Units 1 &amp; 2)</span>
+    <span>Page 4 of 4</span>
+  </footer>
+</section>
+
+</body>
+</html>

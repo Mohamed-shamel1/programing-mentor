@@ -1,0 +1,389 @@
+/**
+ * Lesson 4-1: Types and Characteristics of Media — Dedicated Extension Styles
+ * Pairs with lesson33.css (Warm Cream #fcfbf7 + Deep Navy #0b152f academic system)
+ */
+
+.l41-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.l41-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 7px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.12s ease, opacity 0.15s ease;
+}
+
+.l41-cta-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.l41-cta-btn.amber {
+  background: #b45309;
+  border-color: #f59e0b;
+}
+
+.l41-cta-btn.teal {
+  background: #0f766e;
+  border-color: #14b8a6;
+}
+
+.l41-cta-btn.lg {
+  padding: 10px 18px;
+  font-size: 0.88rem;
+}
+
+/* Key Terms Strip */
+.l41-terms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.l41-term-chip {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 3.5px solid #0284c7;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.l41-term-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+
+.l41-term-name {
+  font-weight: 800;
+  color: #0369a1;
+}
+
+.l41-term-ar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #475569;
+  direction: rtl;
+}
+
+/* Direction Pills */
+.l41-dir-pill {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.l41-dir-pill.one-way {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.l41-dir-pill.hybrid {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #7dd3fc;
+}
+
+.l41-dir-pill.two-way {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+/* Strengths & Constraints Split Panels */
+.l41-sc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.l41-sc-panel {
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.l41-sc-panel.strengths {
+  background: #f0fdf4;
+  border: 1.5px solid #86efac;
+}
+
+.l41-sc-panel.constraints {
+  background: #fef2f2;
+  border: 1.5px solid #fca5a5;
+}
+
+.l41-sc-title {
+  margin: 0 0 2px;
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.l41-sc-panel.strengths .l41-sc-title {
+  color: #065f46;
+}
+
+.l41-sc-panel.constraints .l41-sc-title {
+  color: #991b1b;
+}
+
+.l41-sc-item {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.l41-sc-item-title {
+  font-weight: 800;
+  font-size: 0.88rem;
+  margin-bottom: 2px;
+}
+
+.l41-sc-panel.strengths .l41-sc-item-title {
+  color: #047857;
+}
+
+.l41-sc-panel.constraints .l41-sc-item-title {
+  color: #b91c1c;
+}
+
+.l41-sc-item-en {
+  font-size: 0.86rem;
+  color: #1e293b;
+  line-height: 1.48;
+}
+
+.l41-sc-item-ar {
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.84rem;
+  color: #475569;
+  direction: rtl;
+  text-align: right;
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+/* Pause & Think Callout */
+.l41-pause-box {
+  margin-top: auto;
+  background: #fffbeb;
+  border: 1.5px solid #fbbf24;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.l41-pause-btn {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid #d97706;
+  background: #ffffff;
+  color: #b45309;
+  font-weight: 700;
+  font-size: 0.8rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.l41-pause-btn:hover {
+  background: #fef3c7;
+}
+
+/* Combining Media Flow */
+.l41-mix-box {
+  background: #eff6ff;
+  border: 1.5px solid #93c5fd;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.l41-mix-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.l41-mix-card {
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  border-top: 3.5px solid #2563eb;
+  border-radius: 9px;
+  padding: 12px;
+}
+
+/* Worked Example */
+.l41-worked-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.l41-worked-row {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 9px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.l41-mark-pill {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.l41-mark-pill.true {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.l41-mark-pill.false {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Think as an Engineer Box */
+.l41-engineer-box {
+  background: #f0fdf4;
+  border: 1.5px solid #4ade80;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+/* Interactive Media-Mix Lab */
+.l41-lab-body {
+  padding: 18px;
+  background: #fcfbf7;
+}
+
+.l41-scenario-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.l41-scenario-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.l41-scenario-pill.active {
+  background: #0b152f;
+  border-color: #0b152f;
+  color: #ffffff;
+}
+
+.l41-channel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+
+.l41-channel-btn {
+  padding: 10px 12px;
+  border-radius: 9px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.l41-channel-btn:hover {
+  border-color: #0284c7;
+  background: #f0f9ff;
+}
+
+.l41-channel-btn.selected {
+  border-color: #0284c7;
+  background: #e0f2fe;
+  color: #0369a1;
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.15);
+}
+
+/* Summary Dark Takeaway */
+.l41-takeaway-banner {
+  background: #0b152f;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+.l41-tip-item {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0284c7;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .l33-hero {
+    grid-template-columns: 1fr;
+  }
+  .l33-objectives-grid,
+  .l41-terms-grid,
+  .l41-sc-grid,
+  .l41-mix-steps,
+  .l41-channel-grid {
+    grid-template-columns: 1fr;
+  }
+  .l33-paper {
+    padding: 20px 16px;
+  }
+}

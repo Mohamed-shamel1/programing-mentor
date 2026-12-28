@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<title>THE MENTOR — Teacher Answer Key & Rubric (Units 1 & 2)</title>
+<style>
+  
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .a4-sheet {
+    width: 210mm;
+    height: 297mm;
+    padding: 11mm 13mm 10mm 13mm;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    page-break-after: always;
+    break-after: page;
+    position: relative;
+  }
+  .a4-sheet:last-child {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  /* Formal Black & White Exam Header */
+  .exam-header-box {
+    border: 2px solid #000000;
+    padding: 8px 12px;
+    margin-bottom: 9px;
+  }
+  .header-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid #000000;
+    padding-bottom: 6px;
+    margin-bottom: 7px;
+  }
+  .brand-title {
+    font-size: 13pt;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+  }
+  .subject-meta {
+    text-align: right;
+    font-size: 9pt;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .exam-main-title {
+    text-align: center;
+    font-size: 12.5pt;
+    font-weight: 900;
+    margin: 0 0 7px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .student-fields-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.1fr;
+    gap: 8px 14px;
+    font-size: 9pt;
+    font-weight: 700;
+    border-top: 1px solid #4b5563;
+    padding-top: 6px;
+  }
+  .student-meta-sub {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.8pt;
+    font-weight: 700;
+    margin-top: 5px;
+    padding-top: 4px;
+    border-top: 1px dotted #6b7280;
+  }
+  .field-line {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+  }
+  .blank-rule {
+    flex: 1;
+    border-bottom: 1px solid #000000;
+    min-width: 40px;
+    height: 12px;
+  }
+  .instructions-strip {
+    background: #f3f4f6;
+    border: 1px solid #374151;
+    padding: 5px 10px;
+    font-size: 8.5pt;
+    margin-bottom: 10px;
+    line-height: 1.35;
+  }
+  .section-bar {
+    border-top: 2px solid #000000;
+    border-bottom: 1.5px solid #000000;
+    background: #f3f4f6;
+    padding: 4.5px 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 9px;
+  }
+  .section-bar-title {
+    font-size: 10.2pt;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+  .section-bar-marks {
+    font-size: 9.2pt;
+    font-weight: 800;
+  }
+  .cont-label {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #374151;
+    border-bottom: 1px solid #9ca3af;
+    padding-bottom: 3px;
+    margin-bottom: 9px;
+    display: flex;
+    justify-content: space-between;
+  }
+  /* MCQ Questions */
+  .q-item {
+    margin-bottom: 9.5px;
+    padding-bottom: 7.5px;
+    border-bottom: 1px dotted #d1d5db;
+  }
+  .q-item:last-child {
+    border-bottom: none;
+  }
+  .q-stem {
+    font-size: 9.8pt;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 5px;
+    display: flex;
+    gap: 6px;
+  }
+  .q-num {
+    font-weight: 900;
+    min-width: 22px;
+  }
+  .q-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 16px;
+    padding-left: 24px;
+    font-size: 9.1pt;
+    line-height: 1.32;
+  }
+  .q-opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .opt-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 15px;
+    border: 1px solid #000000;
+    border-radius: 50%;
+    font-size: 7.8pt;
+    font-weight: 800;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  /* Essay Questions */
+  .essay-item {
+    margin-bottom: 13px;
+  }
+  .essay-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .mark-pill {
+    border: 1px solid #000000;
+    padding: 1px 6px;
+    font-size: 8.2pt;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .answer-lines {
+    margin-top: 5px;
+    padding-left: 24px;
+  }
+  .answer-line {
+    border-bottom: 1px dashed #6b7280;
+    height: 22px;
+    width: 100%;
+  }
+  /* End & Footer */
+  .end-box {
+    margin-top: 10px;
+    border: 1.5px solid #000000;
+    padding: 7px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9pt;
+    font-weight: 800;
+  }
+  .sheet-footer {
+    margin-top: auto;
+    border-top: 1px solid #000000;
+    padding-top: 4px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 8pt;
+    color: #374151;
+    font-weight: 600;
+  }
+  .sheet-footer span:last-child {
+    white-space: nowrap;
+  }
+
+  .ak-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.2pt;
+    margin-bottom: 8px;
+  }
+  .ak-table th {
+    background: #e5e7eb;
+    color: #000000;
+    border: 1px solid #000000;
+    padding: 4px 5px;
+    text-align: left;
+    font-weight: 900;
+  }
+  .ak-table td {
+    border: 1px solid #4b5563;
+    padding: 3.5px 5px;
+    vertical-align: top;
+    line-height: 1.28;
+  }
+  .ak-table tr:nth-child(even) td {
+    background: #f9fafb;
+  }
+  .ans-badge {
+    display: inline-block;
+    border: 1.5px solid #000000;
+    padding: 0 5px;
+    font-weight: 900;
+    font-size: 8.4pt;
+    background: #ffffff;
+  }
+  .essay-key-card {
+    border: 1px solid #000000;
+    padding: 7px 10px;
+    margin-bottom: 9px;
+  }
+  .essay-key-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8pt;
+    font-weight: 800;
+    background: #f3f4f6;
+    border-bottom: 1px solid #9ca3af;
+    padding: 3px 6px;
+    margin: -7px -10px 6px -10px;
+  }
+  .essay-key-q {
+    font-size: 9pt;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+  .essay-key-model {
+    font-size: 8.6pt;
+    line-height: 1.34;
+    margin-bottom: 4px;
+  }
+  .essay-key-rubric {
+    font-size: 8.2pt;
+    border-top: 1px dashed #6b7280;
+    padding-top: 3px;
+    line-height: 1.32;
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: TEACHER HEADER + BLUEPRINT + MCQ KEY (Q1–Q10) -->
+<section class="a4-sheet" data-page="1">
+  <header class="exam-header-box" style="margin-bottom: 7px;">
+    <div class="header-top-row" style="margin-bottom: 5px; padding-bottom: 4px;">
+      <div class="brand-title">THE MENTOR — TEACHER ANSWER KEY</div>
+      <div class="subject-meta">
+        <div>Programming &amp; AI • Second Secondary (Languages)</div>
+        <div>Duration: 45 Mins | Total: 30 Marks (20 MCQ + 5 Essay)</div>
+      </div>
+    </div>
+    <h1 class="exam-main-title" style="margin-bottom: 2px; font-size: 11.5pt;">
+      Answer Key, Marking Rubric, Blueprint &amp; Source Verification — Units 1 &amp; 2
+    </h1>
+  </header>
+
+  <div class="section-bar" style="margin-bottom: 6px;">
+    <span class="section-bar-title">1. Exam Blueprint &amp; Source Audit Summary</span>
+    <span class="section-bar-marks">8 Easy • 12 Medium • 5 Hard | 15 Official • 10 New</span>
+  </div>
+
+  <table class="ak-table">
+    <thead>
+      <tr>
+        <th style="width: 39%;">Lesson (Official Textbook Units 1 &amp; 2)</th>
+        <th style="width: 19%;">MCQ (1 Mark ea.)</th>
+        <th style="width: 11%;">Essay (2 ea.)</th>
+        <th style="width: 15%;">Total Qs &amp; Marks</th>
+        <th style="width: 16%;">Source Split</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Lesson 1-1: IT Development & Social Transformation</strong></td><td>Q1, Q4, Q13</td><td>Q22</td><td>4 (5 Marks)</td><td>2 Off + 2 New</td></tr><tr><td><strong>Lesson 1-2: How AI Works</strong></td><td>Q2, Q8, Q15</td><td>Q21</td><td>4 (5 Marks)</td><td>2 Off + 2 New</td></tr><tr><td><strong>Lesson 1-3: AI in Daily Life and Industry</strong></td><td>Q3, Q7, Q17</td><td>—</td><td>3 (3 Marks)</td><td>2 Off + 1 New</td></tr><tr><td><strong>Lesson 1-4: Ethical Issues with AI</strong></td><td>Q6, Q18</td><td>Q23</td><td>3 (4 Marks)</td><td>2 Off + 1 New</td></tr><tr><td><strong>Lesson 2-1: Cryptography & Authentication</strong></td><td>Q5, Q10, Q14</td><td>Q24</td><td>4 (5 Marks)</td><td>3 Off + 1 New</td></tr><tr><td><strong>Lesson 2-2: Network Security Design</strong></td><td>Q11, Q12, Q16</td><td>—</td><td>3 (3 Marks)</td><td>2 Off + 1 New</td></tr><tr><td><strong>Lesson 2-3: Incident Response & Risk Management</strong></td><td>Q9, Q19, Q20</td><td>Q25</td><td>4 (5 Marks)</td><td>2 Off + 2 New</td></tr>
+      <tr style="font-weight: 900; background: #e5e7eb;">
+        <td>TOTALS (Units 1 &amp; 2 Verified)</td>
+        <td>20 MCQs (A:5 B:5 C:5 D:5)</td>
+        <td>5 Essays</td>
+        <td>25 Qs / 30 Marks</td>
+        <td>15 Off + 10 New</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="section-bar" style="margin-bottom: 6px;">
+    <span class="section-bar-title">2. Section A — Multiple Choice Answer Key (Questions 1 – 10)</span>
+    <span class="section-bar-marks">1 Mark Each</span>
+  </div>
+
+  <table class="ak-table">
+    <thead>
+      <tr>
+        <th style="width: 5%;">Q#</th>
+        <th style="width: 7%;">Ans</th>
+        <th style="width: 8%;">Lesson</th>
+        <th style="width: 10%;">Difficulty</th>
+        <th style="width: 34%;">Source &amp; Printed Page Verification</th>
+        <th style="width: 36%;">Key Concept &amp; Rationale</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+            <td><strong>Q1</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">B</span></td>
+            <td>1-1</td>
+            <td>Easy</td>
+            <td><strong>Official Ministry</strong><br/>p. 3 — Lesson 1-1, First Period PT</td>
+            <td>Personal computers (PCs) became widespread in the 1970s–1980s; WWW was 1990s; smartphones 2000s; cloud 2010s+.</td>
+          </tr><tr>
+            <td><strong>Q2</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">A</span></td>
+            <td>1-2</td>
+            <td>Easy</td>
+            <td><strong>Official Ministry</strong><br/>p. 10 — Lesson 1-2, First Period PT</td>
+            <td>Machine Learning is a subfield of AI in which models automatically learn patterns from training data.</td>
+          </tr><tr>
+            <td><strong>Q3</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">D</span></td>
+            <td>1-3</td>
+            <td>Easy</td>
+            <td><strong>Official Ministry</strong><br/>p. 18 — Lesson 1-3, First Period HW</td>
+            <td>Logistics uses AI for demand forecasting and optimization of delivery routes.</td>
+          </tr><tr>
+            <td><strong>Q4</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">D</span></td>
+            <td>1-1</td>
+            <td>Medium</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (p. 6: Moore’s Law Physical Limits)</td>
+            <td>Textbook p. 6 explicitly cites the quantum tunneling effect (electrons slipping through barriers) and leakage current.</td>
+          </tr><tr>
+            <td><strong>Q5</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">B</span></td>
+            <td>2-1</td>
+            <td>Hard</td>
+            <td><strong>Official Ministry</strong><br/>p. 30 — Lesson 2-1, First Period PT</td>
+            <td>Public-key cryptography establishes the shared secret during the handshake, then fast symmetric cryptography encrypts the ongoing session data.</td>
+          </tr><tr>
+            <td><strong>Q6</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">C</span></td>
+            <td>1-4</td>
+            <td>Easy</td>
+            <td><strong>Official Ministry</strong><br/>p. 25 — Lesson 1-4, Second Period HW</td>
+            <td>Fairness is defined in Textbook p. 28 as not unjustly discriminating against any particular person or group.</td>
+          </tr><tr>
+            <td><strong>Q7</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">B</span></td>
+            <td>1-3</td>
+            <td>Medium</td>
+            <td><strong>Official Ministry</strong><br/>p. 18 — Lesson 1-3, Second Period PT</td>
+            <td>Precision agriculture applies AI to drone/sensor imagery to predict harvest timing and detect pests or crop diseases early.</td>
+          </tr><tr>
+            <td><strong>Q8</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">C</span></td>
+            <td>1-2</td>
+            <td>Medium</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (p. 14: Traditional Programming vs. Machine Learning)</td>
+            <td>Instead of hand-coding every explicit rule, ML learns patterns from labeled spam/ham datasets to generalize to new emails.</td>
+          </tr><tr>
+            <td><strong>Q9</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">B</span></td>
+            <td>2-3</td>
+            <td>Medium</td>
+            <td><strong>Official Ministry</strong><br/>p. 45 — Lesson 2-3, Second Period HW</td>
+            <td>In Risk Assessment, Impact measures the magnitude of harm/damage caused if the threat materializes.</td>
+          </tr><tr>
+            <td><strong>Q10</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">C</span></td>
+            <td>2-1</td>
+            <td>Medium</td>
+            <td><strong>Official Ministry</strong><br/>p. 31 — Lesson 2-1, Second Period PT</td>
+            <td>During the TLS handshake, the browser inspects the server’s digital certificate to confirm its identity and domain ownership.</td>
+          </tr>
+    </tbody>
+  </table>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Teacher Answer Key &amp; Verification Report</span>
+    <span>DO NOT DISTRIBUTE TO STUDENTS</span>
+    <span>Page 1 of 3</span>
+  </footer>
+</section>
+
+<!-- PAGE 2: MCQ KEY (Q11–Q20) + START OF ESSAY KEY (Q21) -->
+<section class="a4-sheet" data-page="2">
+  <div class="section-bar" style="margin-bottom: 6px;">
+    <span class="section-bar-title">2. Section A — Multiple Choice Answer Key (Questions 11 – 20)</span>
+    <span class="section-bar-marks">1 Mark Each</span>
+  </div>
+
+  <table class="ak-table" style="margin-bottom: 12px;">
+    <thead>
+      <tr>
+        <th style="width: 5%;">Q#</th>
+        <th style="width: 7%;">Ans</th>
+        <th style="width: 8%;">Lesson</th>
+        <th style="width: 10%;">Difficulty</th>
+        <th style="width: 34%;">Source &amp; Printed Page Verification</th>
+        <th style="width: 36%;">Key Concept &amp; Rationale</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+            <td><strong>Q11</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">C</span></td>
+            <td>2-2</td>
+            <td>Easy</td>
+            <td><strong>Official Ministry</strong><br/>p. 36 — Lesson 2-2, First Period PT</td>
+            <td>A Firewall monitors incoming/outgoing network traffic and permits or blocks packets based on defined rules.</td>
+          </tr><tr>
+            <td><strong>Q12</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">A</span></td>
+            <td>2-2</td>
+            <td>Medium</td>
+            <td><strong>Official Ministry</strong><br/>p. 37 — Lesson 2-2, First Period HW</td>
+            <td>A VPN creates an encrypted logical private tunnel over a public network so remote employees can access company resources safely.</td>
+          </tr><tr>
+            <td><strong>Q13</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">A</span></td>
+            <td>1-1</td>
+            <td>Hard</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (p. 7: Autonomous Driving & Edge Computing)</td>
+            <td>Autonomous driving requires immediate local decisions on the device via Edge Computing because network round-trip latency to the cloud creates safety hazards.</td>
+          </tr><tr>
+            <td><strong>Q14</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">D</span></td>
+            <td>2-1</td>
+            <td>Medium</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (pp. 34–35: Hybrid Encryption in HTTPS)</td>
+            <td>Public-key cryptography solves key exchange over an open network, while symmetric encryption handles bulk traffic quickly and efficiently.</td>
+          </tr><tr>
+            <td><strong>Q15</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">C</span></td>
+            <td>1-2</td>
+            <td>Medium</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (p. 15: Artificial Neural Networks)</td>
+            <td>During ANN training, connection weights between neurons across input, hidden, and output layers are adjusted based on training errors.</td>
+          </tr><tr>
+            <td><strong>Q16</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">D</span></td>
+            <td>2-2</td>
+            <td>Hard</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (pp. 44–45: Zero Trust Approach)</td>
+            <td>Zero Trust assumes no implicit trust based on internal network location; every request requires continuous identity, device, and permission verification.</td>
+          </tr><tr>
+            <td><strong>Q17</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">A</span></td>
+            <td>1-3</td>
+            <td>Medium</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (pp. 20, 22–23: AI Capabilities & Human Judgment)</td>
+            <td>AI excels at pattern recognition in medical images, but human judgment and verification remain essential for final high-stakes clinical decisions.</td>
+          </tr><tr>
+            <td><strong>Q18</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">D</span></td>
+            <td>1-4</td>
+            <td>Hard</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (pp. 28–29: Black Box & XAI / Ethics)</td>
+            <td>Opaque AI decision-making is the Black Box problem; Explainable AI (XAI) reveals the factors behind decisions to support Transparency.</td>
+          </tr><tr>
+            <td><strong>Q19</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">B</span></td>
+            <td>2-3</td>
+            <td>Easy</td>
+            <td><strong>Official Ministry</strong><br/>p. 46 — Lesson 2-3, Third Period Model A</td>
+            <td>Containment isolates compromised systems (e.g., disconnecting from the network) to stop damage from spreading.</td>
+          </tr><tr>
+            <td><strong>Q20</strong></td>
+            <td style="text-align:center;"><span class="ans-badge">A</span></td>
+            <td>2-3</td>
+            <td>Easy</td>
+            <td><strong>New (Textbook-Based)</strong><br/>Official Textbook (pp. 51–53: Risk Assessment Matrix)</td>
+            <td>Textbook p. 53 defines Risk Size = Impact × Likelihood, prioritizing High Impact & High Likelihood risks first.</td>
+          </tr>
+    </tbody>
+  </table>
+
+  <div class="section-bar" style="margin-bottom: 8px;">
+    <span class="section-bar-title">3. Section B — Suggested Essay Model Answers &amp; Rubric (Q21)</span>
+    <span class="section-bar-marks">2 Marks Each (Total 10)</span>
+  </div>
+
+  <div class="essay-key-card">
+        <div class="essay-key-meta">
+          <span>Question 21 (2 Marks) • Lesson 1-2 • Medium</span>
+          <span>Official Ministry: p. 12 — Lesson 1-2, Second Period HW #1</span>
+        </div>
+        <div class="essay-key-q">Suppose a farmer wants to use an AI system to distinguish between images of healthy crops and those affected by diseases. Explain what type of data the system needs for training, and identify one factor that could cause its prediction to be incorrect.</div>
+        <div class="essay-key-model"><strong>Suggested Model Answer:</strong> The AI system needs labeled training images containing sufficient, diverse examples of both healthy crops and diseased crops (covering different crop varieties, growth stages, and disease types). Predictions may be incorrect if the training data is insufficient, biased/unrepresentative (e.g., missing a specific disease), or if new field photos differ in lighting or image quality.</div>
+        <div class="essay-key-rubric">
+          <strong>Marking Rubric (2 Marks):</strong><br/>
+          • 1 mark: Identifies labeled, representative images of both healthy and diseased crops as required training data.<br/>
+          • 1 mark: States a valid error cause (e.g., insufficient/unrepresentative training data, unseen disease type, or poor lighting/image quality).
+        </div>
+      </div>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Teacher Answer Key &amp; Verification Report</span>
+    <span>DO NOT DISTRIBUTE TO STUDENTS</span>
+    <span>Page 2 of 3</span>
+  </footer>
+</section>
+
+<!-- PAGE 3: ESSAY MODEL ANSWERS & RUBRICS (Q22–Q25) -->
+<section class="a4-sheet" data-page="3">
+  <div class="section-bar" style="margin-bottom: 8px;">
+    <span class="section-bar-title">3. Section B — Suggested Essay Model Answers &amp; Rubric (Q22 – Q25)</span>
+    <span class="section-bar-marks">2 Marks Each</span>
+  </div>
+
+  <div class="essay-key-card">
+        <div class="essay-key-meta">
+          <span>Question 22 (2 Marks) • Lesson 1-1 • Easy</span>
+          <span>Official Ministry: p. 4 — Lesson 1-1, Second Period PT #2</span>
+        </div>
+        <div class="essay-key-q">Briefly compare Augmented Reality (AR) and Virtual Reality (VR) in terms of their definitions and how they work.</div>
+        <div class="essay-key-model"><strong>Suggested Model Answer:</strong> Augmented Reality (AR) overlays digital information or virtual elements onto real-world images/scenes seen by the user (so the real world remains visible). In contrast, Virtual Reality (VR) places and immerses the user inside a completely computer-generated virtual environment that replaces the physical surroundings.</div>
+        <div class="essay-key-rubric">
+          <strong>Marking Rubric (2 Marks):</strong><br/>
+          • 1 mark: Correctly defines AR as adding/overlaying digital elements onto real-world scenes.<br/>
+          • 1 mark: Correctly defines VR as immersing the user in a fully computer-generated virtual environment.
+        </div>
+      </div><div class="essay-key-card">
+        <div class="essay-key-meta">
+          <span>Question 23 (2 Marks) • Lesson 1-4 • Medium</span>
+          <span>Official Ministry: p. 25 — Lesson 1-4, Second Period PT #2</span>
+        </div>
+        <div class="essay-key-q">Compare briefly the concepts of responsibility and accountability in the context of artificial intelligence systems.</div>
+        <div class="essay-key-model"><strong>Suggested Model Answer:</strong> Responsibility defines the roles and duties assigned to each involved party—such as developers, operators, and users—when building or operating an AI system. Accountability refers to being answerable for the AI system’s decisions, actions, and harmful consequences based on those defined roles.</div>
+        <div class="essay-key-rubric">
+          <strong>Marking Rubric (2 Marks):</strong><br/>
+          • 1 mark: Explains Responsibility as defining roles and duties across parties (developers, operators, users).<br/>
+          • 1 mark: Explains Accountability as being answerable for AI decisions and their consequences.
+        </div>
+      </div><div class="essay-key-card">
+        <div class="essay-key-meta">
+          <span>Question 24 (2 Marks) • Lesson 2-1 • Medium</span>
+          <span>Official Ministry: p. 30 — Lesson 2-1, First Period PT #2</span>
+        </div>
+        <div class="essay-key-q">Distinguish between the roles of Symmetric cryptography and public-key cryptography during an HTTPS connection.</div>
+        <div class="essay-key-model"><strong>Suggested Model Answer:</strong> Public-key cryptography (asymmetric) uses a public/private key pair during the initial TLS handshake to verify identity and securely exchange the shared secret key over an open network. Once agreed, Symmetric cryptography uses that single shared key to encrypt and decrypt the ongoing session data quickly and efficiently.</div>
+        <div class="essay-key-rubric">
+          <strong>Marking Rubric (2 Marks):</strong><br/>
+          • 1 mark: Explains public-key cryptography’s role in the initial TLS handshake / secure key exchange.<br/>
+          • 1 mark: Explains symmetric cryptography’s role in fast, efficient encryption of ongoing session data using the shared key.
+        </div>
+      </div><div class="essay-key-card">
+        <div class="essay-key-meta">
+          <span>Question 25 (2 Marks) • Lesson 2-3 • Hard</span>
+          <span>New (Textbook-Based): Official Textbook (pp. 51 & 53: Incident Response Order)</span>
+        </div>
+        <div class="essay-key-q">A school’s server is infected by malware that spreads across the internal network. Give two reasons why the IT team must complete Containment and Eradication BEFORE performing Recovery from clean backups.</div>
+        <div class="essay-key-model"><strong>Suggested Model Answer:</strong> First, Containment must come first to isolate the infected server and stop the malware from spreading further to healthy devices and backup destinations. Second, Eradication must completely remove the malware and its root cause before Recovery; otherwise, restoring files too early leaves the threat active in the system and the same infection will happen again.</div>
+        <div class="essay-key-rubric">
+          <strong>Marking Rubric (2 Marks):</strong><br/>
+          • 1 mark: Explains Containment isolates the affected system to prevent spread to other machines/backups.<br/>
+          • 1 mark: Explains Eradication removes the malware cause before Recovery so restored systems are not immediately re-infected.
+        </div>
+      </div>
+
+  <footer class="sheet-footer">
+    <span>THE MENTOR • Teacher Answer Key &amp; Verification Report</span>
+    <span>Note: Suggested essay answers are teacher guides, not official Ministry keys.</span>
+    <span>Page 3 of 3</span>
+  </footer>
+</section>
+
+</body>
+</html>

@@ -191,6 +191,32 @@ export const CURRICULUM_LESSONS = [
     icon: 'web',
     status: 'ready',
   },
+  {
+    id: 'lesson-4-1',
+    code: '4-1',
+    unitNumber: 4,
+    unitTitleAr: 'الوحدة الرابعة: تصميم الويب والوسائط',
+    unitTitleEn: 'Unit 4: Web and Media Design',
+    titleAr: 'الدرس 4-1: أنواع وخصائص الوسائط',
+    titleEn: 'Lesson 4-1: Types and Characteristics of Media',
+    shortTitleAr: 'الدرس 4-1: أنواع وخصائص الوسائط',
+    shortTitleEn: 'Lesson 4-1: Types of Media',
+    icon: 'perm_media',
+    status: 'ready',
+  },
+  {
+    id: 'lesson-4-2',
+    code: '4-2',
+    unitNumber: 4,
+    unitTitleAr: 'الوحدة الرابعة: تصميم الويب والوسائط',
+    unitTitleEn: 'Unit 4: Web and Media Design',
+    titleAr: 'الدرس 4-2: تصميم المعلومات وتجربة المستخدم للمواقع',
+    titleEn: 'Lesson 4-2: Information Design and User Experience for Websites',
+    shortTitleAr: 'الدرس 4-2: تصميم المعلومات وUX',
+    shortTitleEn: 'Lesson 4-2: Info Design & UX',
+    icon: 'design_services',
+    status: 'ready',
+  },
 ];
 
 export function getLesson(lessonId) {
