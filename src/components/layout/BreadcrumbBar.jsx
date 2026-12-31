@@ -185,6 +185,33 @@ export default function BreadcrumbBar({
       return crumbs;
     }
 
+    if (activeView === VIEWS.LESSON_4_3) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-3: طرق تقييم مواقع الويب', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_3_BOOKLET) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-3', view: VIEWS.LESSON_4_3 });
+      crumbs.push({ label: 'ملزمة الطباعة (3 صفحات A4)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_3_QUICK_REVISION) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-3', view: VIEWS.LESSON_4_3 });
+      crumbs.push({ label: 'المراجعة السريعة (10 أسئلة)', active: true });
+      return crumbs;
+    }
+
+    if (activeView === VIEWS.LESSON_4_3_MINISTRY_ASSESSMENTS) {
+      crumbs.push({ label: 'الوحدة الرابعة', view: VIEWS.TABLE_OF_CONTENTS });
+      crumbs.push({ label: 'الدرس 4-3', view: VIEWS.LESSON_4_3 });
+      crumbs.push({ label: 'تقييمات الوزارة (40 سؤالاً)', active: true });
+      return crumbs;
+    }
+
     if (activeView === VIEWS.UNIT_01_MASTER_SUMMARY) {
       crumbs.push({ label: 'الوحدة الأولى', view: VIEWS.TABLE_OF_CONTENTS });
       crumbs.push({ label: 'ملخص الوحدة الأولى (A4 أفقي)', active: true });

@@ -376,8 +376,66 @@ export default function TextbookTableOfContents({ onNavigate }) {
           titleEn: 'Methods for Evaluating Websites',
           pageAr: 'ص ٨٨',
           pageEn: 'p. 88',
-          view: null,
-          status: 'coming-soon',
+          view: VIEWS.LESSON_4_3,
+          ministryView: VIEWS.LESSON_4_3_MINISTRY_ASSESSMENTS,
+          status: 'available',
+          subActions: [
+            {
+              id: 'study',
+              label: '📖 Study Lesson — شرح الدرس',
+              view: VIEWS.LESSON_4_3,
+              tone: 'study',
+            },
+            {
+              id: 'booklet',
+              label: '🖨️ Printable A4 Booklet — ملزمة 3 صفحات',
+              view: VIEWS.LESSON_4_3_BOOKLET,
+              tone: 'booklet',
+            },
+            {
+              id: 'demo',
+              label: '📊 Analytics & Heuristics Lab — مختبر التقييم',
+              view: VIEWS.LESSON_4_3,
+              anchorId: 'interactive-demo',
+              tone: 'demo',
+            },
+            {
+              id: 'quick',
+              label: '⚡ Quick Revision — مراجعة سريعة (10)',
+              view: VIEWS.LESSON_4_3_QUICK_REVISION,
+              tone: 'quick',
+            },
+            {
+              id: 'ministry',
+              label: '🏛️ Ministry Assessments — تقييمات الوزارة (40)',
+              view: VIEWS.LESSON_4_3_MINISTRY_ASSESSMENTS,
+              tone: 'ministry',
+            },
+          ],
+          ministryTree: [
+            {
+              periodTitle: 'First Period (الحصة ١)',
+              links: [
+                { id: 'first_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'first_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Second Period (الحصة ٢)',
+              links: [
+                { id: 'second_period_pt', label: 'Performance Tasks (4)' },
+                { id: 'second_period_hw', label: 'Homework (4)' },
+              ],
+            },
+            {
+              periodTitle: 'Third Period (أسبوعي ٣)',
+              links: [
+                { id: 'third_period_model_a', label: 'Model A (8)' },
+                { id: 'third_period_model_b', label: 'Model B (8)' },
+                { id: 'third_period_model_c', label: 'Model C (8)' },
+              ],
+            },
+          ],
         },
         {
           num: '4-4',
@@ -418,12 +476,22 @@ export default function TextbookTableOfContents({ onNavigate }) {
           <span style={{ fontSize: '0.88rem', fontWeight: 700, color: '#475569', alignSelf: 'center' }}>
             الانتقال السريع:
           </span>
-          <a href="#toc-unit-01" className="toc-anchor-pill">
+          <button
+            type="button"
+            className="toc-anchor-pill"
+            onClick={() => document.getElementById('toc-unit-01')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+            style={{ cursor: 'pointer', fontFamily: 'inherit' }}
+          >
             <span>1️⃣ الوحدة الأولى</span>
-          </a>
-          <a href="#toc-unit-02" className="toc-anchor-pill">
+          </button>
+          <button
+            type="button"
+            className="toc-anchor-pill"
+            onClick={() => document.getElementById('toc-unit-02')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+            style={{ cursor: 'pointer', fontFamily: 'inherit' }}
+          >
             <span>2️⃣ الوحدة الثانية</span>
-          </a>
+          </button>
           <button
             type="button"
             className="toc-anchor-pill"
@@ -432,15 +500,30 @@ export default function TextbookTableOfContents({ onNavigate }) {
           >
             <span>📝 الامتحان الشامل (1 &amp; 2)</span>
           </button>
-          <a href="#toc-unit-03" className="toc-anchor-pill">
+          <button
+            type="button"
+            className="toc-anchor-pill"
+            onClick={() => document.getElementById('toc-unit-03')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+            style={{ cursor: 'pointer', fontFamily: 'inherit' }}
+          >
             <span>3️⃣ الوحدة الثالثة</span>
-          </a>
-          <a href="#toc-unit-04" className="toc-anchor-pill">
+          </button>
+          <button
+            type="button"
+            className="toc-anchor-pill"
+            onClick={() => document.getElementById('toc-unit-04')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+            style={{ cursor: 'pointer', fontFamily: 'inherit' }}
+          >
             <span>4️⃣ الوحدة الرابعة</span>
-          </a>
-          <a href="#toc-front-matter" className="toc-anchor-pill">
+          </button>
+          <button
+            type="button"
+            className="toc-anchor-pill"
+            onClick={() => document.getElementById('toc-front-matter')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+            style={{ cursor: 'pointer', fontFamily: 'inherit' }}
+          >
             <span>📚 افتتاحية المنهج</span>
-          </a>
+          </button>
         </nav>
 
         {/* Curriculum Units */}
@@ -545,7 +628,7 @@ export default function TextbookTableOfContents({ onNavigate }) {
                     {lesson.subActions && lesson.subActions.length > 0 && (
                       <div className="toc-lesson-subactions" data-testid={`toc-subactions-${lesson.num}`}>
                         {lesson.subActions.map((act) => {
-                          const prefix = lesson.num === '3-2' ? 'l32' : lesson.num === '3-3' ? 'l33' : lesson.num === '4-1' ? 'l41' : lesson.num === '4-2' ? 'l42' : lesson.num;
+                          const prefix = lesson.num === '3-2' ? 'l32' : lesson.num === '3-3' ? 'l33' : lesson.num === '4-1' ? 'l41' : lesson.num === '4-2' ? 'l42' : lesson.num === '4-3' ? 'l43' : lesson.num;
                           return (
                             <button
                               key={act.id}

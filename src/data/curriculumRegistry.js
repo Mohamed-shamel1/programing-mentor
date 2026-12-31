@@ -217,6 +217,19 @@ export const CURRICULUM_LESSONS = [
     icon: 'design_services',
     status: 'ready',
   },
+  {
+    id: 'lesson-4-3',
+    code: '4-3',
+    unitNumber: 4,
+    unitTitleAr: 'الوحدة الرابعة: تصميم الويب والوسائط',
+    unitTitleEn: 'Unit 4: Web and Media Design',
+    titleAr: 'الدرس 4-3: طرق تقييم مواقع الويب',
+    titleEn: 'Lesson 4-3: Methods for Evaluating Websites',
+    shortTitleAr: 'الدرس 4-3: طرق تقييم المواقع',
+    shortTitleEn: 'Lesson 4-3: Evaluating Websites',
+    icon: 'analytics',
+    status: 'ready',
+  },
 ];
 
 export function getLesson(lessonId) {

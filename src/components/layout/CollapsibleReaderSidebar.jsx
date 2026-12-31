@@ -407,6 +407,46 @@ export default function CollapsibleReaderSidebar({
                 <span>🏛️ تقييمات (40 س)</span>
               </button>
             </div>
+
+            <button
+              type="button"
+              className={`sidebar-lesson-item ${activeView === VIEWS.LESSON_4_3 ? 'active' : ''}`}
+              onClick={() => handleItemClick(VIEWS.LESSON_4_3)}
+              style={{ marginTop: '6px' }}
+            >
+              <div className="sidebar-lesson-item-left">
+                <Icon name="analytics" size={16} color="#0f766e" />
+                <span>الدرس 4-3: طرق تقييم مواقع الويب</span>
+              </div>
+              <span className="sidebar-lesson-badge" style={{ background: '#0f766e', color: '#fff' }}>ص ٨٨</span>
+            </button>
+
+            <div className="sidebar-quick-links" style={{ marginTop: '4px' }}>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_3_BOOKLET)}
+                title="ملزمة الدرس 4-3 للطباعة (3 صفحات A4)"
+              >
+                <span>🖨️ ملزمة A4</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_3_QUICK_REVISION)}
+                title="المراجعة السريعة للدرس 4-3 (10 أسئلة)"
+              >
+                <span>⚡ سريعة (10 س)</span>
+              </button>
+              <button
+                type="button"
+                className="sidebar-mini-pill"
+                onClick={() => handleItemClick(VIEWS.LESSON_4_3_MINISTRY_ASSESSMENTS)}
+                title="تقييمات الوزارة للدرس 4-3 (40 سؤالاً)"
+              >
+                <span>🏛️ تقييمات (40 س)</span>
+              </button>
+            </div>
           </div>
 
           {/* Front Matter Guides */}

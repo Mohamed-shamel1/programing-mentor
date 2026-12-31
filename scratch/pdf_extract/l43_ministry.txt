@@ -1,0 +1,211 @@
+
+===== MINISTRY PDF p.75 =====
+74 Part One
+ 75SECOND YEAR pg. 75
+Unit 4: Web and Media Design
+Lesson 4-3       Methods for Evaluating Websites  
+First Period                      Week: ……                                      Date: .../.../........
+First: Performance Tasks  
+Essay Questions:  
+1. Distinguish between qualitative and quantitative evaluation in terms of the focus and 
+purpose of each when evaluating websites.
+………………………………………………………………………………………………………..
+2. Explain usability testing as a qualitative evaluation technique and how it can improve user 
+interface.
+…………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. Which method is a qualitative evaluation tool used to understand the reasons 
+behind users’ behavior and experience?
+A. Usability testing
+B. Web analytics
+C. A/B testing
+D. Conversion rate (CVR) 
+2. Which evaluation approach measures behavior and outcomes using numerical 
+data and clearly defined metrics?
+A. Qualitative evaluation
+B. Heuristic evaluation
+C. Quantitative evaluation
+D. Interview 
+Second: Homework   
+Essay Questions:  
+1. Briefly explain what is meant by “web analytics” and how it is used as a quantitative 
+evaluation tool.
+…………………………………………………………………………………………………...
+2. State two key metrics used in web analytics and explain the purpose of each.
+……………………………………………………………………………………………………….
+===== MINISTRY PDF p.76 =====
+76 Part One
+ 77SECOND YEAR pg. 76
+Objective Questions (Multiple Choice):  
+1. In web analytics, what does PV metric represent?
+A. The proportion of visits that achieved a target action.
+B. The number of times a page has been viewed.
+C. The proportion of visits that ended after viewing only the first page.
+D. Bounce rate. 
+2. Which indicator measures the proportion of visits that achieved a target action 
+such as purchase and registration?
+A. Page views (PV)                                                   B. Bounce rate
+C. Conversion rate                                                    D. Heuristic evaluation 
+Second Period                      Week: ……                                      Date: .../.../........
+First: Performance Tasks  
+Essay Questions:  
+1. Define heuristic evaluation. Who conducts it, and how is it related to user interface rules?
+……………………………………………………………………………………………………..
+2. State three examples of heuristics used to evaluate a user interface and briefly explain 
+one of them.
+………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. What is meant by the term “Heuristic Evaluation”?
+A. Measuring behavior using numerical data. 
+B. A method in which experts check UI (User Interface) by rules of thumb. 
+C. Testing two options to verify which leads to better results. 
+D. The total number of page views. 
+2. Which of the following is a basic heuristic for user interface design?
+A. Bounce Rate                                                   B. Page Views (PV)
+C. Error prevention                                              D. Conversion Rate (CVR) 
+Second: Homework   
+Essay Questions:  
+1. Why is combining qualitative and quantitative evaluation more useful when evaluating a 
+website than relying on only one of them?
+……………………………………………………………………………………………………
+2. Briefly explain how A/B testing can be used to measure user behavior and design 
+outcomes.
+……………………………………………………………………………………………………
+===== MINISTRY PDF p.77 =====
+76 Part One
+ 77SECOND YEAR pg. 77
+Objective Questions (Multiple Choice):  
+1. Which of the following metrics represents the percentage of sessions or users who 
+left the site after viewing the first page only?
+A. Page views (PV)
+B. Conversion rate
+C. Bounce rate
+D. Heuristic evaluation 
+2. When web analytics show a high PV with a low CVR, this indicates that:
+A. All visitors have successfully completed their purchases. 
+B. Many users reach the page but do not complete the intended action. 
+C. The website has received no visits. 
+D. The design is completely successful and requires no qualitative evaluation. 
+Third Period                Weekly assessments   Week: ......                   Date: .../.../........
+Model (A)  
+Essay Questions:  
+1. Compare qualitative and quantitative evaluation, including techniques used in each 
+method.
+………………………………………………………………………………………………………
+2. Explain page views (PV) and conversion rate (CVR), including the value and constraints 
+of each indicator.
+…………………………………………………………………………………………………….
+3. Explain heuristic evaluation, including who carries it out and the main user interface (UI) 
+guidelines used.
+……………………………………………………………………………………………………
+4. Explain why a quantitative indicator alone cannot show why visitors leave a website, and 
+how qualitative methods can address this gap.
+………………………………………………………………………………………………………
+Objective Questions (Multiple Choice):  
+1. Which method focuses on detailed understanding of the user experience and the 
+reasons for behavior?
+A. Qualitative evaluation
+B. Quantitative evaluation
+C. Web analytics
+D. A/B testing 
+===== MINISTRY PDF p.78 =====
+78 Part One
+ 79SECOND YEAR pg. 78
+2. What does PV measure in web analytics?
+A. The percentage of users who leave the website.
+B. The total number of page views.
+C. The percentage of completed conversions only.
+D. The exact number of unique visitors. 
+3. What term is used for an expert to check a user interface by thumb rules?
+A. Heuristic evaluation
+B. Usability testing
+C. Bounce rate
+D. Quantitative evaluation 
+4. Which of the following correctly describes usability testing?
+A. Measuring users’ behaviorusing numerical data. 
+B. Observing users performing actual tasks to identify areas that are difficult to use. 
+C. Comparing two options to determine which performs better. 
+D. Analyzing web data automatically. 
+Model B
+Essay Questions:  
+1. Explain how usability testing is carried out and state its main purposes when studying 
+users’ behavior.
+………………………………………………………………………………………………………
+2. Discuss web analytics as a quantitative evaluation tool, explaining the different methods 
+used to calculate indicators and the importance of checking the definition used by the 
+analytics tool.
+…………………………………………………………………………………………………..
+3. State the three interface heuristics introduced in the lesson and explain visibility of 
+system status and consistency.
+……………………………………………………………………………………………………..
+4. Explain how a website team should combine quantitative and qualitative methods to 
+produce a more complete evaluation of a website.
+………………………………………………………………………………………………….
+===== MINISTRY PDF p.79 =====
+78 Part One
+ 79SECOND YEAR pg. 79
+Objective Questions (Multiple Choice):  
+1. Which technique begins by observing users carrying out real tasks and may 
+include interviews?
+A. A/B testing
+B. Usability testing
+C. Heuristic evaluation
+D. Web analytics 
+2. Which technique compares two options to verify which leads to better results?
+A. Web analytics
+B. Heuristic evaluation
+C. A/B testing
+D. Usability testing 
+3. What does PV measure?
+A. Total number of views
+B. Conversion rate
+C. Bounce rate
+D. Guidelines for Experts
+4. Which indicator expresses the proportion of visits that ended after viewing only 
+the first page?
+A. Conversion rate (CVR)
+B. Page views (PV)
+C. Bounce rate
+D. Heuristic evaluation 
+Model C
+Essay Questions:  
+1. Explain the role of interviews in qualitative evaluation and how they help reveal users’ 
+voices, needs, and frustrations.
+………………………………………………………………………………………………….
+2. Explain A/B testing and how it can be used to compare two options to verify which leads 
+to better results.
+…………………………………………………………………………………………………………
+3. Explain bounce rate and why it must be interpreted according to the definition used by the 
+analytics tool.
+………………………………………………………………………………………………………
+4. Discuss the critical importance of combining quantitative and qualitative data, using the 
+evaluation of an online store as a practical example.
+……………………………………………………………………………………………………..
+===== MINISTRY PDF p.80 =====
+80 Part One
+ 81SECOND YEAR pg. 80
+Objective Questions (Multiple Choice):  
+1. Which of the following tools is used to gather direct feedback from users to 
+understand their needs and frustrations?
+A. Interviews
+B. Web analytics
+C. A/B testing
+D. Bounce rate 
+2. Which approach measures users’ behavior and outcomes using numerical data 
+and clearly defined metrics?
+A. Qualitative evaluation
+B. Quantitative evaluation
+C. Heuristic evaluation
+D. Usability testing 
+3. What platforms or tools collect, measure, and analyze website usage data to 
+understand accessibility and user engagement?
+A. Web analytics
+B. Usability testing
+C. Interviews
+D. Heuristic evaluation 
+4. Which of the following heuristics aims to reduce the likelihood of users making 
+errors?
+A. Consistency
+B. Visibility of system status
+C. Error prevention
+D. Conversion rate
